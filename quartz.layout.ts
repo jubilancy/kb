@@ -8,8 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [Component.Pager()],
   footer: Component.Footer({
     links: {
-      github: "https://github.com/jubilancy/jubilancy.github.io",
-      colophon: "/colophon",
+      github: "https://github.com/jubilancy/kb",
     },
   }),
 }

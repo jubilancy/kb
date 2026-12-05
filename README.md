@@ -1,27 +1,24 @@
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
-# welcome to my [digital garden](https://jzhao.xyz/posts/networked-thought) @ [jubilancy.github.io](http://jubilancy.github.io/) !
-## a personal website curated with lists, notes, guides, tools etc. built with github pages, quartz, and markdown.
+# llm-wiki site
 
-### tech stack
-- github pages
-- quartz
-- markdown
-- want to make your own? get started with reading the documentation [here](https://quartz.jzhao.xyz/) and join the [discord community](https://discord.gg/cRFFHYye7t)
+Quartz v4 site for the personal wiki in the private repo `jubilancy/llm-wiki`. Design: see `DESIGN.md` (Commonplace Garden).
 
-### structure
-- `readme.md` / `index.md`: main page content
-- `_config.yml`: site configuration
-- `_includes/head_custom.html`: custom additions to the html head
-- `assets/images/`: images and favicon
+## How content gets here
 
-### customizations
-- favicon: `assets/images/favicon.svg`
-- head override: `_includes/head_custom.html`
+- Notes are written and kept in `jubilancy/llm-wiki` (`wiki/<area>/<topic>/<slug>.md`). Every page there starts with `draft: true`.
+- This repo is public, so only pages with `draft: false` are copied into `content/`. Drafts never reach this repo.
+- Publish pages in `llm-wiki` with `publish_notes.py`, then copy them here with `sync_to_quartz.py` (both in `jubilancy/claude`, `scripts/wiki-ingest/`).
 
-## stay up to date with your favorite feed reader:
-- [repo releases](https://github.com/jubilancy/jubilancy.github.io/releases.atom)
-- [repo commits ](https://github.com/jubilancy/jubilancy.github.io/commits.atom)
-- [private feed (you can find subscribe to your news feed in dashboard page after login) ](https://github.com/jubilancy.private.atom?token=:secret)
-- [repo tags ](https://github.com/jubilancy/jubilancy.github.io/tags.atom)
-- [user activity ](https://github.com/jubilancy.atom)
+## Build
 
+```bash
+npm ci
+npx quartz build --serve
+```
+
+## Deploy
+
+GitHub Actions builds and deploys to GitHub Pages on every push to `main` (or run the workflow by hand). In the repo settings: Pages, Source: GitHub Actions.
+
+## Customizations
+
+Listed in `DESIGN.md`: top-level nav instead of a file tree, page-weight splitting with a pager, engraved initials, stage chips, self-hosted fonts, no link popovers.

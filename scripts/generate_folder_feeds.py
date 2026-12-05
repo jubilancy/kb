@@ -19,32 +19,17 @@ from pathlib import Path
 
 # ─── Configuration ────────────────────────────────────────────────────────────
 
-SITE_URL = "https://jubilancy.github.io"  # ← change to your actual URL
-SITE_TITLE = "eliana's site"                   # ← change to your site name
-SITE_DESCRIPTION = "my commonplace notebook and digital garden"
+SITE_URL = "https://jubilancy.github.io/kb"
+SITE_TITLE = "llm-wiki"
+SITE_DESCRIPTION = "a personal wiki built from my notes"
 
 CONTENT_DIR = Path("content")
 OUTPUT_DIR = Path("public/feed")
 
-# All folders to generate feeds for
-FOLDERS = [
-    "blogroll",
-    "collections",
-    "garden",
-    "guides",
-    "reference",
-    "site",
-]
+# One feed per top-level folder that exists in content/ (the wiki areas)
+FOLDERS = sorted(p.name for p in CONTENT_DIR.iterdir() if p.is_dir()) if CONTENT_DIR.exists() else []
 
-# Folder display names and descriptions for the feed metadata
-FOLDER_META = {
-    "blogroll":    ("Blogroll",    "Links and sites worth following"),
-    "collections": ("Collections", "Curated collections of resources"),
-    "garden":      ("Garden",      "Digital garden notes and ideas"),
-    "guides":      ("Guides",      "How-to guides and walkthroughs"),
-    "reference":   ("Reference",   "Reference material and documentation"),
-    "site":        ("Site",        "Site updates and meta posts"),
-}
+FOLDER_META = {}  # falls back to the folder name
 
 RSS_LIMIT = 20  # max items per feed (0 = unlimited)
 
