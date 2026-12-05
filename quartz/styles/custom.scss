@@ -8,41 +8,41 @@ $mono: var(--codeFont);
 // ── self-hosted fonts (licenses sit next to the files in quartz/static/fonts) ──
 @font-face {
   font-family: "Luxi Mono";
-  src: url("/static/fonts/luxi-mono/luximr.ttf") format("truetype");
+  src: url("static/fonts/luxi-mono/luximr.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Luxi Mono";
-  src: url("/static/fonts/luxi-mono/luximb.ttf") format("truetype");
+  src: url("static/fonts/luxi-mono/luximb.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Luxi Mono";
-  src: url("/static/fonts/luxi-mono/luximri.ttf") format("truetype");
+  src: url("static/fonts/luxi-mono/luximri.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: "Luxi Mono";
-  src: url("/static/fonts/luxi-mono/luximbi.ttf") format("truetype");
+  src: url("static/fonts/luxi-mono/luximbi.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: "Source Code Pro";
-  src: url("/static/fonts/source-code-pro/SourceCodePro-latin.woff2") format("woff2");
+  src: url("static/fonts/source-code-pro/SourceCodePro-latin.woff2") format("woff2");
   font-weight: 200 900;
   font-display: swap;
 }
 @font-face {
   font-family: "UnifrakturMaguntia";
-  src: url("/static/fonts/unifraktur-maguntia/UnifrakturMaguntia-latin.woff2") format("woff2");
+  src: url("static/fonts/unifraktur-maguntia/UnifrakturMaguntia-latin.woff2") format("woff2");
   font-display: swap;
 }
 
@@ -266,7 +266,7 @@ article.long-note > p:has(.dropcap) {
 
 @each $letter in a b c d e f g h i k l m n p q r s t u v y {
   .dropcap[data-letter="#{$letter}"] {
-    background-image: url("/static/dropcaps/#{$letter}.svg");
+    background-image: url("static/dropcaps/#{$letter}.svg");
   }
 }
 
