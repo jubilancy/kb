@@ -11,20 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/git/gitingest.md (lines 9-388)"]
 aliases: ["code/git/gitingest"]
 related: ["[[self-hosting-and-web-infra]]", "[[awesome-terminal]]"]
-word-count: 1493
+word-count: 1479
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/git/gitingest.md (lines 9-388) -->
-
-```yaml
-title: Gitingest Llms
-date: 2026-04-25
-tags:
-  - llm
-  - github
-  - guide
-```
 
 ## GitIngest – **AI Agent Integration Guide**
 

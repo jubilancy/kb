@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/international-standard-paper-sizes.md (lines 5-299)"]
 aliases: ["wiki/international-standard-paper-sizes"]
 related: ["[[saved-wikipedia-articles]]", "[[bildungsroman]]"]
-word-count: 6056
+word-count: 6051
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/international-standard-paper-sizes.md (lines 5-299) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/International_standard_paper_sizes#bodyContent)
 

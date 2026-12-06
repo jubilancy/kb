@@ -11,18 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/random/community plugins.md (lines 5-57)", "quartz/kb/research/tips-regex-on-notesnook.md (lines 6-49)", "quartz/other/eliana's notes/drafts/notes to fix format/listium.md (lines 1-37)"]
 aliases: []
 related: []
-word-count: 445
+word-count: 440
 draft: false
 ---
 
 ## community plugins
 
 <!-- source: quartz/other/eliana's notes/random/community plugins.md (lines 5-57) -->
-
-```yaml
-tags:
-  - obsidian
-```
 
 [obsidian://show-plugin?id=obsidian-read-it-later](obsidian://show-plugin?id=obsidian-read-it-later)
 [obsidian://show-plugin?id=pexels-banner](obsidian://show-plugin?id=pexels-banner)

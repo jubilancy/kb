@@ -11,22 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/research/book genres.md (lines 11-208)"]
 aliases: []
 related: ["[[films-books-and-reading]]"]
-word-count: 697
+word-count: 679
 draft: false
 ---
 
 <!-- source: quartz/kb/research/book genres.md (lines 11-208) -->
 
-```yaml
-title: B&N Sitemap
-source: https://www.barnesandnoble.com/h/sitemap
-author:
-  - "[[Barnes & Noble]]"
-published:
-created: 2026-01-03
-description: Barnes and Noble Sitemap
-tags:
-```
+- **source:** https://www.barnesandnoble.com/h/sitemap
 
 - [0 - 2 Years](https://www.barnesandnoble.com/b/books/kids/_/N-7Z29Z8q8Ztu1)
 - [0 - 2 Years](https://www.barnesandnoble.com/b/toys/_/N-7Z8qf)

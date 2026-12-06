@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/blinkist topics.md (lines 5-1315)"]
 aliases: ["collections/lists/blinkist topics"]
 related: ["[[films-books-and-reading]]", "[[blinkist-authors]]"]
-word-count: 1974
+word-count: 1969
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/lists/blinkist topics.md (lines 5-1315) -->
-
-```yaml
-tags:
-  - blinkist
-```
 
 [1920S](https://www.blinkist.com/en/content/topics/1920s-en)
 [19Th Century](https://www.blinkist.com/en/content/topics/19th-century-en)

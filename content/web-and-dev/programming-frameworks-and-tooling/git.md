@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Git.md (lines 8-364)"]
 aliases: ["development/Git"]
 related: ["[[programming-languages-and-frameworks]]", "[[docker]]"]
-word-count: 1242
+word-count: 1215
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Git.md (lines 8-364) -->
-
-```yaml
-title: Git
-description: Distributed version control system for tracking changes in source code during software development.
-compartir: true
-category: Development Tools
-tags: [development, tools, version-control]
-```
 
 Git is a distributed version control system designed to handle everything from small to very large projects with speed and efficiency. Created by Linus Torvalds in 2005, Git tracks changes in files and coordinates work among multiple developers.
 

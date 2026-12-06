@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/categories.md (lines 5-138)"]
 aliases: ["collections/lists/categories"]
 related: ["[[vocabulary-and-quotes]]", "[[words-words]]"]
-word-count: 395
+word-count: 390
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/lists/categories.md (lines 5-138) -->
-
-```yaml
-tags:
-  - docs-eliana-lol-content
-```
 
 Original Category
 Academic & Library

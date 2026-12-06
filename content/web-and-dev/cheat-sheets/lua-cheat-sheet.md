@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Lua Cheat Sheet.md (lines 7-147)"]
 aliases: ["references/Lua Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[javascript-cheat-sheet]]"]
-word-count: 437
+word-count: 407
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Lua Cheat Sheet.md (lines 7-147) -->
-
-```yaml
-title: Lua Cheat Sheet
-description: "A quick reference for core Lua syntax, data structures, control flow, and other common features."
-compartir: true
-tags: [lua, language, cheat-sheet, development, scripting]
-```
 
 This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Lua\]\] programming language.
 

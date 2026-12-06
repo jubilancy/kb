@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/contents-categories.md (lines 5-2182)"]
 aliases: ["wiki/contents-categories"]
 related: ["[[wikipedia-reference-lists]]", "[[category-properties-used-on-10000000-items]]"]
-word-count: 8820
+word-count: 8815
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/contents-categories.md (lines 5-2182) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Wikipedia:Contents/Categories#bodyContent)
 

@@ -11,20 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Neovim.md (lines 9-604)"]
 aliases: ["development/Neovim"]
 related: ["[[programming-languages-and-frameworks]]", "[[npm]]"]
-word-count: 2530
+word-count: 2500
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Neovim.md (lines 9-604) -->
-
-```yaml
-title: NeoVim
-description: A modern, extensible text editor forked from Vim with enhanced features and usability.
-compartir: true
-aliases: [Nvim, Vim]
-category: Development Tools
-tags: [development, editor, tools]
-```
 
 NeoVim is a fork of Vim focused on extensibility and usability. It maintains backward compatibility with Vim while introducing modern features like built-in LSP support, async job control, and a powerful plugin ecosystem. This is my reference guide as I learn to use it with LazyVim.
 

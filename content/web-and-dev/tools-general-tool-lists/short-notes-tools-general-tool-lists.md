@@ -11,7 +11,7 @@ source-set: "batch-1"
 sources: ["quartz/kb/tools/notes-list-of-tools-apps.md (lines 6-11)", "quartz/kb/lists/app comparisons + alternatves.md (lines 1-131)", "quartz/other/eliana's notes/Best Highcharts Alternatives in 2026.md (lines 1-11)", "open-source.md (lines 6-40)", "quartz/kb/lists/list - best chrome extensions.md (lines 12-114)", "quartz/kb/lists/list - dev skills.md (lines 1-35)", "quartz/kb/lists/list - file types.md (lines 1-3)", "search-tips-tricks.md (lines 6-35)", "quartz/kb/lists/list - searches.md (lines 1-31)"]
 aliases: []
 related: []
-word-count: 894
+word-count: 875
 draft: false
 ---
 
@@ -206,17 +206,7 @@ zoom
 
 <!-- source: quartz/kb/lists/list - best chrome extensions.md (lines 12-114) -->
 
-```yaml
-title: best chrome extensions masterlist - Google Search
-source: https://www.google.com/search?q=best+chrome+extensions+masterlist&sca_esv=d33f661f42c9ee99&sxsrf=AE3TifM-7BSxIFLN7i9GMdJ5T3zyFoSzJA%3A1767022560089&ei=4J9Saf2XBdyt5NoPgsnr0Ag&ved=0ahUKEwj9h4SAkOORAxXcFlkFHYLkGooQ4dUDCBE&uact=5&oq=best+chrome+extensions+masterlist&gs_lp=Egxnd3Mtd2l6LXNlcnAiIWJlc3QgY2hyb21lIGV4dGVuc2lvbnMgbWFzdGVybGlzdDIFECEYoAEyBRAhGKABMgUQIRigAUjVRFDFDVi7QnAFeAGQAQCYAZ0BoAHvEKoBBDM0LjG4AQPIAQD4AQGYAiigAq4SwgIKEAAYsAMY1gQYR8ICChAjGIAEGCcYigXCAgQQIxgnwgILEAAYgAQYkQIYigXCAgoQABiABBhDGIoFwgIWEC4YgAQYsQMY0QMYQxiDARjHARiKBcICCxAuGIAEGLEDGIMBwgIOEC4YgAQYsQMYgwEYigXCAhAQIxjwBRiABBgnGMkCGIoFwgIMEAAYgAQYQxiKBRgKwgIZEC4YgAQYsQMY0QMYQxiDARjHARjJAxiKBcICBRAAGIAEwgILEAAYgAQYsQMYgwHCAggQABiABBixA8ICCxAAGIAEGJIDGIoFwgILEAAYgAQYsQMYyQPCAggQABiABBiSA8ICChAAGIAEGBQYhwLCAgcQABiABBgKwgIHEAAYgAQYDcICBhAAGBYYHsICCBAAGBYYChgewgIFECEYnwWYAwCIBgGQBgiSBwQzOC4yoAe9-gGyBwQzMy4yuAeSEsIHBzAuMTMuMjfIB32ACAA&sclient=gws-wiz-serp
-author:
-published:
-created: 2025-12-29
-description:
-tags:
-  - links
-  - list
-```
+- **source:** https://www.google.com/search?q=best+chrome+extensions+masterlist&sca_esv=d33f661f42c9ee99&sxsrf=AE3TifM-7BSxIFLN7i9GMdJ5T3zyFoSzJA%3A1767022560089&ei=4J9Saf2XBdyt5NoPgsnr0Ag&ved=0ahUKEwj9h4SAkOORAxXcFlkFHYLkGooQ4dUDCBE&uact=5&oq=best+chrome+extensions+masterlist&gs_lp=Egxnd3Mtd2l6LXNlcnAiIWJlc3QgY2hyb21lIGV4dGVuc2lvbnMgbWFzdGVybGlzdDIFECEYoAEyBRAhGKABMgUQIRigAUjVRFDFDVi7QnAFeAGQAQCYAZ0BoAHvEKoBBDM0LjG4AQPIAQD4AQGYAiigAq4SwgIKEAAYsAMY1gQYR8ICChAjGIAEGCcYigXCAgQQIxgnwgILEAAYgAQYkQIYigXCAgoQABiABBhDGIoFwgIWEC4YgAQYsQMY0QMYQxiDARjHARiKBcICCxAuGIAEGLEDGIMBwgIOEC4YgAQYsQMYgwEYigXCAhAQIxjwBRiABBgnGMkCGIoFwgIMEAAYgAQYQxiKBRgKwgIZEC4YgAQYsQMY0QMYQxiDARjHARjJAxiKBcICBRAAGIAEwgILEAAYgAQYsQMYgwHCAggQABiABBixA8ICCxAAGIAEGJIDGIoFwgILEAAYgAQYsQMYyQPCAggQABiABBiSA8ICChAAGIAEGBQYhwLCAgcQABiABBgKwgIHEAAYgAQYDcICBhAAGBYYHsICCBAAGBYYChgewgIFECEYnwWYAwCIBgGQBgiSBwQzOC4yoAe9-gGyBwQzMy4yuAeSEsIHBzAuMTMuMjfIB32ACAA&sclient=gws-wiz-serp
 
 definitions.The
 https://dev.to

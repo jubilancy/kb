@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/what-links-here-story-within-a-story.md (lines 5-732)"]
 aliases: ["wiki/what-links-here-story-within-a-story"]
 related: ["[[saved-wikipedia-articles]]", "[[thomas-kyd]]"]
-word-count: 9958
+word-count: 9953
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/what-links-here-story-within-a-story.md (lines 5-732) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 View (previous 500  |  [next 500](https://en.wikipedia.org/w/index.php?title=Special:WhatLinksHere/Story_within_a_story&limit=500&offset=0%7C65974&dir=next)) ([20](https://en.wikipedia.org/w/index.php?title=Special:WhatLinksHere/Story_within_a_story&limit=20&offset=0%7C68315&dir=prev)  |  [50](https://en.wikipedia.org/w/index.php?title=Special:WhatLinksHere/Story_within_a_story&limit=50&offset=0%7C68315&dir=prev)  |  [100](https://en.wikipedia.org/w/index.php?title=Special:WhatLinksHere/Story_within_a_story&limit=100&offset=0%7C68315&dir=prev)  |  [250](https://en.wikipedia.org/w/index.php?title=Special:WhatLinksHere/Story_within_a_story&limit=250&offset=0%7C68315&dir=prev)  |  500)
 

@@ -11,27 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/mac memory storage.md (lines 16-172)"]
 aliases: ["guides/mac memory storage"]
 related: ["[[macos-and-apple-tools]]", "[[customize-mac-os-safari-developer]]"]
-word-count: 1289
+word-count: 1261
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/mac memory storage.md (lines 16-172) -->
-
-```yaml
-tags:
-  - n
-  - o
-  - t
-  - e
-  - s
-  - " "
-  - r
-  - g
-  - a
-  - i
-  - z
-  - guides
-```
 
 ## mac memory/storage
 

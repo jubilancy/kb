@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Privacy-Security/using-icloud-passwords-as-a-2fa.md (lines 7-43)", "llm-raw-1/guides/Search-Discovery/gum-road-search-tips.md (lines 7-53)", "llm-raw-1/guides/Search-Discovery/how-to-bulk-google-search.md (lines 5-12)"]
 aliases: []
 related: []
-word-count: 525
+word-count: 497
 draft: false
 ---
 
 ## using icloud passwords as a 2fa
 
 <!-- source: llm-raw-1/guides/Privacy-Security/using-icloud-passwords-as-a-2fa.md (lines 7-43) -->
-
-```yaml
-title: "Using Icloud Passwords As A 2fa"
-date: 2026-04-25
-tags:
-  - guide
-```
 
 Use the Apple Passwords app to store the "Secret Key" from a website, which turns your Touch ID into a code generator.
 
@@ -66,13 +59,6 @@ The next time you log in to [EA](https://myaccount.ea.com/am/ui/security-privacy
 ## gum road search tips
 
 <!-- source: llm-raw-1/guides/Search-Discovery/gum-road-search-tips.md (lines 7-53) -->
-
-```yaml
-tags:
-  - keep
-  - "#searches"
-  - guides
-```
 
 ### gum road search tips
 
@@ -121,11 +107,6 @@ clip studio brushes.
 ## how to bulk google search
 
 <!-- source: llm-raw-1/guides/Search-Discovery/how-to-bulk-google-search.md (lines 5-12) -->
-
-```yaml
-tags:
-  - guides
-```
 
 https://www.google.com/search?q=icon+packs+svg+free
 

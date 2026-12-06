@@ -11,25 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/References-Metadata/image-dimensions.md (lines 14-184)"]
 aliases: ["guides/References-Metadata/image-dimensions"]
 related: ["[[cheat-sheets-and-references]]", "[[guide-to-identifiers-open-library-docs]]"]
-word-count: 853
+word-count: 821
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/References-Metadata/image-dimensions.md (lines 14-184) -->
-
-```yaml
-title: Getting Image Dimensions from URLs and Files
-aliases:
-  - Image Dimension Checker
-  - Image Size Finder
-tags:
-  - tools
-  - images
-  - automation
-  - bulk-processing
-created: 2025-06-04
-updated: 2025-06-04
-```
 
 ## Getting Image Dimensions from URLs and Files
 

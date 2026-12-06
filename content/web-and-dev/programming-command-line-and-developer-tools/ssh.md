@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/SSH.md (lines 7-75)"]
 aliases: ["tools/SSH"]
 related: ["[[programming-languages-and-frameworks]]", "[[rsync]]"]
-word-count: 437
+word-count: 410
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/SSH.md (lines 7-75) -->
-
-```yaml
-title: SSH (Secure Shell)
-description: "A cryptographic network protocol for operating network services securely over an unsecured network."
-compartir: true
-tags: [cli, networking, security, tools]
-```
 
 SSH, or Secure Shell, is a protocol used to securely log into and manage remote systems. It provides a secure channel over an unsecured network in a client-server architecture, enabling command-line access, file transfers, and tunneling of other network protocols.
 

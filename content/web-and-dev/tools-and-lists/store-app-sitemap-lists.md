@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/publishing-and-web-identity/store-app-sitemap-lists.md (lines 6-560)"]
 aliases: ["collections/publishing-and-web-identity/store-app-sitemap-lists"]
 related: ["[[web-tools-and-utilities]]", "[[types-of-websites]]"]
-word-count: 2033
+word-count: 2026
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/publishing-and-web-identity/store-app-sitemap-lists.md (lines 6-560) -->
-
-```yaml
-tags:
-  - lists
-  - publishing-and-web-identity
-```
 
 - [favorites by luizinho](https://store.app/user/luizinho/lists/favorites)
 - [favorites by prenatal\_gangster8714](https://store.app/user/prenatal_gangster8714/lists/favorites)

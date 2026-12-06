@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Scoop.md (lines 7-54)"]
 aliases: ["tools/Scoop"]
 related: ["[[programming-languages-and-frameworks]]", "[[ssh]]"]
-word-count: 354
+word-count: 323
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Scoop.md (lines 7-54) -->
-
-```yaml
-title: Scoop
-description: "A command-line installer for Windows that allows you to install software from the command line with a simple command."
-compartir: true
-tags: [cli, tools, windows, productivity]
-```
 
 Scoop is a package manager for Windows that provides a way to install command-line tools and graphical applications from a terminal. It is designed to be simple, portable, and scriptable, making it a favorite among developers and power users on the Windows platform.
 

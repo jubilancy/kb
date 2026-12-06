@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/literary-sources.md (lines 7-257)"]
 aliases: ["collections/books-and-libraries/literary-sources"]
 related: ["[[films-books-and-reading]]", "[[lit-trainroll-xyz-wiki-outline]]"]
-word-count: 837
+word-count: 827
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/literary-sources.md (lines 7-257) -->
-
-```yaml
-title: "Literary Sources"
-date: 2026-04-25
-tags:
-  - literature
-```
 
 - [Alta Magazine](https://altaonline.com/)
 - [City Lights](http://www.citylights.com/)

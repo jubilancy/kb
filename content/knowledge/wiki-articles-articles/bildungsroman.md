@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/bildungsroman.md (lines 5-449)"]
 aliases: ["wiki/bildungsroman"]
 related: ["[[saved-wikipedia-articles]]", "[[articles-for-creation]]"]
-word-count: 3641
+word-count: 3636
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/bildungsroman.md (lines 5-449) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 ## Bildungsroman
 

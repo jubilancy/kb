@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/oracle-cloud-services-free-tier.md (lines 12-42)"]
 aliases: []
 related: []
-word-count: 171
+word-count: 155
 draft: false
 ---
 
@@ -19,17 +19,7 @@ draft: false
 
 <!-- source: llm-raw-3/collections/dev-tools/oracle-cloud-services-free-tier.md (lines 12-42) -->
 
-```yaml
-source: https://www.oracle.com/cloud/free/
-created: 2026-04-28
-tags:
-  - new-clippings
-  - list
-  - lists
-  - webclips
-  - dev-tools
-kind: obsidian-clipper
-```
+- **source:** https://www.oracle.com/cloud/free/
 
 Always Free services are part of Oracle Cloud Free Tier. Always Free services are available for an unlimited time. Some limitations apply. As new Always Free services become available, you will automatically be able to use those as well.
 

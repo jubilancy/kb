@@ -11,19 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/published/sociological-reference-encyclopedia.md (lines 8-220)"]
 aliases: ["sociological-reference-encyclopedia"]
 related: ["[[sociology-and-philosophy]]"]
-word-count: 1420
+word-count: 1405
 draft: false
 ---
 
 <!-- source: quartz/published/sociological-reference-encyclopedia.md (lines 8-220) -->
-
-```yaml
-tags:
-  - research
-  - eliana-research-collection
-title: Sociological Theories of Human Behavior
-date: 2026-11-05
-```
 
 ## I. Macro-Level (Structural) Theories
 Focus on large-scale social structures, institutions, and systems.

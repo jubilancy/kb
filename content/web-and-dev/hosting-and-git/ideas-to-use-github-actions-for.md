@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/ideas to use github actions for.md (lines 5-44)"]
 aliases: ["guides/ideas to use github actions for"]
 related: ["[[self-hosting-and-web-infra]]", "[[400-free-tools-you-can-self-host-today]]"]
-word-count: 439
+word-count: 434
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/ideas to use github actions for.md (lines 5-44) -->
-
-```yaml
-tags:
-  - guides
-```
 
 ## **1. Automated Content Updates**
 Since you're building a digital garden, you can use Actions to pull in data from other places so you don't have to manually edit files.

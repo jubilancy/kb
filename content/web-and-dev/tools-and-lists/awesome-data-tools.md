@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/awesome_data_tools.md (lines 8-71)"]
 aliases: ["garden/tools/awesome_data_tools"]
 related: ["[[web-tools-and-utilities]]", "[[open-source-front-ends]]"]
-word-count: 541
+word-count: 530
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/tools/awesome_data_tools.md (lines 8-71) -->
-
-```yaml
-tags:
-  - guide
-  - lists
-  - listing
-  - tools
-```
 
 ## Awesome Indie & Research Data Tools
 

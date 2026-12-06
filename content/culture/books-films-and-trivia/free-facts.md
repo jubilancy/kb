@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/Free Facts.md (lines 8-54)"]
 aliases: ["collections/Free Facts"]
 related: ["[[films-books-and-reading]]", "[[books]]"]
-word-count: 526
+word-count: 502
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/Free Facts.md (lines 8-54) -->
-
-```yaml
-title: Free Facts
-description: "Compilation of 'Free' Facts. They are not fun, but they are free."
-compartir: true
-category: Collections
-tags: [collection]
-```
 
 Compilation of "Free" Facts. They are not always fun, but they are free.
 

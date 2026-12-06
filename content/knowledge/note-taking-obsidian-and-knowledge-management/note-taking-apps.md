@@ -11,25 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Knowledge-Management/note-taking-apps.md (lines 14-398)"]
 aliases: ["guides/Knowledge-Management/note-taking-apps"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[managing-my-2tb-of-icloud-efficiently]]"]
-word-count: 1413
+word-count: 1383
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Knowledge-Management/note-taking-apps.md (lines 14-398) -->
-
-```yaml
-title: Free Browser-Based Note-Taking Apps Comparison
-aliases:
-  - Online Note-Taking Systems
-  - Note App Alternatives
-tags:
-  - tools
-  - note-taking
-  - productivity
-  - comparison
-created: 2025-06-04
-updated: 2025-06-04
-```
 
 ## Free Browser-Based Note-Taking Apps Comparison
 

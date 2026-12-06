@@ -11,26 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/mac-gallery.md (lines 15-307)"]
 aliases: ["collections/dev-tools/mac-gallery"]
 related: ["[[web-tools-and-utilities]]", "[[indie-service-alternatives]]"]
-word-count: 804
+word-count: 775
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/mac-gallery.md (lines 15-307) -->
-
-```yaml
-title: mac apps to check out
-tags:
-  - lists
-  - macos
-  - file-types
-  - compatibility
-  - operating-system
-  - apple-devices
-  - file-extensions
-  - mac-support
-  - computer-files
-  - dev-tools
-```
 
 - [PasteBar - Limitless, Free Clipboard Manager for Mac and Windows. Copy smarter, paste faster.](https://www.pastebar.app/)  
 - [Disk Doctor for Mac - FIPLAB](https://fiplab.com/apps/disk-doctor-for-mac)  

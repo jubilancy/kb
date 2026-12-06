@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/dithermark.md (lines 6-115)"]
 aliases: ["note/dithermark"]
 related: ["[[web-tools-and-utilities]]", "[[colnect]]"]
-word-count: 1942
+word-count: 1898
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/dithermark.md (lines 6-115) -->
-
-```yaml
-title: "Dithermark FAQ, Troubleshooting & Creator Resources"
-description: Get answers to common Dithermark questions, troubleshooting tips, and resources for creators and influencers to enhance their experience with the app.
-tags: dithermark, influencer-tools, content-creation, faq, troubleshooting, social-media, creator-resources, app-support, social-media-management, dithermark-app, creator-support, faq-guide
-```
 
 - [Dithermark](https://www.dithermark.com/)
 - [App](https://app.dithermark.com/)

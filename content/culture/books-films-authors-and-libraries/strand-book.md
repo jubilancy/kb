@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/strand-book.md (lines 8-305)"]
 aliases: ["collections/books-and-libraries/strand-book"]
 related: ["[[films-books-and-reading]]", "[[splendorsolisbooks]]"]
-word-count: 961
+word-count: 950
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/strand-book.md (lines 8-305) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - books
-  - books-and-libraries
-```
 
 - [Strandbooks](https://bookshop.org/shop/strandbooks)
 - [Books And Media](https://www.strandbooks.com/books-and-media.html)

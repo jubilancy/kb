@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/thomas-kyd.md (lines 5-109)"]
 aliases: ["wiki/thomas-kyd"]
 related: ["[[saved-wikipedia-articles]]", "[[syndication]]"]
-word-count: 2019
+word-count: 2014
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/thomas-kyd.md (lines 5-109) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 ## Thomas Kyd
 

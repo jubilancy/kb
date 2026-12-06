@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Data.md (lines 7-33)", "llm-raw-1/concepts/Micropolitan Statistical Area.md (lines 6-17)", "llm-raw-1/systems/Atomic Notes.md (lines 6-30)", "llm-raw-1/systems/Consistency Killers.md (lines 7-30)", "llm-raw-1/systems/Consistency.md (lines 7-31)", "llm-raw-1/systems/Continuous Care.md (lines 7-29)", "llm-raw-1/systems/Extrinsic Motivation.md (lines 7-41)", "llm-raw-1/systems/Intrinsic Motivation.md (lines 7-37)", "llm-raw-1/systems/Motivation.md (lines 7-35)", "llm-raw-1/systems/Move Your Body.md (lines 7-29)"]
 aliases: []
 related: []
-word-count: 2538
+word-count: 2330
 draft: false
 ---
 
 ## Data
 
 <!-- source: llm-raw-1/concepts/Data.md (lines 7-33) -->
-
-```yaml
-title: Data
-description: "An overview of fundamental data concepts, including semantic and relational approaches to organizing information."
-compartir: true
-tags: [data, information-theory, knowledge-management]
-```
 
 **Data** is the foundation of information systems and knowledge representation. Understanding different approaches to organizing, structuring, and relating data enables more effective information management and retrieval across various domains.
 
@@ -56,12 +49,6 @@ Understanding both semantic and relational data concepts provides a theoretical 
 
 <!-- source: llm-raw-1/concepts/Micropolitan Statistical Area.md (lines 6-17) -->
 
-```yaml
-title: Micropolitan Statistical Area
-compartir: true
-tags: [statistics]
-```
-
 A micropolitan statistical area (μSA) is a US labor market and statistical area centered on an urban cluster with a population of at least 10,000 but fewer than 50,000 people. The term became popular in the 1990s to describe growing population centers far from larger cities. While not as economically or politically significant as large cities, micropolitan areas are important centers of population and production, attracting workers and shoppers from a wide local area.
 
 The designation was created in 2003 by the Office of Management and Budget (OMB).
@@ -77,12 +64,6 @@ Micropolitan and metropolitan statistical areas are collectively known as Core-B
 ## Atomic Notes
 
 <!-- source: llm-raw-1/systems/Atomic Notes.md (lines 6-30) -->
-
-```yaml
-title: Atomic Notes
-compartir: true
-tags: [digital-gardening]
-```
 
 Atomic notes are single, self-contained notes that capture **one focused idea** or piece of information. They should be readable and understandable without needing to reference other notes, while still being designed to connect meaningfully with other ideas.
 
@@ -112,13 +93,6 @@ The atomic principle works within your broader \[\[Digital Garden|Digital Garden
 
 <!-- source: llm-raw-1/systems/Consistency Killers.md (lines 7-30) -->
 
-```yaml
-title: Consistency Killers
-description: "Common patterns and mindsets that destroy consistent habits before they can take root."
-compartir: true
-tags: [habits, productivity, mindset]
-```
-
 The biggest threats to \[\[Consistency\]\] aren't external obstacles—they're mental traps and poor planning decisions that sabotage habits before they can develop.
 
 ### Perfectionism
@@ -146,13 +120,6 @@ These consistency killers share a common thread: they ignore human limitations a
 ## Consistency
 
 <!-- source: llm-raw-1/systems/Consistency.md (lines 7-31) -->
-
-```yaml
-title: Consistency
-description: "Showing up daily matters more than perfect execution. Small actions compound over time."
-compartir: true
-tags: [habits, productivity]
-```
 
 Show up. Do the work. Be consistent. Things I'm not good at.
 
@@ -182,13 +149,6 @@ You don't need to be perfect. You need to be consistent. Progress compounds, and
 
 <!-- source: llm-raw-1/systems/Continuous Care.md (lines 7-29) -->
 
-```yaml
-title: Continuous Care
-description: "The practice of maintaining and refining your digital knowledge system through ongoing attention and connection-making."
-compartir: true
-tags: [digital-gardening]
-```
-
 \[\[Consistency\]\] matters more than intensity when tending a digital knowledge system. Like any living system, your notes thrive through regular, gentle attention rather than sporadic bursts of activity. Continuous care is the practice of returning to your ideas repeatedly—refining, connecting, and pruning—to transform scattered information into interconnected knowledge.
 
 ### Sustained Attention Over Intensity
@@ -214,13 +174,6 @@ Quality in a digital knowledge system comes not from perfect initial creation, b
 ## Extrinsic Motivation
 
 <!-- source: llm-raw-1/systems/Extrinsic Motivation.md (lines 7-41) -->
-
-```yaml
-title: Extrinsic Motivation
-description: "Motivation driven by external rewards, consequences, or pressures rather than internal satisfaction."
-compartir: true
-tags: [motivation, psychology, rewards]
-```
 
 Extrinsic motivation is **motivation driven by external factors** such as rewards, punishments, praise, or social pressure rather than personal satisfaction or inherent enjoyment of the activity itself.
 
@@ -261,13 +214,6 @@ The key is using external motivation as **scaffolding** that supports the develo
 
 <!-- source: llm-raw-1/systems/Intrinsic Motivation.md (lines 7-37) -->
 
-```yaml
-title: Intrinsic Motivation
-description: "Motivation driven by internal satisfaction, personal fulfillment, and inherent enjoyment of activities."
-compartir: true
-tags: [motivation, psychology, autonomy]
-```
-
 Intrinsic motivation is **motivation that arises from within the individual**, driven by personal satisfaction, curiosity, and the inherent enjoyment of an activity rather than external rewards or pressures.
 
 ### Three Pillars of Intrinsic Motivation
@@ -303,13 +249,6 @@ The key insight: intrinsic motivation is not about working in isolation, but abo
 
 <!-- source: llm-raw-1/systems/Motivation.md (lines 7-35) -->
 
-```yaml
-title: Motivation
-description: "The internal state that propels individuals toward goal-directed behavior and sustained action."
-compartir: true
-tags: [motivation, psychology]
-```
-
 Motivation is the **internal state that propels individuals to engage in goal-directed behavior**. It's the psychological force that initiates, directs, and maintains action toward achieving specific outcomes.
 
 ### Core Components
@@ -342,13 +281,6 @@ Understanding your personal motivation patterns enables more effective goal-sett
 ## Move Your Body
 
 <!-- source: llm-raw-1/systems/Move Your Body.md (lines 7-29) -->
-
-```yaml
-title: Move Your Body
-description: "Daily movement is essential for physical and mental wellbeing."
-compartir: true
-tags: [habits, health]
-```
 
 Move your body every day. Benefits include improved sleep quality, reduced risk of chronic disease, increased productivity, and reduced anxiety.
 

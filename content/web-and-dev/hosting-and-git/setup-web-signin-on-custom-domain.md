@@ -11,33 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/setup-web-signin-on-custom-domain.md (lines 22-100)"]
 aliases: ["guides/setup-web-signin-on-custom-domain"]
 related: ["[[self-hosting-and-web-infra]]", "[[ideas-to-use-github-actions-for]]"]
-word-count: 583
+word-count: 517
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/setup-web-signin-on-custom-domain.md (lines 22-100) -->
 
-```yaml
-title: "Setting Up Web Sign-In on Your Custom Domain: A Step-by-Step Guide"
-source: https://indieweb.org/How_to_set_up_web_sign-in_on_your_own_domain
-author:
-  - "[[IndieWeb]]"
-published:
-created: 2026-01-07
-description: "Learn how to set up web sign-in on your own domain with our comprehensive guide, covering authentication, security, and identity management best practices."
-tags:
-  - clippings
-  - copy
-  - single-sign-on
-  - web-development
-  - authentication
-  - security
-  - identity-management
-  - custom-domain
-  - signin-flow
-  - oauth-implementation
-  - saml-authentication
-```
+- **source:** https://indieweb.org/How_to_set_up_web_sign-in_on_your_own_domain
 
 How to setup [web sign-in](https://indieweb.org/web_sign-in "web sign-in") on your own domain.
 

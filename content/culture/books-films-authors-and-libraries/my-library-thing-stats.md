@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/my-library-thing-stats.md (lines 5-248)"]
 aliases: ["collections/books-and-libraries/my-library-thing-stats"]
 related: ["[[films-books-and-reading]]", "[[locations-in-literature-part-3]]"]
-word-count: 923
+word-count: 918
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/my-library-thing-stats.md (lines 5-248) -->
-
-```yaml
-tags:
-  - library
-```
 
 ## [Cataloging Charts and Graphs for Stats on LibraryThing](https://www.librarything.com/stats/etmr/cataloging#lt2_content)
 - [Overview](https://www.librarything.com/stats/etmr/overview)

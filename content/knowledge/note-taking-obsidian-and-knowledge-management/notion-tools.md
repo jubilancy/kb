@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/notion-tools.md (lines 7-97)"]
 aliases: ["collections/dev-tools/notion-tools"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[publish-logseq-graph-github]]"]
-word-count: 354
+word-count: 345
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/notion-tools.md (lines 7-97) -->
-
-```yaml
-tags:
-  - lists
-  - tools
-  - dev-tools
-```
 
 ## notion templates
 -   [🎨Mood Board](https://www.notion.so/d8a720955f7c4f91b3ba8f16e22b7f11?pvs=21)

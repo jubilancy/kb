@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/book-genres.md (lines 6-3454)"]
 aliases: ["collections/books-and-libraries/book-genres"]
 related: ["[[films-books-and-reading]]", "[[anthology]]"]
-word-count: 6658
+word-count: 6650
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/book-genres.md (lines 6-3454) -->
-
-```yaml
-title: book genres
-tags:
-  - books
-```
 
 - [art](https://www.goodreads.com/genres/art)
 - [biography](https://www.goodreads.com/genres/biography)

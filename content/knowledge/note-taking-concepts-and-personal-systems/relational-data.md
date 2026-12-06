@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Relational Data.md (lines 7-63)"]
 aliases: ["concepts/Relational Data"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[markup-language]]"]
-word-count: 578
+word-count: 548
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Relational Data.md (lines 7-63) -->
-
-```yaml
-title: Relational Data
-description: "Data organization based on mathematical principles of set theory and first-order logic, emphasizing consistency and declarative querying."
-compartir: true
-tags: [data, mathematics, logic, database-theory]
-```
 
 **Relational data** organizes information using **mathematical principles** derived from set theory and first-order predicate logic. This approach provides a **declarative framework** for structuring data that emphasizes consistency, integrity, and systematic queryability over contextual meaning.
 

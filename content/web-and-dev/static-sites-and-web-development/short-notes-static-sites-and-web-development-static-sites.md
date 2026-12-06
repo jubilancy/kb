@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Web-Development/astro-obsidian-cms.md (lines 7-26)", "llm-raw-1/note/web/front-matter-properties-and-options.md (lines 15-67)", "llm-raw-1/note/web/templates/neocities-jekyll.md (lines 1-11)"]
 aliases: []
 related: []
-word-count: 290
+word-count: 228
 draft: false
 ---
 
 ## astro obsidian cms
 
 <!-- source: llm-raw-1/guides/Web-Development/astro-obsidian-cms.md (lines 7-26) -->
-
-```yaml
-tags:
-  - obsidian
-  - guide
-  - guides
-```
 
 Finalize your configuration
 Review your settings and complete the setup.
@@ -48,21 +41,6 @@ Default New Tab Page
 ## front matter properties and options
 
 <!-- source: llm-raw-1/note/web/front-matter-properties-and-options.md (lines 15-67) -->
-
-```yaml
-tags:
-  - lists
-  - front-matter
-  - property-lists
-  - markdown-syntax
-  - static-sites
-  - development-tools
-  - content-management
-  - technical-writing
-title: "Mastering Front Matter: Properties and Options for Developers"
-description:
-  - Discover the power of front matter properties and options for static site generation and content management, enhancing your development workflow and technical writing.
-```
 
 ```txt
 Related keywords (LSI)

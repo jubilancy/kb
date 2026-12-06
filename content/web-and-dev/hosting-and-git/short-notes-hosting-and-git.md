@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/git/anatomy-of-a-git-repo.md (lines 7-60)", "llm-raw-1/code/git/export-stars.md (lines 4-37)", "llm-raw-1/note/porkbun.md (lines 1-44)", "llm-raw-3/collections/dev-tools/github-alternatives.md (lines 7-52)", "llm-raw-3/collections/dev-tools/github-topics.md (lines 6-251)", "llm-raw-3/collections/github/github ideas.md (lines 1-31)"]
 aliases: []
 related: []
-word-count: 1018
+word-count: 988
 draft: false
 ---
 
 ## anatomy of a git repo
 
 <!-- source: llm-raw-1/code/git/anatomy-of-a-git-repo.md (lines 7-60) -->
-
-```yaml
-title: Anatomy Of A Git Repo
-date: 2026-04-25
-tags:
-  - github
-```
 
 - [url](https://api.github.com/users/jubilancy)
 - [html_url](https://github.com/jubilancy)
@@ -165,13 +158,6 @@ Certificate Details
 
 <!-- source: llm-raw-3/collections/dev-tools/github-alternatives.md (lines 7-52) -->
 
-```yaml
-title: GitHub Alternatives
-tags:
-  - lists
-  - dev-tools
-```
-
 - GitHub
 - GitLab
 - Bitbucket
@@ -220,12 +206,6 @@ tags:
 ## github topics
 
 <!-- source: llm-raw-3/collections/dev-tools/github-topics.md (lines 6-251) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 https://awesome.ecosyste.ms/lists?topic=adversarial-attack-and-defense
 https://awesome.ecosyste.ms/lists?topic=agent-skills

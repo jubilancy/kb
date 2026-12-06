@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Docker Cheat Sheet.md (lines 7-132)"]
 aliases: ["references/Docker Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[django-cheat-sheet]]"]
-word-count: 402
+word-count: 377
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Docker Cheat Sheet.md (lines 7-132) -->
-
-```yaml
-title: Docker Cheat Sheet
-description: "A quick reference for common Docker and Docker Compose commands."
-compartir: true
-tags: [docker, tools, cheat-sheet, containerization, devops]
-```
 
 This cheat sheet provides a quick reference for common \[\[Docker\]\] and Docker Compose commands.
 

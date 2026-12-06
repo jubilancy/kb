@@ -11,24 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Data-Extraction-Archiving/bulk-image-downloads.md (lines 13-307)"]
 aliases: ["guides/Data-Extraction-Archiving/bulk-image-downloads"]
 related: ["[[web-tools-and-utilities]]", "[[archive-now-via-melon-land-tools]]"]
-word-count: 1229
+word-count: 1200
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Data-Extraction-Archiving/bulk-image-downloads.md (lines 13-307) -->
-
-```yaml
-title: Free Tools for Bulk Image Downloads via URL
-aliases: 
-  - Bulk Image Downloader
-tags:
-  - tools
-  - automation
-  - images
-  - downloads
-created: 2025-06-04
-updated: 2025-06-04
-```
 
 ## Free Tools for Bulk Image Downloads via URL
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/authors.md (lines 7-5229)"]
 aliases: ["collections/authors"]
 related: ["[[films-books-and-reading]]", "[[a-comprehensive-typological-and-bibliographic-analysis-of]]"]
-word-count: 16694
+word-count: 16685
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/authors.md (lines 7-5229) -->
-
-```yaml
-tags:
-  - blinkist
-  - lists
-  - book
-```
 
 - Aeschylus
 - Apollonius

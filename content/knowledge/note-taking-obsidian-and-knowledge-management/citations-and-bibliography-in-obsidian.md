@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/obsidian/howto/citations-and-bibliography-in-obsidian.md (lines 6-309)"]
 aliases: ["obsidian/howto/citations-and-bibliography-in-obsidian"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[reference-managers-alternatives-to-zotero]]"]
-word-count: 1951
+word-count: 1912
 draft: false
 ---
 
 <!-- source: llm-raw-1/obsidian/howto/citations-and-bibliography-in-obsidian.md (lines 6-309) -->
-
-```yaml
-title: "Citations and Bibliography in Obsidian"
-description: "Three ways to cite in Obsidian: manual footnotes, plugin-powered with Zotero, or fully automated with Pandoc. Pick the workflow that fits your research."
-tags: ["obsidian", "citations", "zotero", "academic-writing", "bibliography", "plugins"]
-```
 
 ## Citations and Bibliography in Obsidian
 

@@ -11,25 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/WikipediaContentsLists - Wikipedia.md (lines 14-1512)"]
 aliases: []
 related: ["[[wikipedia-reference-lists]]"]
-word-count: 12091
+word-count: 12067
 draft: false
 ---
 
 <!-- source: quartz/kb/lists/WikipediaContentsLists - Wikipedia.md (lines 14-1512) -->
 
-```yaml
-title: "Wikipedia:Contents/Lists - Wikipedia"
-source: "https://en.wikipedia.org/w/index.php?title=Wikipedia:Contents/Lists&useskin=vector"
-author:
-  - "[[List of electronic literature authors]]"
-  - "[[critics]]"
-  - "[[and works]]"
-published:
-created: 2026-01-30
-description:
-tags:
-  - "new-clippings"
-```
+- **source:** "https://en.wikipedia.org/w/index.php?title=Wikipedia:Contents/Lists&useskin=vector"
 
 ---
 [![](https://en.wikipedia.org/w/images/logo-text.png)](https://en.wikipedia.org/wiki/Main_Page)

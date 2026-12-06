@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/actors.md (lines 6-168)"]
 aliases: ["collections/actors"]
 related: ["[[films-books-and-reading]]", "[[free-facts]]"]
-word-count: 504
+word-count: 496
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/actors.md (lines 6-168) -->
-
-```yaml
-title: actors
-feed: show
-date: 2026-07-26
-```
 
 1. Johnny Depp
 2. Dylan Bruno

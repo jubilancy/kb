@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/product-hunt.md (lines 7-293)"]
 aliases: ["collections/dev-tools/product-hunt"]
 related: ["[[web-tools-and-utilities]]", "[[open-source-apps]]"]
-word-count: 898
+word-count: 889
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/product-hunt.md (lines 7-293) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - dev-tools
-```
 
 - [Productivity](https://www.producthunt.com/categories/productivity)
 - [Ai Meeting Notetakers](https://www.producthunt.com/categories/ai-meeting-notetakers)

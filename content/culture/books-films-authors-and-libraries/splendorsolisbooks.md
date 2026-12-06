@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/splendorsolisbooks.md (lines 8-150)"]
 aliases: ["collections/books-and-libraries/splendorsolisbooks"]
 related: ["[[films-books-and-reading]]", "[[poem-iceberg]]"]
-word-count: 389
+word-count: 378
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/splendorsolisbooks.md (lines 8-150) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - books
-  - books-and-libraries
-```
 
 * [Art](http://www.splendorsolisbooks.com/products/category/110/~/~/Art)
 * [Astronomy](http://www.splendorsolisbooks.com/products/category/118/~/~/Astronomy)

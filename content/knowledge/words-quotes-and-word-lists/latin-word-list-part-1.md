@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dictionary/Latin word list.md (lines 5-3544)"]
 aliases: ["Latin word list", "collections/dictionary/Latin word list"]
 related: ["[[vocabulary-and-quotes]]", "[[quotes]]"]
-word-count: 14857
+word-count: 14849
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dictionary/Latin word list.md (lines 5-3544) -->
-
-```yaml
-title: "latin word list"
-created: 2026-02-01
-```
 
 ## sourced from Bill Casselman's Homepage and Full Latin Dictionary [here](https://personal.math.ubc.ca/~cass/frivs/latin/latin-dict-full.html)
 ### [main entry](https://personal.math.ubc.ca/~cass/frivs/frivolities.html)

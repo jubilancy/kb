@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/JSON Tools.md (lines 7-79)"]
 aliases: ["garden/tools/JSON Tools"]
 related: ["[[web-tools-and-utilities]]", "[[canva-image-tools]]"]
-word-count: 465
+word-count: 456
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/tools/JSON Tools.md (lines 7-79) -->
-
-```yaml
-tags:
-  - tools
-  - lists
-  - listing
-```
 
 ## Available JSON Tools
 

@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/CSS-Frontend/using-custom-css-for-advanced-customisation.md (lines 5-183)"]
 aliases: ["guides/CSS-Frontend/using-custom-css-for-advanced-customisation"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[quartz-customization-guide]]"]
-word-count: 1478
+word-count: 1473
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/CSS-Frontend/using-custom-css-for-advanced-customisation.md (lines 5-183) -->
-
-```yaml
-tags:
-  - guides
-```
 
 [![Pagecord Help Guide Avatar](https://pagecord.com/cdn-cgi/image/width=160,height=160,format=webp,quality=90/https://storage.pagecord.com/m326gnjr0tgqvcdhxg9t1rw8yn40)](https://help.pagecord.com/)
 

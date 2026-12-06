@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/systems/Motivation Strategies.md (lines 7-45)"]
 aliases: ["systems/Motivation Strategies"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[semantic-data]]"]
-word-count: 349
+word-count: 324
 draft: false
 ---
 
 <!-- source: llm-raw-1/systems/Motivation Strategies.md (lines 7-45) -->
-
-```yaml
-title: Motivation Strategies
-description: "Evidence-based techniques for building sustainable motivation patterns, particularly effective for ADHD brains."
-compartir: true
-tags: [motivation, adhd, habits, productivity]
-```
 
 Practical strategies for cultivating and maintaining \[\[Motivation|motivation\]\], with particular attention to approaches that work well with ADHD attention patterns and executive function differences.
 

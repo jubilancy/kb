@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/systems/Scry Your Tasks.md (lines 7-54)"]
 aliases: ["systems/Scry Your Tasks"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[motivation-strategies]]"]
-word-count: 890
+word-count: 855
 draft: false
 ---
 
 <!-- source: llm-raw-1/systems/Scry Your Tasks.md (lines 7-54) -->
-
-```yaml
-title: Scry Your Tasks
-description: "A methodology for task prioritization that focuses on ordering rather than completion, integrating mind sweeping with strategic planning across multiple time horizons."
-compartir: true
-tags: [productivity, planning, digital-gardening]
-```
 
 To _scry_ is to see or predict the future by means of a crystal ball. It is also the ability to look at the top cards of your deck and rearrange them in Magic the Gathering. This note was inspired by [Cortex](https://www.relay.fm/cortex) [Episode 142](https://www.relay.fm/cortex/142) where Myke and Grey discuss scrying your task lists.
 

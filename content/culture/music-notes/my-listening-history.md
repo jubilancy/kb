@@ -11,19 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/music copy/my-listening-history.md (lines 8-397)"]
 aliases: ["garden/music copy/my-listening-history"]
 related: ["[[music-and-listening]]", "[[musicbrainz]]"]
-word-count: 9693
+word-count: 9685
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/music copy/my-listening-history.md (lines 8-397) -->
 
-```yaml
-source: "https://organizeyourmusic.playlistmachinery.com/"
-created: 2026-03-13
-tags:
-  - "new-clippings"
-kind: "obsidian-clipper"
-```
+- **source:** "https://organizeyourmusic.playlistmachinery.com/"
 
 [Organize Your Music](index.html)
 

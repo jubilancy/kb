@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Alternative-Tools/react-runkit-alternatives.md (lines 5-335)"]
 aliases: ["guides/Alternative-Tools/react-runkit-alternatives"]
 related: ["[[web-tools-and-utilities]]", "[[pastebin-alternatives]]"]
-word-count: 1545
+word-count: 1540
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Alternative-Tools/react-runkit-alternatives.md (lines 5-335) -->
-
-```yaml
-tags:
-  - guides
-```
 
 ![](https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png)
 ## i need alternatives to [https://github.com/runkitdev/react-runkit](https://github.com/runkitdev/react-runkit)

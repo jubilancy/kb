@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Markdown-Resources/markdown-cheat-sheet.md (lines 4-123)", "llm-raw-1/guides/Markdown-Resources/markdown-syntax-guide.md (lines 6-76)", "llm-raw-1/guides/Reference-Docs/envs.md (lines 1-5)"]
 aliases: []
 related: []
-word-count: 529
+word-count: 522
 draft: false
 ---
 
@@ -142,12 +142,6 @@ X^2^
 ## markdown syntax guide
 
 <!-- source: llm-raw-1/guides/Markdown-Resources/markdown-syntax-guide.md (lines 6-76) -->
-
-```yaml
-tags:
-  - guides
-  - markdown
-```
 
 ### Markdown syntax guide
 

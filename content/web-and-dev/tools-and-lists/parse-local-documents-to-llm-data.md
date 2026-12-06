@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/obsidian/webclips/parse-local-documents-to-llm-data.md (lines 6-777)"]
 aliases: ["obsidian/webclips/parse-local-documents-to-llm-data"]
 related: ["[[web-tools-and-utilities]]", "[[llm-prompting-playbook-for-developers]]"]
-word-count: 2251
+word-count: 2193
 draft: false
 ---
 
 <!-- source: llm-raw-1/obsidian/webclips/parse-local-documents-to-llm-data.md (lines 6-777) -->
-
-```yaml
-title: "API Documentation: Parse Local Documents to LLM-Ready Data"
-description: Upload local documents and convert them into clean, LLM-ready data formats like Markdown, JSON, and HTML with our API's parse endpoint, powered by Rust for up to 5x faste
-tags: [llm, parse, documentation, api, rust, parsing, markdown, json, llm-data-preparation, document-conversion, api-for-parsing-documents, rust-parsing-engine, zero-data-retention, markdown-conversion, json-conversion, document-parsing-api]
-```
 
 > ## Documentation Index
 > Fetch the complete documentation index at: https://docs.firecrawl.dev/llms.txt

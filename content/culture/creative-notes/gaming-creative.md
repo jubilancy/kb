@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/gaming.md (lines 8-282)"]
 aliases: ["creative/gaming"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[wallpapers]]"]
-word-count: 699
+word-count: 686
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/gaming.md (lines 8-282) -->
-
-```yaml
-title: types of gaming
-date: 2026-04-25
-tags:
-  - lists
-  - reference-and-language
-```
 
 - 99 nights in the forest community
 - 99 nights in the forest discord

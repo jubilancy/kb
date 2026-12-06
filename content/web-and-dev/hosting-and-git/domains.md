@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/domains.md (lines 6-321)"]
 aliases: ["collections/dev-tools/domains"]
 related: ["[[self-hosting-and-web-infra]]", "[[awesome-github-customization]]"]
-word-count: 637
+word-count: 630
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/domains.md (lines 6-321) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 domain names
 

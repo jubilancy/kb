@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/DevOps-Backend/complete-proton-mail-custom-domain-security-setup-with-cloudflare.md (lines 7-505)"]
 aliases: ["guides/DevOps-Backend/complete-proton-mail-custom-domain-security-setup-with-cloudflare"]
 related: ["[[self-hosting-and-web-infra]]", "[[awesome-serverless-self-hostable-web-apps]]"]
-word-count: 2523
+word-count: 2506
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/DevOps-Backend/complete-proton-mail-custom-domain-security-setup-with-cloudflare.md (lines 7-505) -->
-
-```yaml
-title: "Complete Proton Mail Custom Domain Security Setup With Cloudflare"
-date: 2026-04-25
-tags:
-  - protonmail
-```
 
 A comprehensive guide to setting up all essential mail security features for ProtonMail using a free Cloudflare plan. Credits: [AnalogManDigitalKid's Complete ProtonMail Custom Domain Security Setup with Cloudflare](https://github.com/analogmandigitalkid/complete-protonmail-custom-domain-security-setup-with-cloudflare/)
 

@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/research/Authors.md (lines 6-726)"]
 aliases: ["garden/research/Authors"]
 related: ["[[films-books-and-reading]]"]
-word-count: 2182
+word-count: 2175
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/research/Authors.md (lines 6-726) -->
-
-```yaml
-tags:
-  - garden
-  - iceberg
-```
 
 - A. A. Milne
 - A.A. Milne

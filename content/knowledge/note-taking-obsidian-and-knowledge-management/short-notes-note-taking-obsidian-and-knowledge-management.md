@@ -11,19 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Knowledge-Management/zotero.md (lines 6-76)", "llm-raw-1/guides/citations-and-bibliography-in-obsidian.md (lines 1-38)", "llm-raw-1/obsidian/howto/embed-web-pages.md (lines 7-60)", "llm-raw-1/obsidian/howto/publish.md (lines 6-35)", "llm-raw-1/obsidian/plugins/media.md (lines 4-68)", "llm-raw-1/obsidian/plugins/uses.md (lines 4-46)", "llm-raw-1/obsidian/themes.md (lines 4-8)", "llm-raw-3/collections/archives-and-resources/note-taking-apps.md (lines 7-15)"]
 aliases: []
 related: []
-word-count: 1336
+word-count: 1258
 draft: false
 ---
 
 ## zotero
 
 <!-- source: llm-raw-1/guides/Knowledge-Management/zotero.md (lines 6-76) -->
-
-```yaml
-tags:
-  - apps
-  - guides
-```
 
 ### links
 - [Zotero Blog » Blog Archive » Zotero 8](https://www.zotero.org/blog/zotero-8/)
@@ -134,13 +128,6 @@ Would you like the configuration steps for integrating the **Pandoc** plugin for
 
 <!-- source: llm-raw-1/obsidian/howto/embed-web-pages.md (lines 7-60) -->
 
-```yaml
-title: "embed web pages"
-tags:
-  - "clippings"
-  - "copy"
-```
-
 ```md
 source: "https://help.obsidian.md/embed-web-pages#Embed%20a%20tweet"
 author:
@@ -197,12 +184,6 @@ Embed a tweet
 ## publish
 
 <!-- source: llm-raw-1/obsidian/howto/publish.md (lines 6-35) -->
-
-```yaml
-title: Obsidian Publish Alternatives for Developers and Power Users
-description: Explore open-source Obsidian Publish alternatives for sharing notes, creating blogs, and generating static sites with GitHub repository integration and more features
-tags: static-site-generator, markdown-notes, knowledge-base-software, note-sharing, github-pages, open-source-alternatives, blog-creation-tools, hosted-url-services, obsidian, obsidian-publish, static-site-generation, github-repository, knowledge-base, open-source, alternatives
-```
 
 **Share Note** publishes individual notes to a hosted URL. **JotBird** creates a blog from your vault. **Enveloppe** pushes notes to a GitHub repository for static site generation.
 
@@ -351,13 +332,6 @@ Document theme choices, CSS snippets, appearance preferences, and theme-specific
 ## note taking apps
 
 <!-- source: llm-raw-3/collections/archives-and-resources/note-taking-apps.md (lines 7-15) -->
-
-```yaml
-title: note taking apps
-tags:
-  - lists
-  - archives-and-resources
-```
 
 - Obsidian
 - Joplin

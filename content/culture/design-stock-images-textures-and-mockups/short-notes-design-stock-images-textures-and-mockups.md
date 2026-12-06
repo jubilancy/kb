@@ -11,7 +11,7 @@ source-set: "batch-1"
 sources: ["graphics.md (lines 6-83)", "quartz/other/eliana's notes/art/unsplash images.md (lines 5-78)"]
 aliases: []
 related: []
-word-count: 424
+word-count: 419
 draft: false
 ---
 
@@ -95,11 +95,6 @@ TODAY
 ## unsplash images
 
 <!-- source: quartz/other/eliana's notes/art/unsplash images.md (lines 5-78) -->
-
-```yaml
-tags:
-  - lists
-```
 
 ### Unsplash Links
 Beautiful, [free images](https://unsplash.com/license) gifted by the world’s most generous community of photographers. Better than any royalty free or stock photos.

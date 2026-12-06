@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Terminal-Dotfiles/zshrc.md (lines 6-167)"]
 aliases: ["guides/Terminal-Dotfiles/zshrc"]
 related: ["[[terminal-and-cli-guides]]", "[[awesome-terminal-terminal]]"]
-word-count: 742
+word-count: 735
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Terminal-Dotfiles/zshrc.md (lines 6-167) -->
-
-```yaml
-tags:
-  - guides
-  - terminal
-```
 
 ## .zshrc Configuration Reference Guide
 

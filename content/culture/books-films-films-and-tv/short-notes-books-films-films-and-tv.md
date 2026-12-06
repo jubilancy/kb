@@ -11,7 +11,7 @@ source-set: "batch-1"
 sources: ["reservoir/movies_3p4kj92ynv7jdm57q1x8_note.md (lines 1-67)", "quartz/other/eliana's notes/links/large sized book of movie posters.md (lines 8-35)", "quartz/kb/lists/list - youtube videos to watch.md (lines 1-205)"]
 aliases: []
 related: []
-word-count: 525
+word-count: 514
 draft: false
 ---
 
@@ -90,14 +90,6 @@ Psychic Self-Defense by Dion Fortune
 ## large sized book of movie posters
 
 <!-- source: quartz/other/eliana's notes/links/large sized book of movie posters.md (lines 8-35) -->
-
-```yaml
-tags:
-  - new-clippings
-  - book
-  - books
-  - webclips
-```
 
 - https://posteritati.com/category/book?srsltid=AfmBOopZz_LoP5T8YVADR03kStqg1Lzg_M4U5tA8YPPty8wMQkQsg2Bj
 - https://www.google.com/search?sa=X&sca_esv=ae1e161c6b0f2947&udm=14&biw=1470&bih=801&aic=0&sxsrf=ANbL-n4xVQ7LclmF--o-e2V80qYMYJbFyw:1774111576488&q=large-+%22format%22+book+film+posters&ved=2ahUKEwiGxrvSuLGTAxX_GFkFHYygMNwQ5t4CegQILBAB

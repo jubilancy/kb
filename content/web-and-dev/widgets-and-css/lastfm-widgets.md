@@ -11,21 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/lastfm-widgets.md (lines 10-73)"]
 aliases: ["note/lastfm-widgets"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[dev-to-guide-to-embeds]]"]
-word-count: 382
+word-count: 346
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/lastfm-widgets.md (lines 10-73) -->
-
-```yaml
-title: Last.fm API Widgets Kit
-tags:
-  - music
-  - api
-  - widgets
-  - streaming
-description: Third-party tools to embed your listening history, now playing status, and music stats across web, mobile, and streaming platforms
-```
 
 ## Last.fm API Widgets Kit
 

@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Rsync.md (lines 5-40)"]
 aliases: ["tools/Rsync"]
 related: ["[[programming-languages-and-frameworks]]", "[[path]]"]
-word-count: 382
+word-count: 376
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Rsync.md (lines 5-40) -->
-
-```yaml
-title: RSync
-compartir: true
-```
 
 ## `--quiet`
 

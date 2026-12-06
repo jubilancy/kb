@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Alternative-Tools/free-rss-feed-generator-alternatives.md (lines 5-396)"]
 aliases: ["guides/Alternative-Tools/free-rss-feed-generator-alternatives"]
 related: ["[[rss-and-feeds]]", "[[scratch-paper]]"]
-word-count: 2652
+word-count: 2647
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Alternative-Tools/free-rss-feed-generator-alternatives.md (lines 5-396) -->
-
-```yaml
-tags:
-  - guides
-```
 
 ## Free RSS Feed Generator Alternatives
 *Created: 4/24/2026, 12:41:25 PM*

@@ -11,22 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/published/literature-reference-encyclopedia.md (lines 11-316)"]
 aliases: ["literature-reference-encyclopedia"]
 related: ["[[films-books-and-reading]]", "[[list-literary-sources]]"]
-word-count: 7242
+word-count: 7222
 draft: false
 ---
 
 <!-- source: quartz/published/literature-reference-encyclopedia.md (lines 11-316) -->
-
-```yaml
-title: Literature Notes — Organized
-date: 2026-11-05
-tags:
-  - research-notes
-  - november-2026
-  - obsidian
-  - wiki
-  - reference-encyclopedia
-```
 
 ## Contents
 

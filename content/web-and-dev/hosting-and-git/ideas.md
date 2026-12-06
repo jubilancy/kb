@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/git/ideas.md (lines 5-126)"]
 aliases: ["code/git/ideas"]
 related: ["[[self-hosting-and-web-infra]]", "[[gitingest]]"]
-word-count: 706
+word-count: 701
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/git/ideas.md (lines 5-126) -->
-
-```yaml
-tags:
-  - github
-```
 
 ## links
 - [ ] [GitHub README Stats Generator](https://gh-stats-gen.vercel.app/)  

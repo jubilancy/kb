@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/drafts/dev/arena list of notes and tools.md (lines 5-177)"]
 aliases: []
 related: ["[[web-tools-and-utilities]]", "[[web-dev-tools]]"]
-word-count: 670
+word-count: 665
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/drafts/dev/arena list of notes and tools.md (lines 5-177) -->
-
-```yaml
-tags:
-  - tools
-```
 
 ## arena discount
 Order summary

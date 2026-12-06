@@ -11,22 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/uses.tech-overview.md (lines 11-369)"]
 aliases: ["collections/dev-tools/uses.tech-overview"]
 related: ["[[web-tools-and-utilities]]", "[[top-smart-link-software]]"]
-word-count: 816
+word-count: 802
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/uses.tech-overview.md (lines 11-369) -->
 
-```yaml
-title: /uses
-source: https://uses.tech/
-created: 2026-02-03
-tags:
-  - new-clippings
-  - lists
-  - webclips
-  - dev-tools
-```
+- **source:** https://uses.tech/
 
 ## "a list of /uses pages detailing developer setups" from [uses.tech](https://uses.tech/)
 

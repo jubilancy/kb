@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Static Site Generators.md (lines 7-46)"]
 aliases: ["development/Static Site Generators"]
 related: ["[[programming-languages-and-frameworks]]", "[[ruff]]"]
-word-count: 426
+word-count: 394
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Static Site Generators.md (lines 7-46) -->
-
-```yaml
-title: Static Site Generators
-description: "Tools that generate a complete, static HTML-based website from raw data and templates, offering speed, security, and simplicity."
-compartir: true
-tags: [web-development, tools, jamstack, markdown]
-```
 
 Static Site Generators (SSGs) are applications that take your content, apply it to templates, and generate a set of purely static HTML, CSS, and JavaScript files. These files can then be served directly from a web server or a Content Delivery Network (CDN), resulting in websites that are incredibly fast, secure, and simple to host.
 

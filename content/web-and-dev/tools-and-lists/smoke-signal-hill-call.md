@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/smoke-signal-hill-call copy.md (lines 7-46)"]
 aliases: ["guides/smoke-signal-hill-call copy"]
 related: ["[[web-tools-and-utilities]]", "[[lorem-marksum]]"]
-word-count: 309
+word-count: 297
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/smoke-signal-hill-call copy.md (lines 7-46) -->
-
-```yaml
-title: "Smoke Signal Hill Call"
-date: 2026-04-25
-tags:
-  - guide
-```
 
 **TL;DR:** [Smoke Signal Hill Call](https://smoke.tel/) is a multi-language, web-based communication platform offering free, peer-to-peer video conferencing, encrypted messaging, and a suite of privacy-focused "gimmick" tools like emoji encryption and secret sharing.
 

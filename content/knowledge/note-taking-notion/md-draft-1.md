@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["md-draft-1.md (lines 5-1321)"]
 aliases: ["md-draft-1"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[notes-notion-tools]]"]
-word-count: 3214
+word-count: 3209
 draft: false
 ---
 
 <!-- source: md-draft-1.md (lines 5-1321) -->
-
-```yaml
-tags:
-  - eliana-mataroa-blog
-```
 
 ## md draft 1
 

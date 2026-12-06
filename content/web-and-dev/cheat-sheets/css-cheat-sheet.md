@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/CSS Cheat Sheet.md (lines 7-164)"]
 aliases: ["references/CSS Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[cli-commands-cheat-sheet]]"]
-word-count: 510
+word-count: 485
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/CSS Cheat Sheet.md (lines 7-164) -->
-
-```yaml
-title: CSS Cheat Sheet
-description: "A quick reference for common CSS selectors, properties, and layout techniques."
-compartir: true
-tags: [css, language, cheat-sheet, web-development]
-```
 
 This cheat sheet provides a quick reference for the most common selectors and properties in \[\[CSS|CSS\]\].
 

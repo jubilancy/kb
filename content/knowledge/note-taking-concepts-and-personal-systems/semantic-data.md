@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Semantic Data.md (lines 7-45)"]
 aliases: ["concepts/Semantic Data"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[scope-of-work]]"]
-word-count: 449
+word-count: 423
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Semantic Data.md (lines 7-45) -->
-
-```yaml
-title: Semantic Data
-description: "Data structures that emphasize meaning and context through explicit relationships and ontological frameworks."
-compartir: true
-tags: [data, semantics, knowledge-representation, ontology]
-```
 
 **Semantic data** is information that has been structured to **explicitly encode meaning and context** rather than merely storing raw values. This approach transforms data from simple storage into a **knowledge representation system** that preserves the significance and relationships inherent in real-world information.
 

@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/top-smart-link-software.md (lines 6-29)"]
 aliases: ["collections/dev-tools/top-smart-link-software"]
 related: ["[[web-tools-and-utilities]]", "[[tiny-helpers]]"]
-word-count: 534
+word-count: 527
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/top-smart-link-software.md (lines 6-29) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 1. [Bitly](https://webcatalog.io/en/apps/bitly)[Bitly is a URL shortening and link management platform that simplifies link sharing, offers analytics, and supports branded links and QR codes for users and marketers.](https://webcatalog.io/en/apps/bitly)
 2. [Bandzoogle](https://webcatalog.io/en/apps/bandzoogle)[Bandzoogle helps musicians create websites to promote their music, sell tickets and merchandise, manage mailing lists, and track fan engagement.](https://webcatalog.io/en/apps/bandzoogle)

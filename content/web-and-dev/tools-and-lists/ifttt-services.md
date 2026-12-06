@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/ifttt-services.md (lines 6-975)"]
 aliases: ["collections/dev-tools/ifttt-services"]
 related: ["[[web-tools-and-utilities]]", "[[hidden-gem-tracking-apps]]"]
-word-count: 2926
+word-count: 2919
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/ifttt-services.md (lines 6-975) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 * 5-Minute Crafts
 * The Verge on YouTube

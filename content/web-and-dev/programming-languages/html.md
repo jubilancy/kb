@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/HTML.md (lines 7-236)"]
 aliases: ["languages/HTML"]
 related: ["[[programming-languages-and-frameworks]]", "[[golang]]"]
-word-count: 716
+word-count: 683
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/HTML.md (lines 7-236) -->
-
-```yaml
-title: HTML
-description: "HyperText Markup Language (HTML) is the standard markup language for creating web pages, defining the structure and semantic meaning of web content."
-compartir: true
-tags: [web-development, language, markup]
-```
 
 HTML (HyperText Markup Language) is the standard \[\[Markup Language|markup language\]\] for creating web pages. It defines the structure and semantic meaning of web content using elements represented by tags. HTML describes the content's purpose and meaning rather than its visual appearance, which is handled by CSS.
 

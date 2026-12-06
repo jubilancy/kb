@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Git Cheat Sheet.md (lines 7-152)"]
 aliases: ["references/Git Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[espanso-cheat-sheet]]"]
-word-count: 522
+word-count: 497
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Git Cheat Sheet.md (lines 7-152) -->
-
-```yaml
-title: Git Cheat Sheet
-description: "A quick reference for essential Git commands for version control."
-compartir: true
-tags: [git, version-control, cheat-sheet, development, tools]
-```
 
 This cheat sheet provides a quick reference for the most common commands in \[\[Git\]\].
 

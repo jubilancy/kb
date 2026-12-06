@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/types of gaming.md (lines 7-282)"]
 aliases: ["collections/lists/types of gaming"]
 related: ["[[web-tools-and-utilities]]", "[[apps-2]]"]
-word-count: 569
+word-count: 558
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/lists/types of gaming.md (lines 7-282) -->
-
-```yaml
-title: "types of gaming"
-date: 2026-04-25
-tags:
-  - tags-list
-```
 
 * 99-nights-in-the-forest-community
 * 99-nights-in-the-forest-discord

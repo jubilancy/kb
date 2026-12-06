@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Web-Development/comprehensive-guide-to-website-platforms.md (lines 6-68)"]
 aliases: ["guides/Web-Development/comprehensive-guide-to-website-platforms"]
 related: ["[[astro-quartz-and-static-sites]]", "[[cms]]"]
-word-count: 645
+word-count: 638
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Web-Development/comprehensive-guide-to-website-platforms.md (lines 6-68) -->
-
-```yaml
-tags:
-  - guides
-  - webweaving
-```
 
 ## TL;DR: Website Platforms Guide
 

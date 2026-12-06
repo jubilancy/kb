@@ -11,19 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/gratitude.md (lines 6-35)", "llm-raw-1/languages/logical-fallacies.md (lines 6-15)", "llm-raw-1/languages/phrases.md (lines 6-73)", "llm-raw-1/meta/file-types.md (lines 6-8)", "llm-raw-1/meta/import-source.md (lines 6-105)", "llm-raw-1/meta/tone-tags.md (lines 6-29)", "llm-raw-3/collections/dictionary/synonyms-for-enchantment copy.md (lines 4-37)", "llm-raw-3/collections/lists/Gratitude List.md (lines 1-59)", "llm-raw-3/collections/lists/phrases.md (lines 5-23)", "llm-raw-3/collections/reference-and-language/rare-and-beautiful-words.md (lines 6-10)"]
 aliases: []
 related: []
-word-count: 1243
+word-count: 1189
 draft: false
 ---
 
 ## gratitude
 
 <!-- source: llm-raw-1/languages/gratitude.md (lines 6-35) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
 
 - [A comfy bed](https://en.wikipedia.org/wiki/Bed)
 - [A good pair of converse](https://www.google.com/search?q=https://en.wikipedia.org/wiki/Converse_\(shoe\))
@@ -60,12 +54,6 @@ tags:
 
 <!-- source: llm-raw-1/languages/logical-fallacies.md (lines 6-15) -->
 
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
-
 - Ad nauseam
 - Ad Hominem
 - Red Herring
@@ -80,12 +68,6 @@ tags:
 ## phrases
 
 <!-- source: llm-raw-1/languages/phrases.md (lines 6-73) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
 
 - a constellation  
 - abundant blue  
@@ -160,12 +142,6 @@ tags:
 
 <!-- source: llm-raw-1/meta/file-types.md (lines 6-8) -->
 
-```yaml
-tags:
-  - lists
-  - data-and-taxonomy
-```
-
 - domain.cert.pem
 - private.key.pem
 - public.key.pem
@@ -173,12 +149,6 @@ tags:
 ## import source
 
 <!-- source: llm-raw-1/meta/import-source.md (lines 6-105) -->
-
-```yaml
-tags:
-  - lists
-  - archives-and-resources
-```
 
 - Apple Numbers
 - Asana
@@ -284,12 +254,6 @@ tags:
 ## tone tags
 
 <!-- source: llm-raw-1/meta/tone-tags.md (lines 6-29) -->
-
-```yaml
-tags:
-  - lists
-  - data-and-taxonomy
-```
 
 * ✔ J = Joking
 * ✔ HJ = half Joking
@@ -420,11 +384,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/lists/phrases.md (lines 5-23) -->
 
-```yaml
-tags:
-  - docs-eliana-lol-content
-```
-
 a constellation  
 abundant blue  
 firefly sanctuary  
@@ -447,12 +406,6 @@ world is a garden
 ## rare and beautiful words
 
 <!-- source: llm-raw-3/collections/reference-and-language/rare-and-beautiful-words.md (lines 6-10) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
 
 *   **[126 Rare Words with Beautiful Meanings](https://www.yourtango.com/2021344054/rare-words-beautiful-meanings)**: A highly curated list that includes words like *apricity* (winter sun warmth) and *psithurism* (the sound of wind in trees).
 *   **[150 'Wondrous' Aesthetic Words](https://parade.com/living/aesthetic-words)**: This list categorizes words by their "vibe," such as those related to cooking, physical appearance, or tranquility, making it very easy to find words that fit a specific mood.

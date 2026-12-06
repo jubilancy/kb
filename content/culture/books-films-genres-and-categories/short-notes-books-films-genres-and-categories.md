@@ -11,18 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/blinkist categories.md (lines 5-35)", "llm-raw-3/collections/lists/types of books.md (lines 7-73)", "llm-raw-3/collections/media-and-culture/culture/Lost Media.md (lines 6-17)", "llm-raw-3/collections/media-and-culture/culture/cancelled media.md (lines 7-57)", "llm-raw-3/collections/media-and-culture/culture/the-pulitzer-prize-winners-and-finalists.md (lines 7-99)", "llm-raw-3/collections/media-and-culture/movie/top-15-film-directors-of-all-time.md (lines 6-22)", "llm-raw-3/collections/media-and-culture/xanadu.md (lines 30-58)"]
 aliases: []
 related: []
-word-count: 1078
+word-count: 944
 draft: false
 ---
 
 ## blinkist categories
 
 <!-- source: llm-raw-3/collections/lists/blinkist categories.md (lines 5-35) -->
-
-```yaml
-tags:
-  - blinkist
-```
 
 [Biography And History](https://www.blinkist.com/en/content/categories/biography-and-history-en)
 [Biography And Memoir](https://www.blinkist.com/en/content/categories/biography-and-memoir-en)
@@ -59,13 +54,6 @@ tags:
 ## types of books
 
 <!-- source: llm-raw-3/collections/lists/types of books.md (lines 7-73) -->
-
-```yaml
-title: "types of books"
-date: 2026-04-25
-tags:
-  - tags-list
-```
 
 * addictions
 * agrippa
@@ -138,12 +126,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/media-and-culture/culture/Lost Media.md (lines 6-17) -->
 
-```yaml
-tags:
-  - lists
-  - media-and-culture
-```
-
 1. ﻿﻿﻿The rest of the Dead Sea Scrolls (68 CE)
 2. ﻿﻿﻿Metropolis original cut (1927)
 3. ﻿﻿﻿Book of the Wars of the Lord (referenced in
@@ -160,13 +142,6 @@ tags:
 ## cancelled media
 
 <!-- source: llm-raw-3/collections/media-and-culture/culture/cancelled media.md (lines 7-57) -->
-
-```yaml
-tags:
-  - lists
-  - listing
-  - media-and-culture
-```
 
 - Yandhi
 - Popeye MovieSB
@@ -222,13 +197,6 @@ tags:
 ## the pulitzer prize winners and finalists
 
 <!-- source: llm-raw-3/collections/media-and-culture/culture/the-pulitzer-prize-winners-and-finalists.md (lines 7-99) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - media-and-culture
-```
 
 Journalism
 
@@ -328,12 +296,6 @@ Special Citations
 
 <!-- source: llm-raw-3/collections/media-and-culture/movie/top-15-film-directors-of-all-time.md (lines 6-22) -->
 
-```yaml
-tags:
-  - lists
-  - media-and-culture
-```
-
 1. ﻿﻿﻿Andrei Tarkovsky
 2. ﻿﻿﻿Ingmar Bergman
 3. ﻿﻿﻿Akira Kurosawa
@@ -356,35 +318,7 @@ tags:
 
 <!-- source: llm-raw-3/collections/media-and-culture/xanadu.md (lines 30-58) -->
 
-```yaml
-title: "Ted Nelson | Xanadu: The Original Hypertext And Interactive Multimedia System"
-source: https://xanadu.com.au/ted/
-author:
-  - "[[Ted Nelson]]"
-published:
-created: 2025-12-06
-description: Explore Ted Nelson’s vision for Xanadu, the pioneering hypertext and interactive multimedia system, and discover his work on ZigZag, transpublishing, and the web.
-tags:
-  - clippings
-  - ted-nelson
-  - xanadu
-  - hypertext
-  - hypermedia
-  - transpublishing
-  - zigzag
-  - computing-history
-  - interactive-multimedia
-  - software-design
-  - information-systems
-  - web-history
-  - clippings
-  - hypertext
-  - Ted Nelson
-  - Xanadu hypertext
-  - interactive multimedia
-  - ZigZag
-  - transpublishing
-```
+- **source:** https://xanadu.com.au/ted/
 
 01.07.26 (d101z)
 

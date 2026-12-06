@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/Javascript.md (lines 7-59)"]
 aliases: ["languages/Javascript"]
 related: ["[[programming-languages-and-frameworks]]", "[[html]]"]
-word-count: 522
+word-count: 487
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/Javascript.md (lines 7-59) -->
-
-```yaml
-title: JavaScript
-description: "A high-level, dynamic, and interpreted programming language that, alongside HTML and CSS, is one of the core technologies of the World Wide Web."
-compartir: true
-tags: [language, web-development, frontend, backend]
-```
 
 JavaScript (JS) is a versatile programming language that enables interactive web pages. While initially created for client-side scripting in web browsers, its use has expanded to server-side programming with \[\[Nodejs|Node.js\]\], mobile apps, and desktop applications.
 

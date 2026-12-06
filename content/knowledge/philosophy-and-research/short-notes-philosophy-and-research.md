@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/research/Further Reading on Medieval History and Film.md (lines 1-12)", "llm-raw-1/garden/research/Topics on Medieval and Early Modern.md (lines 6-106)", "llm-raw-1/garden/research/unexplained historical events.md (lines 6-31)"]
 aliases: []
 related: []
-word-count: 477
+word-count: 463
 draft: false
 ---
 
@@ -35,12 +35,6 @@ Scott Manning's bibliography is the starting point here for English language mat
 ## Topics on Medieval and Early Modern
 
 <!-- source: llm-raw-1/garden/research/Topics on Medieval and Early Modern.md (lines 6-106) -->
-
-```yaml
-tags:
-  - lists
-  - research
-```
 
 ### TL;DR: 100 Tags for Medieval History & Women's Studies
 - [medievalhistory](https://en.wikipedia.org/wiki/Medieval_history)
@@ -147,12 +141,6 @@ tags:
 ## unexplained historical events
 
 <!-- source: llm-raw-1/garden/research/unexplained historical events.md (lines 6-31) -->
-
-```yaml
-tags:
-  - garden
-  - iceberg
-```
 
 - Disappearance of Amelia Earhart
 - The Mary Celeste

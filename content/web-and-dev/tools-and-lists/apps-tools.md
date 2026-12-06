@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/apps.md (lines 7-2628)"]
 aliases: ["collections/dev-tools/apps"]
 related: ["[[web-tools-and-utilities]]", "[[apps-gallery]]"]
-word-count: 6003
+word-count: 5994
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/apps.md (lines 7-2628) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-title: apps
-```
 
 ## A–C
 

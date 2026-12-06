@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/lorem-marksum copy.md (lines 6-52)"]
 aliases: ["guides/lorem-marksum copy"]
 related: ["[[web-tools-and-utilities]]", "[[floccus]]"]
-word-count: 345
+word-count: 338
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/lorem-marksum copy.md (lines 6-52) -->
-
-```yaml
-tags:
-  - guides
-  - markdown
-```
 
 ## Icelon hospes tamen et
 

@@ -11,18 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Windows Subsystem Linux.md (lines 5-16)"]
 aliases: []
 related: []
-word-count: 57
+word-count: 48
 draft: false
 ---
 
 ## Windows Subsystem Linux
 
 <!-- source: llm-raw-1/tools/Windows Subsystem Linux.md (lines 5-16) -->
-
-```yaml
-title: Windows Subsystem for Linux
-compartir: true
-```
 
 ### Navigating
 

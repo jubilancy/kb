@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/webcatalog.md (lines 7-1530)"]
 aliases: ["collections/dev-tools/webcatalog"]
 related: ["[[web-tools-and-utilities]]", "[[uses-tech-overview]]"]
-word-count: 6672
+word-count: 6663
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/webcatalog.md (lines 7-1530) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - dev-tools
-```
 
 - # Categories
 - Search

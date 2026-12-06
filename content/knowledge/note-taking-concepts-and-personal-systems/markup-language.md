@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Markup Language.md (lines 7-54)"]
 aliases: ["concepts/Markup Language"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[emergent-learning]]"]
-word-count: 336
+word-count: 306
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Markup Language.md (lines 7-54) -->
-
-```yaml
-title: Markup Language
-description: "A system for annotating text to define structure, formatting, and presentation of web documents using standardized tags and codes."
-compartir: true
-tags: [web-development, concepts]
-```
 
 A **markup language** is a system for annotating text to define the structure, formatting, and presentation of documents on the web. It uses tags or codes to indicate the purpose or function of different elements within the document, such as headings, paragraphs, links, and images.
 

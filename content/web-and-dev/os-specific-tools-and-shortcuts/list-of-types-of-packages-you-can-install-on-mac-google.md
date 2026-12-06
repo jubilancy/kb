@@ -11,22 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/list of types of packages you can install on mac - Google Search.md (lines 11-472)"]
 aliases: []
 related: ["[[web-tools-and-utilities]]", "[[shortcuts-notes]]"]
-word-count: 1621
+word-count: 1598
 draft: false
 ---
 
 <!-- source: quartz/kb/lists/list of types of packages you can install on mac - Google Search.md (lines 11-472) -->
 
-```yaml
-title: "list of types of packages you can install on mac - Google Search"
-source: "https://www.google.com/search?q=list+of+types+of+packages+you+can+install+on+mac&client=safari&sca_esv=f3c15013da1a5a7a&rls=en&sxsrf=AE3TifPPqDd0AcNNWxFakUnj_yj-uWsJhA%3A1765214888997&ei=qAo3aa6_PJXa5NoPz-TNiAE&ved=0ahUKEwius6Tzwa6RAxUVLVkFHU9yExEQ4dUDCBM&uact=5&oq=list+of+types+of+packages+you+can+install+on+mac&gs_lp=Egxnd3Mtd2l6LXNlcnAiMGxpc3Qgb2YgdHlwZXMgb2YgcGFja2FnZXMgeW91IGNhbiBpbnN0YWxsIG9uIG1hYzIFECEYoAEyBRAhGKABMgUQIRigATIFECEYoAFImzpQwBhY6jhwBHgBkAEAmAHYAqABtByqAQgwLjIxLjEuMbgBA8gBAPgBAZgCGaACuRrCAgoQABiwAxjWBBhHwgIGEAAYFhgewgILEAAYgAQYhgMYigXCAggQABiABBiiBMICCBAAGKIEGIkFwgIFEAAY7wXCAgUQIRirAsICBRAhGJ8FmAMAiAYBkAYIkgcGNC4yMC4xoAe4iAGyBwYwLjIwLjG4B4YawgcGMi0xNy44yAenAYAIAA&sclient=gws-wiz-serp"
-author:
-published:
-created: 2025-12-08
-description:
-tags:
-  - "clippings"
-```
+- **source:** "https://www.google.com/search?q=list+of+types+of+packages+you+can+install+on+mac&client=safari&sca_esv=f3c15013da1a5a7a&rls=en&sxsrf=AE3TifPPqDd0AcNNWxFakUnj_yj-uWsJhA%3A1765214888997&ei=qAo3aa6_PJXa5NoPz-TNiAE&ved=0ahUKEwius6Tzwa6RAxUVLVkFHU9yExEQ4dUDCBM&uact=5&oq=list+of+types+of+packages+you+can+install+on+mac&gs_lp=Egxnd3Mtd2l6LXNlcnAiMGxpc3Qgb2YgdHlwZXMgb2YgcGFja2FnZXMgeW91IGNhbiBpbnN0YWxsIG9uIG1hYzIFECEYoAEyBRAhGKABMgUQIRigATIFECEYoAFImzpQwBhY6jhwBHgBkAEAmAHYAqABtByqAQgwLjIxLjEuMbgBA8gBAPgBAZgCGaACuRrCAgoQABiwAxjWBBhHwgIGEAAYFhgewgILEAAYgAQYhgMYigXCAggQABiABBiiBMICCBAAGKIEGIkFwgIFEAAY7wXCAgUQIRirAsICBRAhGJ8FmAMAiAYBkAYIkgcGNC4yMC4xoAe4iAGyBwYwLjIwLjG4B4YawgcGMi0xNy44yAenAYAIAA&sclient=gws-wiz-serp"
 
 ## Accessibility Links
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Arpeggio.md (lines 7-143)"]
 aliases: ["creative/Arpeggio"]
 related: ["[[writing-music-theory-and-ascii-art]]"]
-word-count: 671
+word-count: 642
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/Arpeggio.md (lines 7-143) -->
-
-```yaml
-title: Arpeggio
-description: "Understanding and playing arpeggios - broken chords played one note at a time for guitar and piano."
-compartir: true
-tags: [music, technique, guitar, piano]
-```
 
 An **arpeggio** is a type of \[\[Chords|broken chord\]\] in which the notes that compose a chord are individually sounded in a progressive rising or descending order. The word "arpeggio" comes from the Italian word "arpeggiare," which means "to play like a harp."
 

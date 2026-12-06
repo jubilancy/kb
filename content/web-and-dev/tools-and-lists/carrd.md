@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/carrd.md (lines 6-120)"]
 aliases: ["collections/dev-tools/carrd"]
 related: ["[[web-tools-and-utilities]]", "[[apps-tools]]"]
-word-count: 417
+word-count: 410
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/carrd.md (lines 6-120) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 Resource Carrds
 - [resource](https://resource.ju.mp/) - great abundance of cool resources and snazzy aes

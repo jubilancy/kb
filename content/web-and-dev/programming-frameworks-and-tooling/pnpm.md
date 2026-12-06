@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/PNPM.md (lines 7-55)"]
 aliases: ["development/PNPM"]
 related: ["[[programming-languages-and-frameworks]]", "[[nodejs]]"]
-word-count: 396
+word-count: 368
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/PNPM.md (lines 7-55) -->
-
-```yaml
-title: pnpm
-description: "A fast, disk space-efficient package manager for JavaScript that uses a content-addressable store to manage dependencies."
-compartir: true
-tags: [javascript, nodejs, tools, development]
-```
 
 pnpm is a package manager for \[\[Nodejs|Node.js\]\] that stands for "performant npm." It is designed to be faster and more disk space-efficient than \[\[NPM\]\] and Yarn. Its key innovation is the way it structures the `node_modules` directory and shares dependencies between projects.
 

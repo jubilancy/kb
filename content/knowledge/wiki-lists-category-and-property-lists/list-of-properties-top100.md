@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/list-of-properties-top100.md (lines 5-142)"]
 aliases: ["wiki/list-of-properties-top100"]
 related: ["[[wikipedia-reference-lists]]", "[[list-of-free-online-resources]]"]
-word-count: 961
+word-count: 956
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/list-of-properties-top100.md (lines 5-142) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://www.wikidata.org/wiki/Wikidata:Database_reports/List_of_properties/Top100#bodyContent)
 

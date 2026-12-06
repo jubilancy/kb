@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/beautifulsoup4 copy.md (lines 6-183)"]
 aliases: ["guides/beautifulsoup4 copy"]
 related: ["[[terminal-and-cli-guides]]", "[[zshrc]]"]
-word-count: 643
+word-count: 636
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/beautifulsoup4 copy.md (lines 6-183) -->
-
-```yaml
-tags:
-  - guides
-  - terminal
-```
 
 ## BeautifulSoup4 (bs4) Reference Guide
 

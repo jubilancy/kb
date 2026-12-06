@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/categories.md (lines 6-2435)"]
 aliases: ["collections/categories"]
 related: ["[[wikipedia-reference-lists]]", "[[wiki-2]]"]
-word-count: 12175
+word-count: 12168
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/categories.md (lines 6-2435) -->
-
-```yaml
-tags:
-  - lists
-  - book
-```
 
 - [3D Images And Optical Illusions](https://www.biblio.com/subjects/3d-images-and-optical-illusions/1171)
 - [3D Printing](https://www.biblio.com/subjects/3d-printing/2698)

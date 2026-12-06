@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/writing/Grammar.md (lines 5-70)"]
 aliases: ["writing/Grammar"]
 related: ["[[writing-music-theory-and-ascii-art]]"]
-word-count: 574
+word-count: 568
 draft: false
 ---
 
 <!-- source: llm-raw-1/writing/Grammar.md (lines 5-70) -->
-
-```yaml
-title: Grammar
-compartir: true
-```
 
 ## Singular Pluralities
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/free-online-tools.md (lines 7-593)"]
 aliases: ["collections/dev-tools/free-online-tools"]
 related: ["[[web-tools-and-utilities]]", "[[file-format-converters-on-ezgif]]"]
-word-count: 9751
+word-count: 9742
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/free-online-tools.md (lines 7-593) -->
-
-```yaml
-tags:
-  - lists
-  - tools
-  - dev-tools
-```
 
 *  [# JSON Prettify](https://www.testmuai.com/free-online-tools/json-prettify/): Free online tool to format and prettify JSON content
 *  [# JSON Minify](https://www.testmuai.com/free-online-tools/json-minify/): Free online tool to minify JSON Content

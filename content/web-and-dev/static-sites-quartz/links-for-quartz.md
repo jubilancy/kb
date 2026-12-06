@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/links/links for quartz.md (lines 5-768)"]
 aliases: []
 related: ["[[astro-quartz-and-static-sites]]", "[[quartz-themes]]"]
-word-count: 780
+word-count: 775
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/links/links for quartz.md (lines 5-768) -->
-
-```yaml
-tags:
-  - links
-```
 
 cp -r content /tmp/quartz-content
 

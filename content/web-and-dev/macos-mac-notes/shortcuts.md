@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/ios/shortcuts.md (lines 6-88)"]
 aliases: ["ios/shortcuts"]
 related: ["[[macos-and-apple-tools]]"]
-word-count: 1023
+word-count: 1015
 draft: false
 ---
 
 <!-- source: llm-raw-1/ios/shortcuts.md (lines 6-88) -->
-
-```yaml
-title: iOS shortcuts
-tags:
-  - lists
-```
 
 - [Shortcuts Console LoggerA free console logger for writing debug messages within shortcuts. 105 1](https://routinehub.co/shortcut/24384)
 - [Manic EMU Backup/ExportBackup your Manic Emulator files in custom batches. 145 0](https://routinehub.co/shortcut/24487)

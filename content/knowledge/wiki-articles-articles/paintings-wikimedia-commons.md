@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/paintings-wikimedia-commons.md (lines 5-329)"]
 aliases: ["wiki/paintings-wikimedia-commons"]
 related: ["[[saved-wikipedia-articles]]", "[[little-birds-short-story-collection]]"]
-word-count: 1415
+word-count: 1410
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/paintings-wikimedia-commons.md (lines 5-329) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 Title: Category:Paintings - Wikimedia Commons
 

@@ -11,21 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tutorials/Publish Logseq Graph GitHub.md (lines 10-92)"]
 aliases: ["tutorials/Publish Logseq Graph GitHub"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[read-it-later]]"]
-word-count: 430
+word-count: 394
 draft: false
 ---
 
 <!-- source: llm-raw-1/tutorials/Publish Logseq Graph GitHub.md (lines 10-92) -->
-
-```yaml
-title: Publish a Logseq Graph to GitHub Pages
-description: Step-by-step guide to publish your Logseq knowledge graph as a public website using GitHub Pages.
-date: 2024-07-22
-difficulty: Beginner
-compartir: true
-category: Tutorials
-tags: [tutorial,logseq]
-```
 
 Logseq is a powerful open-source knowledge management tool that emphasizes bidirectional linking and block-level editing. Sharing your graph publicly can be a great way to showcase your knowledge or collaborate with others.
 

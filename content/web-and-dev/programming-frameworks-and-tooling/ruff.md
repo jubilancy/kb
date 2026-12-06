@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Ruff.md (lines 7-62)"]
 aliases: ["development/Ruff"]
 related: ["[[programming-languages-and-frameworks]]", "[[pnpm]]"]
-word-count: 403
+word-count: 366
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Ruff.md (lines 7-62) -->
-
-```yaml
-title: Ruff
-description: "An extremely fast Python linter and code formatter, written in Rust, designed to be a near drop-in replacement for a suite of other tools."
-compartir: true
-tags: [python, tools, development, linter, performance]
-```
 
 Ruff is a modern, high-performance tool for \[\[Python\]\] development that combines the functionality of a linter and a code formatter. Written in Rust, it is designed to be orders of magnitude faster than existing tools like Flake8, isort, and Black.
 

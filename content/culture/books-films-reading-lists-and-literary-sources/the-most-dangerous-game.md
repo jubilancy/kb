@@ -11,25 +11,14 @@ source-set: "batch-1"
 sources: ["quartz/published/the-most-dangerous-game.md (lines 14-206)"]
 aliases: ["the-most-dangerous-game"]
 related: ["[[films-books-and-reading]]", "[[literature-reference-encyclopedia]]"]
-word-count: 1557
+word-count: 1539
 draft: false
 ---
 
 <!-- source: quartz/published/the-most-dangerous-game.md (lines 14-206) -->
 
-```yaml
-title: The Most Dangerous Game
-source: https://en.wikipedia.org/wiki/The_Most_Dangerous_Game?useskin=vector#Adaptations
-author:
-published: 2004-04-28
-created: 2026-09-05
-description:
-tags:
-  - clippings
-  - Wikipedia
-  - book
-date: 2026-11-05
-```
+- **source:** https://en.wikipedia.org/wiki/The_Most_Dangerous_Game?useskin=vector#Adaptations
+- **published:** 2004-04-28
 
 ## Adaptations
 

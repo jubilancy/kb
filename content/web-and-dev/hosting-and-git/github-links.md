@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/github-links.md (lines 7-372)"]
 aliases: ["collections/dev-tools/github-links"]
 related: ["[[self-hosting-and-web-infra]]", "[[github-collections-hosting]]"]
-word-count: 918
+word-count: 909
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/github-links.md (lines 7-372) -->
-
-```yaml
-tags:
-  - lists
-  - links
-  - dev-tools
-```
 
 - [https://github.com/sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs)
 - [https://github.com/bcoe/awesome-cross-platform-nodejs](https://github.com/bcoe/awesome-cross-platform-nodejs)

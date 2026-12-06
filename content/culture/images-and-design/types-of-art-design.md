@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/types of art.md (lines 7-2570)"]
 aliases: ["collections/lists/types of art"]
 related: ["[[design-assets-and-fonts]]", "[[list-of-figma-colors]]"]
-word-count: 7829
+word-count: 7818
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/lists/types of art.md (lines 7-2570) -->
-
-```yaml
-title: "types of art"
-date: 2026-04-25
-tags:
-  - tags-list
-```
 
 * Aquatint
 * Baxter Process

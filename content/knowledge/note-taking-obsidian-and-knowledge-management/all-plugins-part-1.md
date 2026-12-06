@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Reference-Docs/all-plugins.md (lines 7-2758)"]
 aliases: ["all plugins", "guides/Reference-Docs/all-plugins"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[readitlater-plugin-for-obsidian]]"]
-word-count: 15019
+word-count: 15010
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Reference-Docs/all-plugins.md (lines 7-2758) -->
-
-```yaml
-tags:
-  - obsidian
-  - guide
-  - guides
-```
 
 [name](repo): [install](obsidian://show-plugin?id=id) → description
 - [Natural Language Dates](https://github.com/argenos/nldates-obsidian): [install](obsidian://show-plugin?id=nldates-obsidian) → Create date-links based on natural language.

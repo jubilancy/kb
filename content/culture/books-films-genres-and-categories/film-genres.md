@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/film-genres.md (lines 7-1647)", "llm-raw-3/collections/lists/film genres.md (lines 4-1644)"]
 aliases: ["meta/film-genres"]
 related: ["[[films-books-and-reading]]"]
-word-count: 3375
+word-count: 3365
 draft: false
 ---
 
 <!-- source: llm-raw-1/meta/film-genres.md (lines 7-1647) -->
-
-```yaml
-title: film genres
-tags:
-  - lists
-  - media-and-culture
-```
 
 - Teen Fantasy
 - Beauty Competition

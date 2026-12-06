@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/qlmarkdown-cli.md (lines 6-141)"]
 aliases: ["guides/qlmarkdown-cli"]
 related: ["[[terminal-and-cli-guides]]", "[[cat-terminal-commands-mac]]"]
-word-count: 737
+word-count: 730
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/qlmarkdown-cli.md (lines 6-141) -->
-
-```yaml
-tags:
-  - guides
-  - terminal
-```
 
 ## qlmarkdown_cli Reference Guide
 

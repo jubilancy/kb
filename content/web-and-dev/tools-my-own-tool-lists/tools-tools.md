@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/drafts/dev/tools.md (lines 5-209)"]
 aliases: []
 related: ["[[web-tools-and-utilities]]"]
-word-count: 936
+word-count: 931
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/drafts/dev/tools.md (lines 5-209) -->
-
-```yaml
-tags:
-  - tools
-```
 
 **tools** **☘︎** **tech**
 **notes: list of tools & apps**

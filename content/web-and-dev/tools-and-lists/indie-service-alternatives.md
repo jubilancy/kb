@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/indie-service-alternatives.md (lines 6-66)"]
 aliases: ["collections/dev-tools/indie-service-alternatives"]
 related: ["[[web-tools-and-utilities]]", "[[ifttt-services]]"]
-word-count: 394
+word-count: 387
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/indie-service-alternatives.md (lines 6-66) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 INDIE SERVICE ALTERNATIVES
 ==========================

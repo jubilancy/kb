@@ -11,23 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/web/POSSE.md (lines 4-534)"]
 aliases: ["note/web/POSSE"]
 related: ["[[astro-quartz-and-static-sites]]", "[[glitch-design]]"]
-word-count: 4707
+word-count: 4646
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/web/POSSE.md (lines 4-534) -->
 
-```yaml
-source: "https://indieweb.org/POSSE#Services"
-created: 2026-01-31
-description:
-  - "POSSE is an abbreviation for Publish (on your) Own Site"
-  - "Syndicate Elsewhere"
-  - "the practice of posting content on your own site first"
-  - "then publishing copies or sharing links to third parties (like social media silos) with original post links to provide viewers a path to directly interacting with your content."
-tags:
-  - "new-clippings"
-```
+- **source:** "https://indieweb.org/POSSE#Services"
 
 ## Software
 

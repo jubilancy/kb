@@ -11,31 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/obsidian/plugins/read-it-later.md (lines 20-169)"]
 aliases: ["obsidian/plugins/read-it-later"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[publish]]"]
-word-count: 435
+word-count: 385
 draft: false
 ---
 
 <!-- source: llm-raw-1/obsidian/plugins/read-it-later.md (lines 20-169) -->
-
-```yaml
-title: "Web Archiving and Content Capture Tools"
-description: "Exploration of ReadItLater plugin, Readability library, and template-based content management for Obsidian"
-date: 2026-08-09
-tags:
-  - web-clipping
-  - obsidian-plugin
-  - template-engine
-  - content-archiving
-  - markdown-conversion
-  - readability
-  - information-architecture
-  - knowledge-management
-categories:
-  - tools
-  - productivity
-  - knowledge-management
-slug: "web-archiving-obsidian-readability"
-```
 
 - [DominikPieper/obsidian-ReadItLater](https://github.com/DominikPieper/obsidian-ReadItLater?tab=readme-ov-file#template-engine)  
 - [mozilla/readability: A standalone version of the readability lib](https://github.com/mozilla/readability)  

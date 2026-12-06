@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/wiki.md (lines 5-1214)"]
 aliases: ["wiki/wiki"]
 related: ["[[wikipedia-reference-lists]]", "[[lists-of-films]]"]
-word-count: 2236
+word-count: 2231
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/wiki.md (lines 5-1214) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 ﻿**wiki**
 

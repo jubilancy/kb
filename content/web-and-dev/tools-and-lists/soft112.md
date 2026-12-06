@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/soft112.md (lines 6-235)"]
 aliases: ["collections/dev-tools/soft112"]
 related: ["[[web-tools-and-utilities]]", "[[product-hunt]]"]
-word-count: 688
+word-count: 681
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/soft112.md (lines 6-235) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 - [View All Updates](https://www.soft112.com/latest-updates.html)
 - [opera](https://search.soft112.com/opera.html)

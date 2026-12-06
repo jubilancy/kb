@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/types of websites.md (lines 7-127)"]
 aliases: ["collections/lists/types of websites"]
 related: ["[[web-tools-and-utilities]]", "[[types-of-gaming]]"]
-word-count: 381
+word-count: 370
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/lists/types of websites.md (lines 7-127) -->
-
-```yaml
-title: "types of websites"
-date: 2026-04-25
-tags:
-  - tags-list
-```
 
 * tag: guide
 * tag: sveltekit

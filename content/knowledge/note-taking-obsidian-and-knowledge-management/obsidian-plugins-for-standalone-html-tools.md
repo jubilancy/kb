@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Obsidian/obsidian-plugins-for-standalone-html-tools.md (lines 7-111)"]
 aliases: ["guides/Obsidian/obsidian-plugins-for-standalone-html-tools"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[obsidian-configs-to-do]]"]
-word-count: 858
+word-count: 844
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Obsidian/obsidian-plugins-for-standalone-html-tools.md (lines 7-111) -->
-
-```yaml
-title: "Obsidian Plugins For Standalone Html Tools"
-date: 2026-04-25
-tags:
-  - obsidian
-```
 
 ## TL;DR
 

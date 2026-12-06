@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/alternatives.md (lines 6-263)"]
 aliases: ["collections/dev-tools/alternatives"]
 related: ["[[web-tools-and-utilities]]", "[[google-for-developers-apps]]"]
-word-count: 707
+word-count: 700
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/alternatives.md (lines 6-263) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 ## Categories
 * [AI Tools & Services](https://alternativeto.net/category/ai-tools/)

@@ -11,18 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/sitemaps/the guardian/list - guardianbookshop 500+ categories.md (lines 7-582)"]
 aliases: []
 related: ["[[films-books-and-reading]]", "[[non-fiction-genres]]"]
-word-count: 597
+word-count: 588
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/sitemaps/the guardian/list - guardianbookshop 500+ categories.md (lines 7-582) -->
-
-```yaml
-tags:
-  - lists
-  - book
-  - books
-```
 
 https://guardianbookshop.com/
 https://guardianbookshop.com/about-guardian-faber/

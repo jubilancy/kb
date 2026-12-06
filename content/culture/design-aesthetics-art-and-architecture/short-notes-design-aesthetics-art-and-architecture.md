@@ -11,7 +11,7 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/list - new media art.md (lines 8-46)", "quartz/kb/research/architecture.md (lines 1-75)"]
 aliases: []
 related: []
-word-count: 380
+word-count: 372
 draft: false
 ---
 
@@ -19,13 +19,7 @@ draft: false
 
 <!-- source: quartz/kb/lists/list - new media art.md (lines 8-46) -->
 
-```yaml
-source: "https://en.wikipedia.org/wiki/New_media_art?useskin=vector"
-created: 2026-03-02
-tags:
-  - "new-clippings"
-kind: "obsidian-clipper"
-```
+- **source:** "https://en.wikipedia.org/wiki/New_media_art?useskin=vector"
 
 ### Types
 

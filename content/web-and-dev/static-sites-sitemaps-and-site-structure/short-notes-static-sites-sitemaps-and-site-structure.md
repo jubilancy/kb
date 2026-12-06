@@ -11,7 +11,7 @@ source-set: "batch-1"
 sources: ["pagecord_sitemap.md (lines 6-76)", "quartz/kb/research/neocities-sitemap.md (lines 6-23)", "tinydot-export/index.md (lines 46-83)", "list-of-shortcodes.md (lines 5-38)"]
 aliases: []
 related: []
-word-count: 494
+word-count: 489
 draft: false
 ---
 
@@ -195,11 +195,6 @@ theme.toggle: 'true'
 ## list of shortcodes
 
 <!-- source: list-of-shortcodes.md (lines 5-38) -->
-
-```yaml
-tags:
-  - eliana-mataroa-blog
-```
 
 ### list-of-shortcodes
 

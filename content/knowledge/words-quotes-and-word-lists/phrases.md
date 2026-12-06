@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/reference-and-language/phrases.md (lines 7-206)"]
 aliases: ["collections/reference-and-language/phrases"]
 related: ["[[vocabulary-and-quotes]]", "[[customink]]"]
-word-count: 2661
+word-count: 2652
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/reference-and-language/phrases.md (lines 7-206) -->
-
-```yaml
-tags:
-  - docs-eliana-lol-content
-  - lists
-  - reference-and-language
-```
 
 - a constellation  
 - abundant blue  

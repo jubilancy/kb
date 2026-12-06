@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/Music Platform Bulk Management Tools.md (lines 7-37)", "llm-raw-1/garden/tools/tools - music.md (lines 1-49)"]
 aliases: []
 related: []
-word-count: 481
+word-count: 472
 draft: false
 ---
 
 ## Music Platform Bulk Management Tools
 
 <!-- source: llm-raw-1/garden/tools/Music Platform Bulk Management Tools.md (lines 7-37) -->
-
-```yaml
-tags:
-  - lists
-  - music
-  - tools
-```
 
 1. [404 - Page Not Found](https://greasyfork.org/en/scripts/431168-add-star-rating-buttons-to-list-page)
 2. [404 - Page Not Found](https://greasyfork.org/en/scripts/433390-rym-genre-charts-toolkit)

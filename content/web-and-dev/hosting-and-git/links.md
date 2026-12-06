@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/git/links.md (lines 5-2312)"]
 aliases: ["code/git/links"]
 related: ["[[self-hosting-and-web-infra]]", "[[ideas]]"]
-word-count: 19543
+word-count: 19538
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/git/links.md (lines 5-2312) -->
-
-```yaml
-tags:
-  - github
-```
 
 - [Build software better, together](https://github.community/)
 - [danielsogl/awesome-cordova-plugins: Native features for mobile apps built with Cordova/PhoneGap and open web technologies. Complete with TypeScript support.](https://github.com/danielsogl/awesome-cordova-plugins)

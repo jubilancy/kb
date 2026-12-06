@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/JavaScript-Web-Tools/dev.to-guide-to-embeds.md (lines 9-273)"]
 aliases: ["guides/JavaScript-Web-Tools/dev.to-guide-to-embeds"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[csv-to-html]]"]
-word-count: 1178
+word-count: 1165
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/JavaScript-Web-Tools/dev.to-guide-to-embeds.md (lines 9-273) -->
 
-```yaml
-title: New Post - DEV Community
-source: https://dev.to/new#liquid
-created: 2026-02-06
-description:
-tags:
-  - new-clippings
-```
+- **source:** https://dev.to/new#liquid
 
 ## 🌊 Liquid Tags
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Uv.md (lines 7-51)"]
 aliases: ["development/Uv"]
 related: ["[[programming-languages-and-frameworks]]", "[[svelte]]"]
-word-count: 339
+word-count: 311
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Uv.md (lines 7-51) -->
-
-```yaml
-title: uv
-description: "An extremely fast Python package installer and resolver, written in Rust, from the creator of ruff."
-compartir: true
-tags: [development, performance, python, tools]
-```
 
 `uv` is a modern Python package installer designed to be a drop-in replacement for `pip` and `pip-tools`. Written in Rust, it is incredibly fast and aims to provide a single, cohesive tool for Python dependency management. It is developed by Astral, the same company behind the \[\[Ruff\]\] linter.
 

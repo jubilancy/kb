@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/writing/Outlining.md (lines 7-37)", "llm-raw-1/writing/Reverse Outlines.md (lines 6-9)"]
 aliases: []
 related: []
-word-count: 292
+word-count: 253
 draft: false
 ---
 
 ## Outlining
 
 <!-- source: llm-raw-1/writing/Outlining.md (lines 7-37) -->
-
-```yaml
-title: Outlining
-description: Learning how to write with brevity (short-form), how to write long-form, how to use gesticulation. Looking for ways to streamline producing written content.
-compartir: true
-tags: [learning, writing]
-```
 
 Learning how to write with brevity (short-form), how to write long-form, how to use gesticulation. Looking for ways to streamline producing written content.
 
@@ -61,11 +54,7 @@ Learning how to write with brevity (short-form), how to write long-form, how to 
 
 <!-- source: llm-raw-1/writing/Reverse Outlines.md (lines 6-9) -->
 
-```yaml
-title: Reverse Outlines
-compartir: true
-source: "https://writing.wisc.edu/handbook/process/reverseoutlines/"
-```
+- **source:** "https://writing.wisc.edu/handbook/process/reverseoutlines/"
 
 Reverse outlines are often used by writers to check their work. **Reverse Outlining** is a process whereby you take away all of the supporting writing and are left with a paper's main points or main ideas, sometimes represented by your paper's topic sentences.
 

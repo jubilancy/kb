@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/archives-and-resources/public-domain-image-archive.md (lines 7-2639)"]
 aliases: ["collections/archives-and-resources/public-domain-image-archive"]
 related: ["[[design-assets-and-fonts]]", "[[design-holy-grail-design]]"]
-word-count: 8027
+word-count: 8018
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/archives-and-resources/public-domain-image-archive.md (lines 7-2639) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - archives-and-resources
-```
 
 ## Browse by
 

@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/keywords.md (lines 6-302)"]
 aliases: ["meta/keywords"]
 related: ["[[vocabulary-and-quotes]]", "[[vocabulary]]"]
-word-count: 1104
+word-count: 1097
 draft: false
 ---
 
 <!-- source: llm-raw-1/meta/keywords.md (lines 6-302) -->
-
-```yaml
-tags:
-  - lists
-  - data-and-taxonomy
-```
 
 ## TemplateKeywords - The Art and Popular Culture Encyclopedia
 ## Main fields:

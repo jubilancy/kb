@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Data-Extraction-Archiving/singlefile-config.md (lines 5-768)"]
 aliases: ["guides/Data-Extraction-Archiving/singlefile-config"]
 related: ["[[terminal-and-cli-guides]]", "[[regex]]"]
-word-count: 2825
+word-count: 2820
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Data-Extraction-Archiving/singlefile-config.md (lines 5-768) -->
-
-```yaml
-tags:
-  - guides
-```
 
 ## SingleFile Config Guide
 

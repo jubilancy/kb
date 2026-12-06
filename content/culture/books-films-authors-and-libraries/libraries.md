@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/libraries.md (lines 7-111)"]
 aliases: ["collections/books-and-libraries/libraries"]
 related: ["[[films-books-and-reading]]", "[[libraries-part-3]]"]
-word-count: 723
+word-count: 714
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/libraries.md (lines 7-111) -->
-
-```yaml
-title: Libraries
-date: 2026-04-25
-tags:
-  - library
-```
 
 - [Amazon Brazil books](https://www.librarything.com/)
 - [Amazon Canada books](https://www.librarything.com/)

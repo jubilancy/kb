@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Rhizomatic Learning.md (lines 7-46)"]
 aliases: ["concepts/Rhizomatic Learning"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[relational-data]]"]
-word-count: 507
+word-count: 480
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Rhizomatic Learning.md (lines 7-46) -->
-
-```yaml
-title: Rhizomatic Learning
-description: "A pedagogical approach inspired by Deleuze and Guattari's rhizome concept, emphasizing non-linear, interconnected learning networks."
-compartir: true
-tags: [digital-gardening, learning, pedagogy]
-```
 
 Rhizomatic learning is a variety of pedagogical practices informed by the work of Gilles Deleuze and Félix Guattari. It takes its name from the rhizome—an underground stem in which various plants asexually reproduce via budding.
 

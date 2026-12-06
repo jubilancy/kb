@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/tech-categories.md (lines 7-457)"]
 aliases: ["meta/tech-categories"]
 related: ["[[vocabulary-and-quotes]]", "[[tags]]"]
-word-count: 2318
+word-count: 2309
 draft: false
 ---
 
 <!-- source: llm-raw-1/meta/tech-categories.md (lines 7-457) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - archives-and-resources
-```
 
 1. [adtech](https://www.geeksforgeeks.org/category/adtech/)
 2. [advance java](https://www.geeksforgeeks.org/category/advance-java/)

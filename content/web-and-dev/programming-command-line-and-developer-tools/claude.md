@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Claude.md (lines 7-45)"]
 aliases: ["tools/Claude"]
 related: ["[[programming-languages-and-frameworks]]", "[[chatgpt]]"]
-word-count: 443
+word-count: 412
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Claude.md (lines 7-45) -->
-
-```yaml
-title: Claude
-description: "A family of large language models developed by Anthropic, known for its focus on AI safety and constitutional AI."
-compartir: true
-tags: [ai, language-model, writing, software]
-```
 
 Claude is a family of large language models (LLMs) developed by Anthropic. It is designed to be a helpful, harmless, and honest AI assistant. Claude models are known for their strong performance in a wide range of natural language processing tasks, including summarization, editing, Q&A, and coding.
 

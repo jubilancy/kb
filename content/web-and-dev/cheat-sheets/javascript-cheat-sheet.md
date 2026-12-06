@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Javascript Cheat Sheet.md (lines 7-173)"]
 aliases: ["references/Javascript Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[html-cheat-sheet]]"]
-word-count: 518
+word-count: 488
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Javascript Cheat Sheet.md (lines 7-173) -->
-
-```yaml
-title: JavaScript Cheat Sheet
-description: "A quick reference for core JavaScript syntax, data structures, control flow, and other common features."
-compartir: true
-tags: [javascript, language, cheat-sheet, development, web-development]
-```
 
 This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Javascript|JavaScript\]\] programming language.
 

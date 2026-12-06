@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/DevOps-Backend/unredacted-matrix-server-guide.md (lines 5-59)"]
 aliases: ["guides/DevOps-Backend/unredacted-matrix-server-guide"]
 related: ["[[self-hosting-and-web-infra]]", "[[hedgedoc-docker-setup]]"]
-word-count: 328
+word-count: 323
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/DevOps-Backend/unredacted-matrix-server-guide.md (lines 5-59) -->
-
-```yaml
-tags:
-  - guides
-```
 
 ## **Web Clients**
 

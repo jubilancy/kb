@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/hidden-gem-tracking-apps.md (lines 6-154)"]
 aliases: ["collections/dev-tools/hidden-gem-tracking-apps"]
 related: ["[[web-tools-and-utilities]]", "[[free-online-tools]]"]
-word-count: 1095
+word-count: 1088
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/hidden-gem-tracking-apps.md (lines 6-154) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 HIDDEN GEMS: NEW & UNKNOWN TRACKING PLATFORMS (2025-2026)
 =========================================================

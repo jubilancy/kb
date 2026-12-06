@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/NPM.md (lines 7-58)"]
 aliases: ["development/NPM"]
 related: ["[[programming-languages-and-frameworks]]", "[[love]]"]
-word-count: 389
+word-count: 359
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/NPM.md (lines 7-58) -->
-
-```yaml
-title: npm (Node Package Manager)
-description: "The default package manager for Node.js, used to install, manage, and share reusable JavaScript code."
-compartir: true
-tags: [javascript, nodejs, tools, development]
-```
 
 npm (Node Package Manager) is the world's largest software registry and the default package manager for the \[\[Nodejs|Node.js\]\] ecosystem. It is a command-line tool that helps developers discover, share, and manage reusable code packages (or "modules") in their projects.
 

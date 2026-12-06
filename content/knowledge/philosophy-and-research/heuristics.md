@@ -11,18 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/heuristics.md (lines 7-59)"]
 aliases: ["collections/heuristics"]
 related: ["[[sociology-and-philosophy]]", "[[despair]]"]
-word-count: 692
+word-count: 682
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/heuristics.md (lines 7-59) -->
 
-```yaml
-source: "https://yakashif.com/book-of-heuristics"
-created: 2026-04-18
-categories: [new-clippings, digital-garden]
-tags: [new-clippings, obsidian, digital-garden]
-```
+- **source:** "https://yakashif.com/book-of-heuristics"
 
 > [!NOTE] what is a heuristic
 > A heuristic or heuristic technique is any approach to problem solving that employs a pragmatic method that is not necessarily optimized, perfected, or rationalized, but is nevertheless "good enough" as an approximation or attribute substitution. Where finding an optimal solution is impossible or impractical, heuristic methods can be used to speed up the process of finding a satisfactory solution. Heuristics can be mental shortcuts that ease the cognitive load of making a decision.

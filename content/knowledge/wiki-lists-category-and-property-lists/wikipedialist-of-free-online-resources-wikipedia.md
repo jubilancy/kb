@@ -11,22 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/resources!/WikipediaList of free online resources - Wikipedia.md (lines 11-210)"]
 aliases: []
 related: ["[[wikipedia-reference-lists]]"]
-word-count: 2536
+word-count: 2519
 draft: false
 ---
 
 <!-- source: quartz/kb/resources!/WikipediaList of free online resources - Wikipedia.md (lines 11-210) -->
 
-```yaml
-title: "Wikipedia:List of free online resources - Wikipedia"
-source: "https://en.wikipedia.org/wiki/Wikipedia:List_of_free_online_resources"
-author:
-published:
-created: 2025-12-04
-description:
-tags:
-  - "clippings"
-```
+- **source:** "https://en.wikipedia.org/wiki/Wikipedia:List_of_free_online_resources"
 
 | ![logo](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Wikipedia_Library_owl.svg/80px-Wikipedia_Library_owl.svg.png) | **[The Wikipedia Library](https://en.wikipedia.org/wiki/Wikipedia:The_Wikipedia_Library "Wikipedia:The Wikipedia Library")** ([talk](https://en.wikipedia.org/wiki/Wikipedia_talk:The_Wikipedia_Library "Wikipedia talk:The Wikipedia Library") \| [edit](https://en.wikipedia.org/w/index.php?title=Wikipedia:The_Wikipedia_Library/Navbox&action=edit))    [Get free access to research!](https://wikipedialibrary.wmflabs.org/)  **Research tools and services**  **Outreach**  **Get involved**  ---  ![Open Access Button](https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/OpenAccessButtonLogo.svg/250px-OpenAccessButtonLogo.svg.png)  Open Access Button  ...*Support Open Access*... ![unpaywall](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Unpaywall_logo.png/120px-Unpaywall_logo.png) |     |
 | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |

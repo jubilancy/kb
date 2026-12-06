@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Digital Garden.md (lines 7-57)"]
 aliases: ["concepts/Digital Garden"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[community-as-curriculum]]"]
-word-count: 598
+word-count: 569
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Digital Garden.md (lines 7-57) -->
-
-```yaml
-title: Digital Garden
-description: "A combination of online notebook and personal wiki where ideas grow through continuous cultivation rather than one-time publication."
-compartir: true
-tags: [digital-gardening, knowledge-management]
-```
 
 A **digital garden** is a combination of an **online notebook** and a **personal wiki** where ideas are cultivated through iterative development rather than published as finished products. Unlike traditional blogs that present completed thoughts in chronological order, digital gardens embrace the **messy, non-linear process of learning and thinking**.
 

@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/mac/terminal/notes.md (lines 5-590)"]
 aliases: ["mac/terminal/notes"]
 related: ["[[terminal-and-cli-guides]]", "[[config]]"]
-word-count: 3417
+word-count: 3412
 draft: false
 ---
 
 <!-- source: llm-raw-1/mac/terminal/notes.md (lines 5-590) -->
-
-```yaml
-tags:
-  - terminal
-```
 
 **Oh My Zsh successfully updated** with several breaking changes and new features that affect your workflow. Save these notes for reference when your aliases break.
 

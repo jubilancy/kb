@@ -11,32 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/drafts/dev/web-dev tools!.md (lines 21-187)"]
 aliases: []
 related: ["[[web-tools-and-utilities]]", "[[tools-i-use]]"]
-word-count: 1063
+word-count: 938
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/drafts/dev/web-dev tools!.md (lines 21-187) -->
 
-```yaml
-title: Importing data
-source: https://letterboxd.com/about/importing-data/
-author:
-  - "[[Letterboxd]]"
-published:
-created: 2026-01-29
-description:
-  - "Importing your data Letterboxd members can import data in one of three ways: directly to their account (as watched films and/or diary entries"
-  - with optional ratings
-  - reviews and tags)
-  - to a new or existing list
-  - "or to their watchlist. When importing data we support the following formats: Letterboxd import format (CSV) IMDb export files (CSV) Delicious Library v2 or 3 export files (XML)* ICheckMovies export files (custom) *Delicious Library files are only supported when importing to a list. Proceed to the Import page (to import watched films)"
-  - to the editing page for a list
-  - or to your watchlist. For help…
-tags:
-  - new-clippings
-  - tools
-  - webclips
-```
+- **source:** https://letterboxd.com/about/importing-data/
 
 ## 🔧 Technologies Used
 

@@ -11,17 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/art/icon buddy svg collection links.md (lines 6-232)"]
 aliases: []
 related: ["[[design-assets-and-fonts]]"]
-word-count: 713
+word-count: 706
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/art/icon buddy svg collection links.md (lines 6-232) -->
-
-```yaml
-tags:
-  - lists
-  - links
-```
 
 - [Search](https://iconbuddy.com/search)
 - [Figma plugin](https://iconbuddy.com/figma-plugin)

@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/list - HBO watchlist.md (lines 5-405)"]
 aliases: []
 related: ["[[films-books-and-reading]]", "[[posteritati-movie-list-1-part-2]]"]
-word-count: 660
+word-count: 655
 draft: false
 ---
 
 <!-- source: quartz/kb/lists/list - HBO watchlist.md (lines 5-405) -->
-
-```yaml
-tags:
-  - movie
-```
 
 ## continue watching
 S⁨1⁩ E4 New Amsterdam

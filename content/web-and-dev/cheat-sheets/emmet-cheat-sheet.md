@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Emmet Cheat Sheet.md (lines 7-271)"]
 aliases: ["references/Emmet Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[docker-cheat-sheet]]"]
-word-count: 389
+word-count: 362
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Emmet Cheat Sheet.md (lines 7-271) -->
-
-```yaml
-title: Emmet Cheat Sheet
-description: "A quick reference for Emmet abbreviations for faster HTML and CSS coding."
-compartir: true
-tags: [emmet, html, css, cheat-sheet, web-development]
-```
 
 This cheat sheet provides a quick reference for Emmet abbreviations, a powerful toolkit for web developers that significantly speeds up HTML and CSS workflow.
 

@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dictionary/cybersecurity.md (lines 5-572)"]
 aliases: ["collections/dictionary/cybersecurity"]
 related: ["[[vocabulary-and-quotes]]", "[[latin-word-list-part-2]]"]
-word-count: 17669
+word-count: 17597
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dictionary/cybersecurity.md (lines 5-572) -->
-
-```yaml
-title: "Cybersecurity 101 Glossary: Fundamental Security Terms"
-description: The Huntress Cybersecurity Glossary provides a foundational roadmap for understanding the modern threat landscape and the adversaries behind it. Our Cybersecurity 101 hub breaks down complex attacker techniques into actionable knowledge, helping you identify stealthy intrusions before they lead to a breach. From initial access to lateral movement, learn the fundamental terms required to stay one step ahead of the modern cybercriminal.
-```
 
 - [What is Hashing in Cybersecurity? | Huntress](https://www.huntress.com/cybersecurity-101/topic/what-is-hashing-cybersecurity)
 - [What is malware? Definition, Types, and Detection Tips | Huntress](https://www.huntress.com/cybersecurity-101/topic/what-is-malware)

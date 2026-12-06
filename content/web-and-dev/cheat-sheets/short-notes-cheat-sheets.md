@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Markdown Cheat Sheet.md (lines 7-106)", "llm-raw-1/references/Tmux Cheat Sheet.md (lines 7-60)", "llm-raw-1/references/web-scripting-programming.md (lines 1-9)"]
 aliases: []
 related: []
-word-count: 697
+word-count: 634
 draft: false
 ---
 
 ## Markdown Cheat Sheet
 
 <!-- source: llm-raw-1/references/Markdown Cheat Sheet.md (lines 7-106) -->
-
-```yaml
-title: Markdown Cheat Sheet
-description: "A quick reference for common Markdown syntax, including text formatting, lists, code blocks, and extended features."
-compartir: true
-tags: [markdown, language, cheat-sheet, writing]
-```
 
 This cheat sheet provides a quick reference for \[\[Markdown\]\] syntax. For explanations of flavors and philosophy, see the main \[\[Markdown\]\] note.
 
@@ -128,13 +121,6 @@ Here is some text with a footnote.[^1]
 ## Tmux Cheat Sheet
 
 <!-- source: llm-raw-1/references/Tmux Cheat Sheet.md (lines 7-60) -->
-
-```yaml
-title: Tmux Cheat Sheet
-description: "A quick reference for the most common Tmux commands and key bindings for managing sessions, windows, and panes."
-compartir: true
-tags: [tmux, cli, cheat-sheet, tools, productivity]
-```
 
 This cheat sheet provides a quick reference for \[\[Tmux\]\] commands. All key bindings are preceded by the prefix key (`Ctrl+b` by default).
 

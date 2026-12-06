@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/archives-and-resources/skills.md (lines 6-434)"]
 aliases: ["collections/archives-and-resources/skills"]
 related: ["[[web-tools-and-utilities]]", "[[bookmarklets]]"]
-word-count: 1254
+word-count: 1247
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/archives-and-resources/skills.md (lines 6-434) -->
-
-```yaml
-tags:
-  - lists
-  - archives-and-resources
-```
 
 ## Computer
 

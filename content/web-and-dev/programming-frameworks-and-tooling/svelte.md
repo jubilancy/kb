@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Svelte.md (lines 7-91)"]
 aliases: ["development/Svelte"]
 related: ["[[programming-languages-and-frameworks]]", "[[static-site-generators]]"]
-word-count: 462
+word-count: 432
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Svelte.md (lines 7-91) -->
-
-```yaml
-title: Svelte
-description: "A modern JavaScript framework that compiles components into efficient, framework-free vanilla JavaScript, resulting in highly performant web applications."
-compartir: true
-tags: [web-development, language, javascript, frontend]
-```
 
 Svelte is a radical new approach to building user interfaces. Whereas traditional frameworks like React and Vue do the bulk of their work in the browser, Svelte shifts that work into a compile step that happens when you build your app.
 

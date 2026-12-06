@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/random/smol-page-archive.2026-05-23-merged.md (lines 5-301)"]
 aliases: ["smol-page-archive.2026-05-23-merged"]
 related: ["[[astro-quartz-and-static-sites]]", "[[pagecord-index]]"]
-word-count: 1244
+word-count: 1239
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/random/smol-page-archive.2026-05-23-merged.md (lines 5-301) -->
-
-```yaml
-tags:
-  - lists
-```
 
 ## 1762366270
 

@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Markdown-Resources/list-of-awesome-cdns-that-are-for-markdown.md (lines 6-67)"]
 aliases: ["guides/Markdown-Resources/list-of-awesome-cdns-that-are-for-markdown"]
 related: ["[[cheat-sheets-and-references]]"]
-word-count: 329
+word-count: 322
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Markdown-Resources/list-of-awesome-cdns-that-are-for-markdown.md (lines 6-67) -->
-
-```yaml
-tags:
-  - guides
-  - markdown
-```
 
 Since you're building a "Best-in-Class" converter for your digital garden, you'll want a stack that handles **cleaning**, **sanitizing**, and **converting**.
 

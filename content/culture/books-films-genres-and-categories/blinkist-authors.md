@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/blinkist authors.md (lines 5-3494)"]
 aliases: ["collections/lists/blinkist authors"]
 related: ["[[films-books-and-reading]]", "[[genre-catalogue]]"]
-word-count: 11168
+word-count: 11163
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/lists/blinkist authors.md (lines 5-3494) -->
-
-```yaml
-tags:
-  - blinkist
-```
 
 * [Nassim Nicholas Taleb](https://www.blinkist.com/en/content/authors/nassim-nicholas-taleb-en)
 * [Carmine Gallo](https://www.blinkist.com/en/content/authors/carmine-gallo-en)

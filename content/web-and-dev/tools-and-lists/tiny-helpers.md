@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/tiny-helpers.md (lines 6-52)"]
 aliases: ["collections/dev-tools/tiny-helpers"]
 related: ["[[web-tools-and-utilities]]", "[[soft112]]"]
-word-count: 1052
+word-count: 1045
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/tiny-helpers.md (lines 6-52) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 - [Tiny Helpers: All](https://tiny-helpers.dev)    10015 Tools is an all-in-one toolbox offering web tools from different categories including text, image, CSS, code, color, social media tools and so on.
 - [Color - Tiny Helpers](https://tiny-helpers.dev/color)    A collection of free single-purpose online tools for web developers...

@@ -11,21 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/theoi-classical-texts-library.md (lines 10-212)"]
 aliases: ["collections/books-and-libraries/theoi-classical-texts-library"]
 related: ["[[films-books-and-reading]]", "[[strand-book]]"]
-word-count: 1048
+word-count: 1036
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/theoi-classical-texts-library.md (lines 10-212) -->
 
-```yaml
-source: https://www.theoi.com/Library.html
-created: 2026-03-18
-tags:
-  - new-clippings
-  - library
-  - webclips
-kind: obsidian-clipper
-```
+- **source:** https://www.theoi.com/Library.html
 
 **The Theoi Classical Texts Library** is a collection of translations of works of ancient Greek and Roman literature. The theme of the library is classical mythology and so the selection consists primarily of ancient poetry, drama and prose accounts of myth.
 

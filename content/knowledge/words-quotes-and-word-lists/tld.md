@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/tld.md (lines 7-259)"]
 aliases: ["meta/tld"]
 related: ["[[vocabulary-and-quotes]]", "[[tech-categories]]"]
-word-count: 511
+word-count: 502
 draft: false
 ---
 
 <!-- source: llm-raw-1/meta/tld.md (lines 7-259) -->
-
-```yaml
-title: tld
-tags:
-  - lists
-  - data-and-taxonomy
-```
 
 - eliana.com
 - eliana.net

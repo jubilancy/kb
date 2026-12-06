@@ -11,19 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/github-collections.md (lines 8-727)"]
 aliases: ["github-collections"]
 related: ["[[self-hosting-and-web-infra]]"]
-word-count: 6359
+word-count: 6347
 draft: false
 ---
 
 <!-- source: quartz/other/github-collections.md (lines 8-727) -->
-
-```yaml
-title: GitHub Collections
-tags:
-  - lists
-  - dev-tools
-  - obsidian
-```
 
 ## GitHub Official Collections
 

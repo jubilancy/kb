@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/lists-of-films.md (lines 5-2072)"]
 aliases: ["wiki/lists-of-films"]
 related: ["[[wikipedia-reference-lists]]", "[[list-of-properties-top100]]"]
-word-count: 11004
+word-count: 10999
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/lists-of-films.md (lines 5-2072) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Lists_of_films#bodyContent)
 

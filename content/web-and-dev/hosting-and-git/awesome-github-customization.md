@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/awesome-github-customization.md (lines 7-44)"]
 aliases: ["collections/dev-tools/awesome-github-customization"]
 related: ["[[self-hosting-and-web-infra]]", "[[web-hosting]]"]
-word-count: 565
+word-count: 556
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/awesome-github-customization.md (lines 7-44) -->
-
-```yaml
-tags:
-  - awesome-list
-  - lists
-  - dev-tools
-```
 
 ## Awesome GitHub Customization Outside the Default System
 

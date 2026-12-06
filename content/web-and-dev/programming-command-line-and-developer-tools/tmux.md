@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Tmux.md (lines 7-101)"]
 aliases: ["tools/Tmux"]
 related: ["[[programming-languages-and-frameworks]]", "[[tailscale]]"]
-word-count: 629
+word-count: 599
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Tmux.md (lines 7-101) -->
-
-```yaml
-title: Tmux
-description: "A terminal multiplexer that enables you to manage multiple terminal sessions, windows, and panes from a single screen."
-compartir: true
-tags: [cli, tools, productivity, development]
-```
 
 Tmux is a terminal multiplexer that allows you to create and manage multiple terminal sessions within a single window. It is an essential tool for developers, system administrators, and anyone who works extensively in the command line, as it enables you to organize your workspace, run multiple processes, and detach and reattach sessions.
 

@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["import-md-1.md (lines 5-1145)"]
 aliases: ["import-md-1"]
 related: ["[[self-hosting-and-web-infra]]"]
-word-count: 4312
+word-count: 4307
 draft: false
 ---
 
 <!-- source: import-md-1.md (lines 5-1145) -->
-
-```yaml
-tags:
-  - eliana-mataroa-blog
-```
 
 ## import md 1
 

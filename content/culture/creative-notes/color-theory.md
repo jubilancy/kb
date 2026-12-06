@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Color Theory.md (lines 6-23)"]
 aliases: ["creative/Color Theory"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[chords]]"]
-word-count: 400
+word-count: 390
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/Color Theory.md (lines 6-23) -->
-
-```yaml
-title: Color Theory
-compartir: true
-tags: [design, color]
-```
 
 Color theory is a body of practical guidance to color mixing and the visual effects of a specific color combination. It includes categories, schemes, and definitions of colors based on the color wheel. Understanding color theory is fundamental for creating visually appealing and effective designs, as colors evoke emotions, convey meaning, and establish visual hierarchy.
 

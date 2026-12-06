@@ -11,26 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/docs/Free student platforms and tools list/student-free-exclusions.md (lines 15-79)"]
 aliases: ["student-free-exclusions"]
 related: ["[[free-tiers-and-student-perks]]", "[[student-free-masterlist]]"]
-word-count: 830
+word-count: 793
 draft: false
 ---
 
 <!-- source: quartz/docs/Free student platforms and tools list/student-free-exclusions.md (lines 15-79) -->
-
-```yaml
-title: Student-Free Masterlist — Exclusions and Gaps (checked 2026-10-07)
-date: 2026-10-07
-type: reference-list
-tags:
-  - student-offers
-  - exclusions
-  - unverified
-concepts:
-  - payment method required
-  - discount only
-  - open-to-all free tier
-  - school-dependent offers
-```
 
 ## Exclusions and gaps
 

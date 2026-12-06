@@ -11,19 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Terminal-Dotfiles/export-backup-your-terminal-config.md (lines 6-33)", "llm-raw-1/guides/Terminal-Dotfiles/my-terminal-setup.md (lines 6-160)"]
 aliases: []
 related: []
-word-count: 346
+word-count: 332
 draft: false
 ---
 
 ## export backup your terminal config
 
 <!-- source: llm-raw-1/guides/Terminal-Dotfiles/export-backup-your-terminal-config.md (lines 6-33) -->
-
-```yaml
-tags:
-  - guides
-  - terminal
-```
 
 ```shell
 ➜  ~ {
@@ -56,12 +50,6 @@ tags:
 ## my terminal setup
 
 <!-- source: llm-raw-1/guides/Terminal-Dotfiles/my-terminal-setup.md (lines 6-160) -->
-
-```yaml
-tags:
-  - guides
-  - terminal
-```
 
 ```shell
 === SYSTEM & SHELL ===

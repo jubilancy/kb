@@ -11,25 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/mac/comprehensive list of file types supported on macOS.md (lines 14-203)"]
 aliases: ["mac/comprehensive list of file types supported on macOS"]
 related: ["[[macos-and-apple-tools]]", "[[brew-list-explainer]]"]
-word-count: 726
+word-count: 703
 draft: false
 ---
 
 <!-- source: llm-raw-1/mac/comprehensive list of file types supported on macOS.md (lines 14-203) -->
-
-```yaml
-tags:
-  - lists
-  - listing
-  - macos
-  - file-types
-  - compatibility
-  - operating-system
-  - apple-devices
-  - file-extensions
-  - mac-support
-  - computer-files
-```
 
 ## 📄 Documents
 

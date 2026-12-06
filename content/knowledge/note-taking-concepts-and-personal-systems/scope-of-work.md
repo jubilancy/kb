@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Scope of Work.md (lines 7-41)"]
 aliases: ["concepts/Scope of Work"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[rhizomatic-learning]]"]
-word-count: 323
+word-count: 292
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Scope of Work.md (lines 7-41) -->
-
-```yaml
-title: Scope of Work
-description: "A document that defines what you'll deliver, when you'll deliver it, and how everyone will know it's done."
-compartir: true
-tags: [project-management, documentation, planning]
-```
 
 A **scope of work (SOW)** is a document that gets everyone on the same page about what you're actually building. Think of it as the answer to "wait, what exactly are we doing here?" before things get messy.
 

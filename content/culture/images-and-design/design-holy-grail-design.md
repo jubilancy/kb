@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/reference/design-holy-grail copy.md (lines 7-735)"]
 aliases: ["reference/design-holy-grail copy"]
 related: ["[[design-assets-and-fonts]]", "[[types-of-art]]"]
-word-count: 1823
+word-count: 1812
 draft: false
 ---
 
 <!-- source: llm-raw-1/reference/design-holy-grail copy.md (lines 7-735) -->
-
-```yaml
-title: "Design Holy Grail"
-date: 2026-04-25
-tags:
-  - design
-```
 
 Credits
 - https://www.reddit.com/r/graphic_design/wiki/index/

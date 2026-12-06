@@ -11,17 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/github-actions.md (lines 6-313)"]
 aliases: ["github-actions"]
 related: ["[[self-hosting-and-web-infra]]", "[[github-collections]]"]
-word-count: 1730
+word-count: 1722
 draft: false
 ---
 
 <!-- source: quartz/other/github-actions.md (lines 6-313) -->
-
-```yaml
-title: github actions
-tags:
-  - github
-```
 
 ## Blog Post Workflow
   uses: gautamkrishnar/blog-post-workflow@1.9.4

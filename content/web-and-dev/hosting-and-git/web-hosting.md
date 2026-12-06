@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/archives-and-resources/web-hosting.md (lines 6-50)"]
 aliases: ["collections/archives-and-resources/web-hosting"]
 related: ["[[self-hosting-and-web-infra]]", "[[self-hosted-pastebins]]"]
-word-count: 402
+word-count: 395
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/archives-and-resources/web-hosting.md (lines 6-50) -->
-
-```yaml
-tags:
-  - lists
-  - archives-and-resources
-```
 
 ## Personal Websites and Blogs:
 - **Simplifier:** A simple, text-based website promoting minimalist web design.
