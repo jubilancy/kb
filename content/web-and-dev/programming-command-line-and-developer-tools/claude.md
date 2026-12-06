@@ -48,7 +48,7 @@ Due to its large context window and strong language capabilities, Claude excels 
 
 ## Comparison with Other Models
 
-Compared to models like \[\[ChatGPT\]\], Claude is often noted for:
+Compared to models like ChatGPT, Claude is often noted for:
 - **A more cautious and "wordy" personality** by default, stemming from its safety training.
 - **Exceptional performance on tasks involving long documents** due to its larger context window.
 - **A transparent development philosophy** centered on its constitution.

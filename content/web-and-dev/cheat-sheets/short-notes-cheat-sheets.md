@@ -19,7 +19,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Markdown Cheat Sheet.md (lines 7-106) -->
 
-This cheat sheet provides a quick reference for \[\[Markdown\]\] syntax. For explanations of flavors and philosophy, see the main \[\[Markdown\]\] note.
+This cheat sheet provides a quick reference for Markdown syntax. For explanations of flavors and philosophy, see the main Markdown note.
 
 ### Text Formatting
 
@@ -122,7 +122,7 @@ Here is some text with a footnote.[^1]
 
 <!-- source: llm-raw-1/references/Tmux Cheat Sheet.md (lines 7-60) -->
 
-This cheat sheet provides a quick reference for \[\[Tmux\]\] commands. All key bindings are preceded by the prefix key (`Ctrl+b` by default).
+This cheat sheet provides a quick reference for Tmux commands. All key bindings are preceded by the prefix key (`Ctrl+b` by default).
 
 ### Session Commands (from Shell)
 

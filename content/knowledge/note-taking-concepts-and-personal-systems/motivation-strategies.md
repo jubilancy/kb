@@ -11,21 +11,21 @@ source-set: "batch-2"
 sources: ["llm-raw-1/systems/Motivation Strategies.md (lines 7-45)"]
 aliases: ["systems/Motivation Strategies"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[semantic-data]]"]
-word-count: 324
+word-count: 322
 draft: false
 ---
 
 <!-- source: llm-raw-1/systems/Motivation Strategies.md (lines 7-45) -->
 
-Practical strategies for cultivating and maintaining \[\[Motivation|motivation\]\], with particular attention to approaches that work well with ADHD attention patterns and executive function differences.
+Practical strategies for cultivating and maintaining motivation, with particular attention to approaches that work well with ADHD attention patterns and executive function differences.
 
 ## Core Principles
 
 **Start before you feel ready**: Motivation often follows action rather than preceding it. Beginning imperfectly creates momentum that builds genuine engagement.
 
-**Leverage interest-based attention**: Align tasks with personal curiosity, values, or immediate relevance whenever possible to tap into \[\[Intrinsic Motivation|natural drive\]\].
+**Leverage interest-based attention**: Align tasks with personal curiosity, values, or immediate relevance whenever possible to tap into natural drive.
 
-**Create artificial urgency**: Use deadlines, body doubling, or time constraints to activate focus when \[\[Extrinsic Motivation|external structure\]\] is needed.
+**Create artificial urgency**: Use deadlines, body doubling, or time constraints to activate focus when external structure is needed.
 
 ## Daily Foundation Strategies
 
@@ -50,7 +50,7 @@ Practical strategies for cultivating and maintaining \[\[Motivation|motivation\]
 
 ## Sustainable Patterns
 
-**\[\[consistency|Consistency\]\] over intensity**: Small daily actions compound more effectively than sporadic bursts
+**Consistency over intensity**: Small daily actions compound more effectively than sporadic bursts
 **Micro-habits**: Build tiny, easily achievable habits that can grow over time
 **Interest rotation**: Accept that ADHD attention cycles between topics—design systems that accommodate this rather than fighting it
 

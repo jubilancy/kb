@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/languages/CSS.md (lines 7-514) -->
 
-CSS (Cascading Style Sheets) is the language that controls the visual presentation of \[\[HTML|HTML\]\] documents. It handles layout, typography, colors, animations, and responsive design, transforming semantic markup into visually appealing and functional user interfaces.
+CSS (Cascading Style Sheets) is the language that controls the visual presentation of HTML documents. It handles layout, typography, colors, animations, and responsive design, transforming semantic markup into visually appealing and functional user interfaces.
 
 > [!info]
 > Modern CSS includes powerful features like Grid, Flexbox, and CSS Variables that enable sophisticated layouts and maintainable stylesheets.
@@ -427,7 +427,7 @@ $font-stack: 'Helvetica Neue', Arial, sans-serif;
 </div>
 ```
 
-**\[\[Bulma\]\]** provides a modern, flexbox-based framework:
+**Bulma** provides a modern, flexbox-based framework:
 ```html
 <div class="card">
     <header class="card-header">
@@ -523,4 +523,4 @@ div.container p.text { /* Avoid: Over-specific */ }
 }
 ```
 
-CSS serves as the visual language of the web, transforming \[\[HTML\]\] structure into engaging user interfaces. Modern CSS provides powerful layout systems, responsive design capabilities, and sophisticated styling options that enable the creation of beautiful, accessible, and performant web experiences. Whether used with preprocessors like Sass, frameworks like \[\[Bulma\]\], or vanilla approaches, CSS remains essential for contemporary web development.
+CSS serves as the visual language of the web, transforming HTML structure into engaging user interfaces. Modern CSS provides powerful layout systems, responsive design capabilities, and sophisticated styling options that enable the creation of beautiful, accessible, and performant web experiences. Whether used with preprocessors like Sass, frameworks like Bulma, or vanilla approaches, CSS remains essential for contemporary web development.

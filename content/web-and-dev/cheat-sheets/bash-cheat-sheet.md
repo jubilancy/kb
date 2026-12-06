@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Bash Cheat Sheet.md (lines 7-126) -->
 
-This cheat sheet provides a quick reference for common \[\[Bash\]\] commands and scripting constructs.
+This cheat sheet provides a quick reference for common Bash commands and scripting constructs.
 
 ## Basic File and Directory Commands
 

@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Markup Language.md (lines 7-54)"]
 aliases: ["concepts/Markup Language"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[emergent-learning]]"]
-word-count: 306
+word-count: 304
 draft: false
 ---
 
@@ -32,9 +32,9 @@ Markup languages separate **content from presentation** by using standardized an
 
 ## Common Web Markup Languages
 
-**\[\[HTML\]\]** (Hypertext Markup Language) - The foundational markup language for web pages, defining structure and semantic meaning of web content.
+**HTML** (Hypertext Markup Language) - The foundational markup language for web pages, defining structure and semantic meaning of web content.
 
-**\[\[Markdown\]\]** - A lightweight markup language designed for easy writing and reading, commonly used in \[\[Digital Garden|Digital Gardens\]\] and documentation.
+**Markdown** - A lightweight markup language designed for easy writing and reading, commonly used in Digital Gardens and documentation.
 
 ## Why Markup Languages Matter
 
@@ -62,4 +62,4 @@ Modern markup emphasizes **semantic meaning** over visual appearance:
 
 Semantic markup supports accessibility, SEO, and maintainability by clearly indicating the **purpose** of each content element rather than just its appearance.
 
-Understanding markup languages provides the foundation for web content creation, from simple \[\[Atomic Notes|notes\]\] to complex web applications.
+Understanding markup languages provides the foundation for web content creation, from simple notes to complex web applications.

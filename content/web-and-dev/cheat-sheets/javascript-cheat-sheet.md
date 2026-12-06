@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Javascript Cheat Sheet.md (lines 7-173) -->
 
-This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Javascript|JavaScript\]\] programming language.
+This cheat sheet provides a quick reference for the most common syntax and features in the JavaScript programming language.
 
 ## Syntax and Variables
 

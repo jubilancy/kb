@@ -30,7 +30,7 @@ Scoop is a package manager for Windows that provides a way to install command-li
 
 ## How It Works
 
-Scoop uses "buckets" to manage software repositories. A bucket is a \[\[Git\]\] repository containing JSON "manifest" files that describe how to download, install, and uninstall an application.
+Scoop uses "buckets" to manage software repositories. A bucket is a Git repository containing JSON "manifest" files that describe how to download, install, and uninstall an application.
 
 When you run `scoop install <app>`, Scoop:
 1.  Finds the manifest for the app.

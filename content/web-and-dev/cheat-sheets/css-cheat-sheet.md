@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/CSS Cheat Sheet.md (lines 7-164) -->
 
-This cheat sheet provides a quick reference for the most common selectors and properties in \[\[CSS|CSS\]\].
+This cheat sheet provides a quick reference for the most common selectors and properties in CSS.
 
 ## Selectors
 

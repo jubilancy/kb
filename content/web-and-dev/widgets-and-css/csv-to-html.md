@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/JavaScript-Web-Tools/csv-to-html.md (lines 1-145)"]
 aliases: ["guides/JavaScript-Web-Tools/csv-to-html"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[awesome-javascript-libraries-to-host-on-my-website]]"]
-word-count: 1106
+word-count: 1098
 draft: false
 ---
 
@@ -83,23 +83,23 @@ If your data refreshes daily or weekly, avoid manual re-uploads.
 ## ==————Ellie's Notes————==
 
 ## type 1: https://derekeder.github.io/csv-to-html-table/
-\[\[Pasted image 20260417182122.png|Open: Pasted image 20260417182122.png\]\]
-!\[\[Pasted image 20260417182122.png\]\]
+Open: Pasted image 20260417182122.png
+!Pasted image 20260417182122.png
 
 ## type 2: my forked version that adds some more features
 for the [demo](http://127.0.0.1:3000/stars_project/index.html?vscode-livepreview=true), i used a csv export of my github stars. type 1 uses City of Chicago's Heath Clinics Data, which might be better for your visualization on how this renders.
 
-\[\[Pasted image 20260417182957.png|Open: Pasted image 20260417182957.png\]\]
-!\[\[Pasted image 20260417182957.png\]\]
+Open: Pasted image 20260417182957.png
+!Pasted image 20260417182957.png
 ### feature addition 1: filter the number of entries shown
-\[\[Pasted image 20260417182258.png|Open: Pasted image 20260417182258.png\]\]
-!\[\[Pasted image 20260417182258.png\]\]
+Open: Pasted image 20260417182258.png
+!Pasted image 20260417182258.png
 
 ### feature 2: pagination
-\[\[Pasted image 20260417182334.png|Open: Pasted image 20260417182334.png\]\]
-!\[\[Pasted image 20260417182334.png\]\]
+Open: Pasted image 20260417182334.png
+!Pasted image 20260417182334.png
 ### feature 3: color changer (with respect to user's light or dark mode preference)
-!\[\[Pasted image 20260417183020.png\]\]
+!Pasted image 20260417183020.png
 
 *note: these are popular theme settings in the coding world, feel free to choose differently. the cdn for the color library allows you to insert any color array, you'll just have to name it. for color palettes, check out [this site](https://coolors.co/) *
 

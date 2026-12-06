@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Golang Cheat Sheet.md (lines 7-166) -->
 
-This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Golang|Go\]\] programming language.
+This cheat sheet provides a quick reference for the most common syntax and features in the Go programming language.
 
 ## Syntax and Variables
 

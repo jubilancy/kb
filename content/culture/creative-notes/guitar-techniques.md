@@ -11,13 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Guitar Techniques.md (lines 7-204)"]
 aliases: ["creative/Guitar Techniques"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[guitar-tablature]]"]
-word-count: 847
+word-count: 841
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/Guitar Techniques.md (lines 7-204) -->
 
-**Guitar techniques** encompass the physical methods used to produce sound and expression on the guitar. Mastering these fundamental techniques provides the foundation for playing \[\[Chords|chords\]\], \[\[Arpeggio|arpeggios\]\], and reading \[\[Guitar Tablature|guitar tablature\]\] effectively.
+**Guitar techniques** encompass the physical methods used to produce sound and expression on the guitar. Mastering these fundamental techniques provides the foundation for playing chords, arpeggios, and reading guitar tablature effectively.
 
 ## Fretting Hand Techniques
 
@@ -50,7 +50,7 @@ draft: false
 
 - **Left-hand muting** - Lightly touch strings to prevent unwanted ringing
 - **Right-hand palm muting** - Rest palm edge on strings near bridge
-- Essential for clean \[\[Chords|chord\]\] playing and rhythm control
+- Essential for clean chord playing and rhythm control
 
 ## Picking Hand Techniques
 
@@ -91,9 +91,9 @@ draft: false
 
 **Common patterns:**
 
-- **T-I-M-A** - Four-finger \[\[Arpeggio|arpeggio\]\] pattern
+- **T-I-M-A** - Four-finger arpeggio pattern
 - **Travis picking** - Alternating bass with melody notes
-- **Fingerstyle strumming** - Using multiple fingers to strum \[\[Chords|chords\]\]
+- **Fingerstyle strumming** - Using multiple fingers to strum chords
 
 ## Advanced Techniques
 
@@ -104,7 +104,7 @@ draft: false
 - Push or pull strings to raise pitch
 - Most common on high strings (1st, 2nd, 3rd)
 - Requires finger strength and pitch accuracy
-- Often notated in \[\[Guitar Tablature|tabs\]\] with "b" symbol
+- Often notated in tabs with "b" symbol
 
 ### Vibrato
 
@@ -119,12 +119,12 @@ draft: false
 **Hammer-on** - Finger strikes string to sound higher fret
 
 - Creates smooth legato connection between notes
-- Marked as "h" in \[\[Guitar Tablature|tablature\]\]
+- Marked as "h" in tablature
 
 **Pull-off** - Finger pulls away to sound lower fret  
 
 - Opposite of hammer-on technique
-- Marked as "p" in \[\[Guitar Tablature|tablature\]\]
+- Marked as "p" in tablature
 
 ### Sliding
 
@@ -146,7 +146,7 @@ draft: false
 
 **Chord transitions:**
 
-- Practice moving between specific \[\[Chords|chord\]\] pairs
+- Practice moving between specific chord pairs
 - Focus on minimal finger movement
 - Maintain steady rhythm during changes
 
@@ -154,7 +154,7 @@ draft: false
 
 **Full barre** - Index finger presses across all strings
 
-- Enables moveable \[\[Chords|chord\]\] shapes
+- Enables moveable chord shapes
 - Requires significant finger strength
 - Foundation for advanced chord vocabulary
 
@@ -181,12 +181,12 @@ draft: false
 - Finger independence exercises
 - Chromatic scales for fretting hand coordination
 - Picking pattern exercises for both hands
-- \[\[Chords|Chord\]\] change drills
+- Chord change drills
 
 ### Progressive Learning
 
 - Master each technique slowly before increasing speed
-- Combine techniques gradually (picking + fretting, \[\[Chords|chords\]\] + rhythm)
+- Combine techniques gradually (picking + fretting, chords + rhythm)
 - Apply techniques to simple songs and exercises
 
 ### Common Mistakes to Avoid
@@ -201,15 +201,15 @@ draft: false
 ### Applying Techniques to Songs
 
 - Use appropriate techniques for different musical styles
-- Combine strumming patterns with \[\[Chords|chord\]\] progressions
-- Apply fingerpicking to \[\[Arpeggio|arpeggio\]\] patterns
-- Read \[\[Guitar Tablature|tablature\]\] to learn specific technique applications
+- Combine strumming patterns with chord progressions
+- Apply fingerpicking to arpeggio patterns
+- Read tablature to learn specific technique applications
 
 ### Style-Specific Approaches
 
 **Classical guitar** - Emphasis on fingerpicking precision and tone
-**Rock/Pop** - Strong strumming, power \[\[Chords|chords\]\], and rhythm focus  
-**Folk/Country** - Fingerpicking patterns, open \[\[Chords|chords\]\], and melody integration
-**Jazz** - Complex \[\[Chords|chord\]\] voicings, sophisticated rhythm, and improvisation
+**Rock/Pop** - Strong strumming, power chords, and rhythm focus  
+**Folk/Country** - Fingerpicking patterns, open chords, and melody integration
+**Jazz** - Complex chord voicings, sophisticated rhythm, and improvisation
 
-Mastering these fundamental techniques provides the physical foundation for all guitar playing, enabling you to execute \[\[Chords|chords\]\], \[\[Arpeggio|arpeggios\]\], and \[\[Guitar Tablature|tablature\]\] with confidence and musical expression.
+Mastering these fundamental techniques provides the physical foundation for all guitar playing, enabling you to execute chords, arpeggios, and tablature with confidence and musical expression.

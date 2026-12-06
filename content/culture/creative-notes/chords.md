@@ -129,7 +129,7 @@ Most popular songs use only 3-4 chords. Start by learning to identify and play c
 - **Use a metronome** - Develop steady rhythm while changing chords
 - **Practice transitions** - Focus on moving between specific chord pairs
 
-### \[\[Arpeggio|Arpeggios\]\]
+### Arpeggios
 
 When chord notes are played individually rather than simultaneously, they become arpeggios - an essential technique for both instruments.
 

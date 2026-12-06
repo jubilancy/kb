@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Relational Data.md (lines 7-63)"]
 aliases: ["concepts/Relational Data"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[markup-language]]"]
-word-count: 548
+word-count: 545
 draft: false
 ---
 
@@ -63,12 +63,12 @@ draft: false
 
 ## Connection to Knowledge Organization
 
-Relational principles appear in effective personal knowledge systems, even when not explicitly mathematical. The practice of creating **consistent linking structures** in a \[\[Digital Garden|Digital Garden\]\] reflects relational thinking about information organization.
+Relational principles appear in effective personal knowledge systems, even when not explicitly mathematical. The practice of creating **consistent linking structures** in a Digital Garden reflects relational thinking about information organization.
 
-When we establish **systematic relationships** between \[\[Atomic Notes|atomic notes\]\] based on logical categories rather than just associative meaning, we're applying relational principles to personal knowledge management.
+When we establish **systematic relationships** between atomic notes based on logical categories rather than just associative meaning, we're applying relational principles to personal knowledge management.
 
 ## Relationship to Meaning
 
-While \[\[Semantic Data|semantic data\]\] emphasizes **contextual meaning and interpretation**, relational data prioritizes **structural consistency and logical operations**. These approaches are complementary: relational structures provide the **organizational foundation** that enables semantic meaning to be preserved and queried systematically.
+While semantic data emphasizes **contextual meaning and interpretation**, relational data prioritizes **structural consistency and logical operations**. These approaches are complementary: relational structures provide the **organizational foundation** that enables semantic meaning to be preserved and queried systematically.
 
 The mathematical rigor of relational approaches ensures that **meaning can be reliably retrieved** through consistent structural operations, while semantic approaches ensure that the **meaning itself is preserved** in the organizational process.

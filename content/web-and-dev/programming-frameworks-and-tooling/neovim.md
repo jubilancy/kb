@@ -601,7 +601,7 @@ vim.keymap.set("n", "<C-S-p>", "<cmd>Telescope commands<cr>")
 
 - **ToggleTerm**: Embedded terminal windows
 - **LazyGit**: Terminal-based Git interface
-- **Shell integration**: Use NeoVim as `$EDITOR` for \[\[Git\]\] commits
+- **Shell integration**: Use NeoVim as `$EDITOR` for Git commits
 
 ### Development Workflow
 
@@ -610,4 +610,4 @@ vim.keymap.set("n", "<C-S-p>", "<cmd>Telescope commands<cr>")
 - **Linters**: Code quality checks
 - **Debuggers**: Integrated debugging support
 
-NeoVim's power lies in its composability and the philosophy that efficient text editing comes from combining simple, powerful commands. The learning curve is steep initially, but the productivity gains compound over time as muscle memory develops. See \[\[Consistency|consistency`\]\] for the importance of regular practice in building these habits.
+NeoVim's power lies in its composability and the philosophy that efficient text editing comes from combining simple, powerful commands. The learning curve is steep initially, but the productivity gains compound over time as muscle memory develops. See consistency` for the importance of regular practice in building these habits.

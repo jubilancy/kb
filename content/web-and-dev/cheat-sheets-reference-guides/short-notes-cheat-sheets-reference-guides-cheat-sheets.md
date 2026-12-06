@@ -25,7 +25,7 @@ Several [GitHub](https://github.com/) repositories offer [CLI](https://en.wikipe
 
 ---
 
-### **\[\[Top Obsidian CLI Repositories\]\]**
+### **Top Obsidian CLI Repositories**
 
 - **[obsidian-cli](https://github.com/YukiGasai/obsidian-cli)**: A comprehensive [Rust](https://www.rust-lang.org/)-based tool that allows you to create notes, move files, and append content to specific sections from your shell.
 

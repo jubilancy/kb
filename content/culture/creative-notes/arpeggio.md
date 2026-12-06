@@ -17,11 +17,11 @@ draft: false
 
 <!-- source: llm-raw-1/creative/Arpeggio.md (lines 7-143) -->
 
-An **arpeggio** is a type of \[\[Chords|broken chord\]\] in which the notes that compose a chord are individually sounded in a progressive rising or descending order. The word "arpeggio" comes from the Italian word "arpeggiare," which means "to play like a harp."
+An **arpeggio** is a type of broken chord in which the notes that compose a chord are individually sounded in a progressive rising or descending order. The word "arpeggio" comes from the Italian word "arpeggiare," which means "to play like a harp."
 
 ## What Makes an Arpeggio
 
-While \[\[Chords|chords\]\] are played with all notes sounding simultaneously, arpeggios break those same notes into a melodic sequence. This creates a flowing, lyrical sound that's fundamental to many musical styles.
+While chords are played with all notes sounding simultaneously, arpeggios break those same notes into a melodic sequence. This creates a flowing, lyrical sound that's fundamental to many musical styles.
 
 **Key characteristics:**
 
@@ -69,7 +69,7 @@ This pattern plays C - E - G - C (the notes of C major chord) in ascending order
 
 ### Major Arpeggios
 
-Built from major \[\[Chords|chords\]\] using root, major third, and perfect fifth:
+Built from major chords using root, major third, and perfect fifth:
 
 - **C Major:** C - E - G
 - **G Major:** G - B - D
@@ -77,7 +77,7 @@ Built from major \[\[Chords|chords\]\] using root, major third, and perfect fift
 
 ### Minor Arpeggios
 
-Built from minor \[\[Chords|chords\]\] using root, minor third, and perfect fifth:
+Built from minor chords using root, minor third, and perfect fifth:
 
 - **A Minor:** A - C - E
 - **E Minor:** E - G - B
@@ -148,7 +148,7 @@ Essential technique in:
 ### Musical Context
 
 - Practice arpeggios within actual song progressions
-- Combine with \[\[Chords|chord\]\] playing for complete arrangements
+- Combine with chord playing for complete arrangements
 - Listen to how professional musicians use arpeggios in different styles
 
-Arpeggios bridge the gap between \[\[Chords|harmonic\]\] and melodic playing, making them essential for developing both technical skill and musical understanding on any instrument.
+Arpeggios bridge the gap between harmonic and melodic playing, making them essential for developing both technical skill and musical understanding on any instrument.

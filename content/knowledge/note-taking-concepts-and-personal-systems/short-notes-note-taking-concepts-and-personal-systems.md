@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Data.md (lines 7-33)", "llm-raw-1/concepts/Micropolitan Statistical Area.md (lines 6-17)", "llm-raw-1/systems/Atomic Notes.md (lines 6-30)", "llm-raw-1/systems/Consistency Killers.md (lines 7-30)", "llm-raw-1/systems/Consistency.md (lines 7-31)", "llm-raw-1/systems/Continuous Care.md (lines 7-29)", "llm-raw-1/systems/Extrinsic Motivation.md (lines 7-41)", "llm-raw-1/systems/Intrinsic Motivation.md (lines 7-37)", "llm-raw-1/systems/Motivation.md (lines 7-35)", "llm-raw-1/systems/Move Your Body.md (lines 7-29)"]
 aliases: []
 related: []
-word-count: 2330
+word-count: 2315
 draft: false
 ---
 
@@ -25,25 +25,25 @@ draft: false
 
 Modern data organization revolves around two fundamental approaches that address different aspects of information structure and meaning:
 
-**\[\[Semantic Data|Semantic Data\]\]**: Focuses on adding **meaning and context** to raw information through structured relationships and ontologies. This approach emphasizes the **significance** of data elements and their real-world connections.
+**Semantic Data**: Focuses on adding **meaning and context** to raw information through structured relationships and ontologies. This approach emphasizes the **significance** of data elements and their real-world connections.
 
-**\[\[Relational Data|Relational Data\]\]**: Organizes information using **mathematical principles** derived from set theory and first-order logic. This approach emphasizes **consistency** and **declarative querying** through structured relationships.
+**Relational Data**: Organizes information using **mathematical principles** derived from set theory and first-order logic. This approach emphasizes **consistency** and **declarative querying** through structured relationships.
 
 ### Practical Integration
 
-These paradigms often complement rather than compete with each other. **Semantic approaches** excel at representing complex, interconnected knowledge domains—similar to how a \[\[Digital Garden|Digital Garden\]\] creates meaning through linked, evolving notes. **Relational approaches** provide the structural foundation for consistent data storage and retrieval.
+These paradigms often complement rather than compete with each other. **Semantic approaches** excel at representing complex, interconnected knowledge domains—similar to how a Digital Garden creates meaning through linked, evolving notes. **Relational approaches** provide the structural foundation for consistent data storage and retrieval.
 
 ### Connection to Knowledge Systems
 
-Data organization principles directly influence how we structure and access knowledge. The practice of creating \[\[Atomic Notes|atomic notes\]\] reflects semantic data principles by ensuring each piece of information has clear meaning and context. Meanwhile, the systematic linking between notes mirrors relational principles of organized, queryable connections.
+Data organization principles directly influence how we structure and access knowledge. The practice of creating atomic notes reflects semantic data principles by ensuring each piece of information has clear meaning and context. Meanwhile, the systematic linking between notes mirrors relational principles of organized, queryable connections.
 
 Understanding both semantic and relational data concepts provides a theoretical foundation for more effective personal knowledge management and professional data work.
 
 ### Related Concepts
 
-- **\[\[Markup Language|Markup Languages\]\]**: Structural approaches to organizing and presenting information
-- **\[\[javascript|JavaScript\]\]**: Programming tools for manipulating and presenting data
-- **\[\[Digital Garden|Digital Gardens\]\]**: Personal knowledge systems that implement both semantic and relational principles
+- **Markup Languages**: Structural approaches to organizing and presenting information
+- **JavaScript**: Programming tools for manipulating and presenting data
+- **Digital Gardens**: Personal knowledge systems that implement both semantic and relational principles
 
 ## Micropolitan Statistical Area
 
@@ -79,7 +79,7 @@ Use **descriptive titles** that clearly indicate the note's single focus. The ti
 
 Atomic notes gain power through **intentional linking**. Each note should connect to related concepts using `\[\[wiki-style links\]\]`, building a network of interconnected knowledge rather than isolated fragments.
 
-The atomic principle works within your broader \[\[Digital Garden|Digital Garden\]\]—individual notes grow and evolve while maintaining their focused scope. This supports the practice of \[\[Sweep Your Mind|sweeping your mind\]\] by providing clear containers for distinct thoughts.
+The atomic principle works within your broader Digital Garden—individual notes grow and evolve while maintaining their focused scope. This supports the practice of sweeping your mind by providing clear containers for distinct thoughts.
 
 ### Common Pitfalls
 
@@ -93,7 +93,7 @@ The atomic principle works within your broader \[\[Digital Garden|Digital Garden
 
 <!-- source: llm-raw-1/systems/Consistency Killers.md (lines 7-30) -->
 
-The biggest threats to \[\[Consistency\]\] aren't external obstacles—they're mental traps and poor planning decisions that sabotage habits before they can develop.
+The biggest threats to Consistency aren't external obstacles—they're mental traps and poor planning decisions that sabotage habits before they can develop.
 
 ### Perfectionism
 
@@ -141,15 +141,15 @@ You don't need to be perfect. You need to be consistent. Progress compounds, and
 
 ### Related Concepts
 
-- \[\[Move Your Body\]\]: Daily movement as an example of beneficial consistency
-- \[\[Motivation Strategies|Encouragements\]\]: Practical tips that support consistent behavior
-- \[\[Consistency Killers\]\]: Common patterns that destroy consistent habits
+- Move Your Body: Daily movement as an example of beneficial consistency
+- Encouragements: Practical tips that support consistent behavior
+- Consistency Killers: Common patterns that destroy consistent habits
 
 ## Continuous Care
 
 <!-- source: llm-raw-1/systems/Continuous Care.md (lines 7-29) -->
 
-\[\[Consistency\]\] matters more than intensity when tending a digital knowledge system. Like any living system, your notes thrive through regular, gentle attention rather than sporadic bursts of activity. Continuous care is the practice of returning to your ideas repeatedly—refining, connecting, and pruning—to transform scattered information into interconnected knowledge.
+Consistency matters more than intensity when tending a digital knowledge system. Like any living system, your notes thrive through regular, gentle attention rather than sporadic bursts of activity. Continuous care is the practice of returning to your ideas repeatedly—refining, connecting, and pruning—to transform scattered information into interconnected knowledge.
 
 ### Sustained Attention Over Intensity
 
@@ -184,7 +184,7 @@ Extrinsic motivation is **motivation driven by external factors** such as reward
 **Identified Regulation**: Accepting external goals as personally important
 **Integrated Regulation**: Aligning external requirements with personal values and identity
 
-The closer extrinsic motivation moves toward integration, the more it **resembles and supports \[\[Intrinsic Motivation|intrinsic motivation\]\]**.
+The closer extrinsic motivation moves toward integration, the more it **resembles and supports intrinsic motivation**.
 
 ### When Extrinsic Motivation Works
 
@@ -241,7 +241,7 @@ This explains why someone with ADHD might hyperfocus on personally meaningful pr
 
 ### Relationship to Other Motivation
 
-Intrinsic motivation can be **undermined by excessive \[\[Extrinsic Motivation|extrinsic rewards\]\]**, particularly when those rewards feel controlling rather than supportive. However, well-designed external structure can actually **support** intrinsic motivation by providing the framework within which autonomy can flourish.
+Intrinsic motivation can be **undermined by excessive extrinsic rewards**, particularly when those rewards feel controlling rather than supportive. However, well-designed external structure can actually **support** intrinsic motivation by providing the framework within which autonomy can flourish.
 
 The key insight: intrinsic motivation is not about working in isolation, but about feeling **personally invested** in the outcomes you're pursuing.
 
@@ -269,14 +269,14 @@ For individuals with **ADHD**, motivation patterns often differ from neurotypica
 
 Motivation manifests in two primary forms:
 
-- **\[\[Intrinsic Motivation\]\]**: Drive arising from internal satisfaction and personal fulfillment
-- **\[\[Extrinsic Motivation\]\]**: Drive arising from external rewards, consequences, or pressures
+- **Intrinsic Motivation**: Drive arising from internal satisfaction and personal fulfillment
+- **Extrinsic Motivation**: Drive arising from external rewards, consequences, or pressures
 
 The interplay between these types significantly affects both the **quality of experience** and **long-term sustainability** of motivated behavior.
 
 ### Connection to Action
 
-Understanding your personal motivation patterns enables more effective goal-setting and habit formation. This knowledge supports practical applications found in \[\[Motivation Strategies|motivation strategies\]\] and helps explain why certain productivity approaches work better than others.
+Understanding your personal motivation patterns enables more effective goal-setting and habit formation. This knowledge supports practical applications found in motivation strategies and helps explain why certain productivity approaches work better than others.
 
 ## Move Your Body
 
@@ -284,13 +284,13 @@ Understanding your personal motivation patterns enables more effective goal-sett
 
 Move your body every day. Benefits include improved sleep quality, reduced risk of chronic disease, increased productivity, and reduced anxiety.
 
-The "every day" part is important, because \[\[Consistency\]\] is key to most things worth doing.
+The "every day" part is important, because Consistency is key to most things worth doing.
 
 ### Getting Started
 
-Start with 5-10 minutes daily. As noted in \[\[Motivation Strategies|Encouragements\]\], "tiny habits deliver big results in a year" and "have no 'Zero-Days.'"
+Start with 5-10 minutes daily. As noted in Encouragements, "tiny habits deliver big results in a year" and "have no 'Zero-Days.'"
 
-Follow the morning movement advice from \[\[Motivation Strategies|Encouragements\]\]: "get some movement in before starting work. Go for a walk, a short bike ride, something outside."
+Follow the morning movement advice from Encouragements: "get some movement in before starting work. Go for a walk, a short bike ride, something outside."
 
 ### Movement Options
 

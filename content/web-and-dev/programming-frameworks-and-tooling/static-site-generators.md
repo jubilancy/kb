@@ -27,12 +27,12 @@ Static Site Generators (SSGs) are applications that take your content, apply it 
 The fundamental idea behind SSGs is to do as much work as possible at build time, rather than request time.
 - **Performance**: Since the HTML is pre-built, there is no server-side processing or database query needed to serve a page.
 - **Security**: With no database or complex server-side logic to attack, the surface area for vulnerabilities is dramatically reduced.
-- **Simplicity**: Hosting is as simple as placing files on a server. This also makes deployment and versioning straightforward with tools like \[\[Git\]\].
+- **Simplicity**: Hosting is as simple as placing files on a server. This also makes deployment and versioning straightforward with tools like Git.
 
 ## How They Work
 
 The typical SSG workflow is:
-1.  **Content Creation**: You write content in a markup language like \[\[Markdown\]\].
+1.  **Content Creation**: You write content in a markup language like Markdown.
 2.  **Templating**: You create reusable templates (e.g., for headers, footers, page layouts) using a templating engine.
 3.  **Build Process**: You run the SSG's build command. It reads the content, processes it through the templates, and generates the final static site.
 4.  **Deployment**: You deploy the resulting `public` or `dist` folder to a web host.
@@ -42,10 +42,10 @@ The typical SSG workflow is:
 The SSG ecosystem is vast, with options available for many different programming languages and use cases.
 
 - **Next.js**: A React framework that excels at static and server-rendered applications.
-- **Hugo**: Written in \[\[Golang|Go\]\], known for its incredible build speed.
+- **Hugo**: Written in Go, known for its incredible build speed.
 - **Eleventy (11ty)**: A simpler, flexible generator written in JavaScript.
 - **Jekyll**: One of the originals, written in Ruby and powers GitHub Pages.
-- **\[\[zola|Zola\]\]**: A fast and flexible SSG written in Rust.
+- **Zola**: A fast and flexible SSG written in Rust.
 
 ## Common Use Cases
 

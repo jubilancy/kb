@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/development/Uv.md (lines 7-51) -->
 
-`uv` is a modern Python package installer designed to be a drop-in replacement for `pip` and `pip-tools`. Written in Rust, it is incredibly fast and aims to provide a single, cohesive tool for Python dependency management. It is developed by Astral, the same company behind the \[\[Ruff\]\] linter.
+`uv` is a modern Python package installer designed to be a drop-in replacement for `pip` and `pip-tools`. Written in Rust, it is incredibly fast and aims to provide a single, cohesive tool for Python dependency management. It is developed by Astral, the same company behind the Ruff linter.
 
 > [!info]
 > uv's key innovation is its high-performance, parallel dependency resolver. This allows it to resolve and install packages significantly faster than traditional tools like pip, especially in complex projects.
@@ -59,4 +59,4 @@ uv pip compile requirements.in -o requirements.txt
 uv pip sync requirements.txt
 ```
 
-uv is a game-changer for Python development, drastically reducing the time spent waiting for dependencies to install or resolve. Its speed and unified feature set make it a powerful companion to other modern Python tools like \[\[Ruff\]\].
+uv is a game-changer for Python development, drastically reducing the time spent waiting for dependencies to install or resolve. Its speed and unified feature set make it a powerful companion to other modern Python tools like Ruff.

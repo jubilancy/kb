@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Python Cheat Sheet.md (lines 7-188) -->
 
-This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Python\]\] programming language. For a more detailed explanation, see the main \[\[Python\]\] note.
+This cheat sheet provides a quick reference for the most common syntax and features in the Python programming language. For a more detailed explanation, see the main Python note.
 
 ## Syntax and Variables
 

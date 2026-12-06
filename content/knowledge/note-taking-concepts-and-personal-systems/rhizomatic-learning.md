@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Rhizomatic Learning.md (lines 7-46)"]
 aliases: ["concepts/Rhizomatic Learning"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[relational-data]]"]
-word-count: 480
+word-count: 472
 draft: false
 ---
 
@@ -19,7 +19,7 @@ draft: false
 
 Rhizomatic learning is a variety of pedagogical practices informed by the work of Gilles Deleuze and Félix Guattari. It takes its name from the rhizome—an underground stem in which various plants asexually reproduce via budding.
 
-In contrast to goal-directed and hierarchical theories of learning, rhizomatic learning posits that learning is most effective when it allows participants to react to evolving circumstances, preserving lines of flight that allow a fluid and continually evolving redefinition of the task at hand. In such a structure, \[\[Community as Curriculum|the community becomes the curriculum\]\], subverting traditional notions of instructional design where objectives pre-exist student involvement.
+In contrast to goal-directed and hierarchical theories of learning, rhizomatic learning posits that learning is most effective when it allows participants to react to evolving circumstances, preserving lines of flight that allow a fluid and continually evolving redefinition of the task at hand. In such a structure, the community becomes the curriculum, subverting traditional notions of instructional design where objectives pre-exist student involvement.
 
 ## Core Principles
 
@@ -41,17 +41,17 @@ Learning systems continuously regenerate themselves through interaction and grow
 
 ## Connection to Digital Gardening
 
-Rhizomatic learning principles align closely with \[\[Digital Garden|Digital Garden\]\] practices. Both embrace:
+Rhizomatic learning principles align closely with Digital Garden practices. Both embrace:
 
 - **Non-linear exploration**: Ideas connect in unexpected ways rather than following predetermined structures
-- **\[\[Emergent Learning|Emergent organization\]\]**: Categories and connections develop organically rather than being imposed from the start
+- **Emergent organization**: Categories and connections develop organically rather than being imposed from the start
 - **Community cultivation**: Knowledge grows through sharing and interaction with others
 - **Continuous evolution**: Understanding deepens and changes over time through ongoing engagement
 
-The practice of maintaining \[\[Atomic Notes|Atomic Notes\]\] reflects rhizomatic thinking—each note can connect to any other, creating new pathways and relationships as your understanding develops. Like a rhizome, your digital garden grows through multiple entry points and connections rather than following a single hierarchical structure.
+The practice of maintaining Atomic Notes reflects rhizomatic thinking—each note can connect to any other, creating new pathways and relationships as your understanding develops. Like a rhizome, your digital garden grows through multiple entry points and connections rather than following a single hierarchical structure.
 
 ## Modern Relevance
 
 In an era of rapid change and information abundance, rhizomatic learning offers valuable approaches for lifelong learning, complex problem solving, and navigating networked information environments. The principles become increasingly relevant as traditional hierarchical structures prove inadequate for addressing complex, interconnected challenges in our rapidly changing world.
 
-The \[\[Community as Curriculum|community as curriculum\]\] approach and \[\[Emergent Learning|emergent learning\]\] objectives provide frameworks for more adaptive and responsive educational experiences.
+The community as curriculum approach and emergent learning objectives provide frameworks for more adaptive and responsive educational experiences.

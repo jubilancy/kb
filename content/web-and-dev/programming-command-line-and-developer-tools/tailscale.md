@@ -45,7 +45,7 @@ Tailscale is a modern VPN (Virtual Private Network) service that makes it easy t
 
 - **Remote Access**: Securely connect to your work or home machines from anywhere.
 - **Development Environments**: Connect your local machine directly to staging servers or cloud databases without exposing them to the public internet.
-- **Private Services**: Host services (like a \[\[Git\]\] server or a wiki) that are only accessible to devices on your tailnet.
+- **Private Services**: Host services (like a Git server or a wiki) that are only accessible to devices on your tailnet.
 - **Connecting Teams**: Create a shared network for a team of developers to access internal resources securely.
 
 Tailscale simplifies the process of creating secure private networks, making it a powerful tool for individual developers, remote teams, and organizations that need to connect distributed devices and services securely.

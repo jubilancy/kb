@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Docker Cheat Sheet.md (lines 7-132) -->
 
-This cheat sheet provides a quick reference for common \[\[Docker\]\] and Docker Compose commands.
+This cheat sheet provides a quick reference for common Docker and Docker Compose commands.
 
 ## Image Management
 

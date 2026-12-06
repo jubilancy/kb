@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Github.md (lines 5-88)", "llm-raw-1/development/Zola.md (lines 6-87)", "llm-raw-1/note/react-js.md (lines 1-57)", "llm-raw-1/tutorials/Adding Prettier to Node.md (lines 10-100)"]
 aliases: []
 related: []
-word-count: 911
+word-count: 909
 draft: false
 ---
 
@@ -106,9 +106,9 @@ draft: false
 
 <!-- source: llm-raw-1/development/Zola.md (lines 6-87) -->
 
-[Zola](https://www.getzola.org/) is a fast \[\[Static Site Generators|static site generator\]\] (SSG) contained in a single binary with everything built-in, it has no other dependencies. It is _by far_ my preferred way to build static websites.
+[Zola](https://www.getzola.org/) is a fast static site generator (SSG) contained in a single binary with everything built-in, it has no other dependencies. It is _by far_ my preferred way to build static websites.
 
-SSGs use dynamic templates to transform content into static HTML pages. Static sites are thus very fast and require no databases, making them easy to host. Content is written in \[\[Markdown\]\].
+SSGs use dynamic templates to transform content into static HTML pages. Static sites are thus very fast and require no databases, making them easy to host. Content is written in Markdown.
 
 ### Useful Commands
 

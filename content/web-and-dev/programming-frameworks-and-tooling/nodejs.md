@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/development/Nodejs.md (lines 7-52) -->
 
-Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allows developers to write server-side applications in \[\[Javascript|JavaScript\]\], breaking the language free from its traditional confines within the web browser. Node.js is known for its non-blocking, event-driven architecture, which makes it highly efficient and suitable for building scalable network applications.
+Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allows developers to write server-side applications in JavaScript, breaking the language free from its traditional confines within the web browser. Node.js is known for its non-blocking, event-driven architecture, which makes it highly efficient and suitable for building scalable network applications.
 
 > [!info]
 > The core philosophy of Node.js is to handle many connections with high throughput, making it ideal for I/O-intensive applications like web servers, API backends, and real-time services.
@@ -30,7 +30,7 @@ Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allow
 
 ## Key Features
 
-- **\[\[NPM\]\] (Node Package Manager)**: Node.js comes with \[\[NPM\]\], the world's largest software registry. It provides access to hundreds of thousands of open-source libraries and tools.
+- **NPM (Node Package Manager)**: Node.js comes with NPM, the world's largest software registry. It provides access to hundreds of thousands of open-source libraries and tools.
 - **Standard Library**: Includes a rich library of modules for file system operations, networking, and more.
 - **Cross-Platform**: Runs on Windows, macOS, and Linux.
 
@@ -60,4 +60,4 @@ server.listen(port, hostname, () => {
 - **Microservices**: Creating small, independent services that make up a larger application.
 - **Tooling**: Building command-line tools, build scripts, and other development utilities.
 
-Node.js has become a dominant force in web development, enabling developers to use JavaScript across the entire stack. Its vast ecosystem, managed by package managers like \[\[NPM\]\] and \[\[PNPM\]\], provides tools for nearly any task.
+Node.js has become a dominant force in web development, enabling developers to use JavaScript across the entire stack. Its vast ecosystem, managed by package managers like NPM and PNPM, provides tools for nearly any task.

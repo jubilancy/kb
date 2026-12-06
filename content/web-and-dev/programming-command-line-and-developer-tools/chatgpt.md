@@ -51,4 +51,4 @@ This instruction sets a specific persona for the model, influencing its tone, le
 - **Software Development**: Writing, documenting, and debugging code.
 - **Brainstorming**: Generating ideas for a wide range of creative and business problems.
 
-ChatGPT and models like it (e.g., \[\[Claude\]\]) represent a major advancement in artificial intelligence, providing a powerful and accessible interface for interacting with vast amounts of information and generating new content.
+ChatGPT and models like it (e.g., Claude) represent a major advancement in artificial intelligence, providing a powerful and accessible interface for interacting with vast amounts of information and generating new content.

@@ -27,9 +27,9 @@ draft: false
 
 ### **Linked Notes Resolution**
 
-- **What it does:** It treats your \[\[Linked Notes\]\] like "transclusions" or embeds.
+- **What it does:** It treats your Linked Notes like "transclusions" or embeds.
 
-- **Example:** If you have a note called `Main` that contains `!\[\[SubNote\]\]`, the plugin won't just upload the text "!\[\[SubNote\]\]"; it will grab the text inside `SubNote` and paste it into the `Main` file during the upload process.
+- **Example:** If you have a note called `Main` that contains `!\[\[SubNote\]\]`, the plugin won't just upload the text "!SubNote"; it will grab the text inside `SubNote` and paste it into the `Main` file during the upload process.
 
 - **Why use it:** This ensures your published website displays your full content even if you've split your writing across multiple smaller notes.
 
