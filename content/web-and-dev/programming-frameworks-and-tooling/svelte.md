@@ -58,7 +58,7 @@ CSS inside a Svelte component's `<style>` block is scoped by default. This means
 ```
 
 ### No Virtual DOM
-By compiling to highly optimized, imperative vanilla \[\[Javascript|JavaScript\]\], Svelte avoids the overhead of a Virtual DOM. This leads to faster updates and a smaller application footprint, which is especially beneficial for mobile and low-powered devices.
+By compiling to highly optimized, imperative vanilla JavaScript, Svelte avoids the overhead of a Virtual DOM. This leads to faster updates and a smaller application footprint, which is especially beneficial for mobile and low-powered devices.
 
 ## SvelteKit
 
@@ -98,6 +98,6 @@ Here is a simple Svelte component that demonstrates its key features:
 In this example:
 - The `<h1>` tag is reactive and will update whenever the `name` variable changes.
 - The `<input>` uses `bind:value` for two-way data binding, so typing in the input field updates the `name` variable.
-- The \[\[CSS|CSS\]\] is scoped to this component.
+- The CSS is scoped to this component.
 
 Svelte offers a fresh and compelling alternative to traditional JavaScript frameworks. Its focus on a compiler-based approach, simplicity, and performance makes it an excellent choice for building modern web applications.

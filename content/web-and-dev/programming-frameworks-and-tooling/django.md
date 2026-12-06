@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/development/Django.md (lines 7-51) -->
 
-Django is a free and open-source \[\[Python\]\] web framework that follows the model-template-views (MTV) architectural pattern. It is known for its "batteries-included" philosophy, providing developers with a vast array of tools and features needed for building robust web applications out of the box.
+Django is a free and open-source Python web framework that follows the model-template-views (MTV) architectural pattern. It is known for its "batteries-included" philosophy, providing developers with a vast array of tools and features needed for building robust web applications out of the box.
 
 > [!info]
 > Django's primary goal is to simplify the creation of complex, database-driven websites. It emphasizes reusability of components, less code, and rapid development.
@@ -33,7 +33,7 @@ Django is a free and open-source \[\[Python\]\] web framework that follows the m
 - **Object-Relational Mapper (ORM)**: Allows you to interact with your database, like PostgreSQL or SQLite, using Python code instead of writing raw SQL.
 - **Admin Interface**: Django automatically generates a production-ready admin interface for managing your application's data.
 - **Authentication and Permissions**: Includes a built-in user authentication system with support for permissions and groups.
-- **Template Engine**: A powerful template language for generating \[\[HTML\]\] dynamically.
+- **Template Engine**: A powerful template language for generating HTML dynamically.
 - **Security**: Provides built-in protection against common security threats like Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF), and SQL injection.
 
 ## The Model-Template-Views (MTV) Pattern

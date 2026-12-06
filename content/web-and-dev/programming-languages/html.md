@@ -11,13 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/HTML.md (lines 7-236)"]
 aliases: ["languages/HTML"]
 related: ["[[programming-languages-and-frameworks]]", "[[golang]]"]
-word-count: 683
+word-count: 680
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/HTML.md (lines 7-236) -->
 
-HTML (HyperText Markup Language) is the standard \[\[Markup Language|markup language\]\] for creating web pages. It defines the structure and semantic meaning of web content using elements represented by tags. HTML describes the content's purpose and meaning rather than its visual appearance, which is handled by CSS.
+HTML (HyperText Markup Language) is the standard markup language for creating web pages. It defines the structure and semantic meaning of web content using elements represented by tags. HTML describes the content's purpose and meaning rather than its visual appearance, which is handled by CSS.
 
 > [!info]
 > HTML5, the current standard, emphasizes semantic meaning and accessibility over presentational markup.
@@ -245,4 +245,4 @@ HTML works in conjunction with other web technologies:
 <div class="content-text">Article content...</div>
 ```
 
-HTML serves as the foundation of web development, providing the structural backbone that CSS styles and JavaScript enhances. Understanding semantic HTML5 elements enables the creation of accessible, maintainable web content that works across different devices and assistive technologies. Whether building static sites with \[\[Static Site Generators|static site generators\]\] or dynamic applications, HTML remains the essential building block of the web.
+HTML serves as the foundation of web development, providing the structural backbone that CSS styles and JavaScript enhances. Understanding semantic HTML5 elements enables the creation of accessible, maintainable web content that works across different devices and assistive technologies. Whether building static sites with static site generators or dynamic applications, HTML remains the essential building block of the web.

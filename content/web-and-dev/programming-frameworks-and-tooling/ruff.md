@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/development/Ruff.md (lines 7-62) -->
 
-Ruff is a modern, high-performance tool for \[\[Python\]\] development that combines the functionality of a linter and a code formatter. Written in Rust, it is designed to be orders of magnitude faster than existing tools like Flake8, isort, and Black.
+Ruff is a modern, high-performance tool for Python development that combines the functionality of a linter and a code formatter. Written in Rust, it is designed to be orders of magnitude faster than existing tools like Flake8, isort, and Black.
 
 > [!info]
 > Ruff's primary goal is to provide a single, cohesive, and extremely fast tool that can replace a large number of other Python linters and formatters, simplifying project configuration and improving developer productivity.

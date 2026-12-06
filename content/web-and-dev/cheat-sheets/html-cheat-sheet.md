@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/HTML Cheat Sheet.md (lines 7-168) -->
 
-This cheat sheet provides a quick reference for the most common tags and attributes in \[\[HTML|HTML5\]\].
+This cheat sheet provides a quick reference for the most common tags and attributes in HTML5.
 
 ## Document Structure
 

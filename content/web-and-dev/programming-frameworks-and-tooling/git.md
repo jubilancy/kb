@@ -362,7 +362,7 @@ git commit -m "Remove file from version control"
 Git integrates seamlessly with development workflows and has many complementary tools:
 
 **Workflow Integration:**
-- **Code editors**: VS Code, \[\[Neovim\]\], and other editors with Git plugins
+- **Code editors**: VS Code, Neovim, and other editors with Git plugins
 - **CI/CD pipelines**: GitHub Actions, GitLab CI for automated testing and deployment
 - **Project management**: Issue tracking and pull requests for collaborative development
 - **Code quality**: Pre-commit hooks with linters and formatters

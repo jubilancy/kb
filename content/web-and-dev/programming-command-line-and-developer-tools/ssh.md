@@ -84,4 +84,4 @@ Host github
 
 With this configuration, you can connect simply by typing `ssh webserver`.
 
-SSH is a fundamental tool for anyone working with remote servers, cloud computing, or \[\[Git\]\]. Its robust security features and versatility make it an indispensable part of modern development and system administration.
+SSH is a fundamental tool for anyone working with remote servers, cloud computing, or Git. Its robust security features and versatility make it an indispensable part of modern development and system administration.

@@ -20,7 +20,7 @@ draft: false
 Tmux is a terminal multiplexer that allows you to create and manage multiple terminal sessions within a single window. It is an essential tool for developers, system administrators, and anyone who works extensively in the command line, as it enables you to organize your workspace, run multiple processes, and detach and reattach sessions.
 
 > [!info]
-> The key benefit of Tmux is session persistence. If your \[\[SSH|SSH\]\] connection drops or you close your terminal, the sessions and processes running within Tmux continue to run in the background, ready for you to reattach at any time. A \[\[Tmux Cheat Sheet\]\] is also available.
+> The key benefit of Tmux is session persistence. If your SSH connection drops or you close your terminal, the sessions and processes running within Tmux continue to run in the background, ready for you to reattach at any time. A Tmux Cheat Sheet is also available.
 
 ## Core Concepts
 
@@ -109,4 +109,4 @@ set -g default-terminal "screen-256color"
 
 After editing your `.tmux.conf`, you can reload it by attaching to a session and running `Ctrl+b` then `:` and typing `source-file ~/.tmux.conf`.
 
-Tmux is a powerful tool for improving command-line productivity. By allowing you to organize your workspace and maintain persistent sessions, it streamlines development workflows, especially when working on remote servers with \[\[Bash\]\] and \[\[Git\]\].
+Tmux is a powerful tool for improving command-line productivity. By allowing you to organize your workspace and maintain persistent sessions, it streamlines development workflows, especially when working on remote servers with Bash and Git.

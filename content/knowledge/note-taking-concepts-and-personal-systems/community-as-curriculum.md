@@ -11,13 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Community as Curriculum.md (lines 7-41)"]
 aliases: ["concepts/Community as Curriculum"]
 related: ["[[notion-obsidian-and-note-taking]]"]
-word-count: 370
+word-count: 367
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Community as Curriculum.md (lines 7-41) -->
 
-Community as Curriculum is a core principle of \[\[Rhizomatic Learning|Rhizomatic Learning\]\] that challenges the traditional notion that curriculum is a predetermined set of content delivered by experts. Instead, the collective knowledge, experiences, and interactions of the learning community become the primary source of learning material.
+Community as Curriculum is a core principle of Rhizomatic Learning that challenges the traditional notion that curriculum is a predetermined set of content delivered by experts. Instead, the collective knowledge, experiences, and interactions of the learning community become the primary source of learning material.
 
 ## Core Concept
 
@@ -43,9 +43,9 @@ The "curriculum" changes as the community grows and learns together. New members
 
 ## Connection to Digital Practices
 
-The Community as Curriculum approach aligns with modern digital practices where knowledge is created collaboratively. Open source development projects exemplify this—the community collectively builds and maintains the "curriculum" of code and documentation. Similarly, \[\[Digital Garden|Digital Gardens\]\] grow through community interaction and sharing, while online communities of practice create learning through participation rather than formal instruction.
+The Community as Curriculum approach aligns with modern digital practices where knowledge is created collaboratively. Open source development projects exemplify this—the community collectively builds and maintains the "curriculum" of code and documentation. Similarly, Digital Gardens grow through community interaction and sharing, while online communities of practice create learning through participation rather than formal instruction.
 
-This connects naturally with \[\[Emergent Learning|Emergent Learning\]\], where learning objectives arise from community interaction rather than being imposed from outside. The two concepts reinforce each other: as the community becomes the curriculum, the directions and goals of learning emerge organically from that collective engagement.
+This connects naturally with Emergent Learning, where learning objectives arise from community interaction rather than being imposed from outside. The two concepts reinforce each other: as the community becomes the curriculum, the directions and goals of learning emerge organically from that collective engagement.
 
 ## Practical Implications
 

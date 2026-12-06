@@ -47,7 +47,7 @@ Numbers indicate which fret to press:
 
 ### Reading Direction
 
-Read from left to right, just like text. Numbers stacked vertically are played simultaneously (\[\[chords|chords\]\]), while numbers in sequence are played one after another.
+Read from left to right, just like text. Numbers stacked vertically are played simultaneously (chords), while numbers in sequence are played one after another.
 
 ## Basic Tab Examples
 
@@ -64,7 +64,7 @@ E|--------------|
 
 This shows playing frets 0, 1, 3, then 5 on the high E string.
 
-### Simple \[\[Chords|Chord\]\]
+### Simple Chord
 
 ```text
 e|--0--|
@@ -77,7 +77,7 @@ E|-----|
 
 This shows a C major chord - all numbers played simultaneously.
 
-### \[\[Arpeggio\]\] Pattern
+### Arpeggio Pattern
 
 ```text
 B|------1---1---------------|
@@ -136,7 +136,7 @@ E|-0--------6--5-----0-|-------6--5-----0-|-------6--5----|--------------------|
 
 ### Start Simple
 
-- Focus on single-note passages before attempting \[\[Chords|chords\]\]
+- Focus on single-note passages before attempting chords
 - Practice reading one string at a time
 - Use slow tempo until finger positions become automatic
 
@@ -179,4 +179,4 @@ Basic tabs don't show timing - you need to:
 - Create practice exercises for specific techniques
 - Document your own compositions
 
-Guitar tablature provides immediate visual feedback for finger placement, making it an essential skill for learning songs quickly and communicating musical ideas with other guitarists. Combined with understanding \[\[Chords|chords\]\] and \[\[Arpeggio|arpeggios\]\], tab reading opens up a vast library of guitar music.
+Guitar tablature provides immediate visual feedback for finger placement, making it an essential skill for learning songs quickly and communicating musical ideas with other guitarists. Combined with understanding chords and arpeggios, tab reading opens up a vast library of guitar music.

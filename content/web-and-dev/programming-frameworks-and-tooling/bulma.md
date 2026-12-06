@@ -17,10 +17,10 @@ draft: false
 
 <!-- source: llm-raw-1/development/Bulma.md (lines 7-83) -->
 
-Bulma is a modern \[\[CSS|CSS\]\] framework that provides a collection of pre-designed classes and components to help developers build responsive and visually appealing websites. It is built with a mobile-first approach and uses Flexbox for its grid system, making it highly flexible and intuitive for creating complex layouts.
+Bulma is a modern CSS framework that provides a collection of pre-designed classes and components to help developers build responsive and visually appealing websites. It is built with a mobile-first approach and uses Flexbox for its grid system, making it highly flexible and intuitive for creating complex layouts.
 
 > [!info]
-> One of Bulma's key differentiators is that it is a pure CSS framework, meaning it requires no JavaScript. This makes it lightweight and easy to integrate into any project or \[\[Javascript|JavaScript\]\] framework.
+> One of Bulma's key differentiators is that it is a pure CSS framework, meaning it requires no JavaScript. This makes it lightweight and easy to integrate into any project or JavaScript framework.
 
 ## Core Philosophy
 
@@ -88,8 +88,8 @@ One of Bulma's most powerful features is its set of modifier classes (e.g., `is-
 ## Integration
 
 Because Bulma is a pure CSS framework, it can be used with any backend or frontend technology. It is a popular choice for projects using:
-- \[\[Static Site Generators\]\] like Jekyll or Hugo.
-- JavaScript frameworks like Vue.js, React, or \[\[Svelte\]\].
+- Static Site Generators like Jekyll or Hugo.
+- JavaScript frameworks like Vue.js, React, or Svelte.
 - Backend frameworks like Ruby on Rails, Django, or Laravel.
 
 Bulma provides a clean, modern, and developer-friendly foundation for building websites. Its reliance on Flexbox, readable class names, and extensive component library make it a strong alternative to other CSS frameworks like Bootstrap.

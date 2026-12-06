@@ -17,10 +17,10 @@ draft: false
 
 <!-- source: llm-raw-1/development/NPM.md (lines 7-58) -->
 
-npm (Node Package Manager) is the world's largest software registry and the default package manager for the \[\[Nodejs|Node.js\]\] ecosystem. It is a command-line tool that helps developers discover, share, and manage reusable code packages (or "modules") in their projects.
+npm (Node Package Manager) is the world's largest software registry and the default package manager for the Node.js ecosystem. It is a command-line tool that helps developers discover, share, and manage reusable code packages (or "modules") in their projects.
 
 > [!info]
-> npm consists of two main parts: the CLI tool for interacting with packages, and the online npm Registry where those packages are hosted. It is installed automatically with \[\[Nodejs|Node.js\]\].
+> npm consists of two main parts: the CLI tool for interacting with packages, and the online npm Registry where those packages are hosted. It is installed automatically with Node.js.
 
 ## Core Concepts
 
@@ -65,6 +65,6 @@ npm run <script_name>
 
 ## npm vs. Alternatives
 
-While npm is the standard, other package managers like \[\[PNPM\]\] and Yarn have emerged to address some of its shortcomings, often focusing on faster performance and more efficient disk space usage.
+While npm is the standard, other package managers like PNPM and Yarn have emerged to address some of its shortcomings, often focusing on faster performance and more efficient disk space usage.
 
-npm is a fundamental tool for modern web development. It provides the building blocks that power countless applications and simplifies the process of managing dependencies in any \[\[Javascript|JavaScript\]\] project.
+npm is a fundamental tool for modern web development. It provides the building blocks that power countless applications and simplifies the process of managing dependencies in any JavaScript project.

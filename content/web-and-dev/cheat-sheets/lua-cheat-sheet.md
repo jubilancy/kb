@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Lua Cheat Sheet.md (lines 7-147) -->
 
-This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Lua\]\] programming language.
+This cheat sheet provides a quick reference for the most common syntax and features in the Lua programming language.
 
 ## Syntax and Variables
 

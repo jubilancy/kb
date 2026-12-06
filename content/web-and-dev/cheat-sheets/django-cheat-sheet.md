@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Django Cheat Sheet.md (lines 7-147) -->
 
-This cheat sheet provides a quick reference for common commands and syntax in the \[\[Django\]\] framework.
+This cheat sheet provides a quick reference for common commands and syntax in the Django framework.
 
 ## Project and App Management
 

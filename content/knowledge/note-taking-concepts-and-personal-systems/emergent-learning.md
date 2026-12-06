@@ -11,13 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Emergent Learning.md (lines 7-39)"]
 aliases: ["concepts/Emergent Learning"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[digital-garden]]"]
-word-count: 428
+word-count: 423
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Emergent Learning.md (lines 7-39) -->
 
-Emergent Learning is a pedagogical approach where learning objectives and directions arise naturally from the learning process itself, rather than being set beforehand by instructors or institutions. It's a key principle of \[\[Rhizomatic Learning|Rhizomatic Learning\]\] that embraces uncertainty and adaptation as core features of effective learning.
+Emergent Learning is a pedagogical approach where learning objectives and directions arise naturally from the learning process itself, rather than being set beforehand by instructors or institutions. It's a key principle of Rhizomatic Learning that embraces uncertainty and adaptation as core features of effective learning.
 
 ## Core Concept
 
@@ -31,7 +31,7 @@ Learning objectives shift and evolve based on what learners discover during thei
 
 ### Process-Driven Learning
 
-The journey of learning shapes the destination. How learners engage with material, what questions they ask, and what connections they make influence where the learning leads. This mirrors how a \[\[Digital Garden|Digital Garden\]\] develops—you don't predetermine all the links and categories, but let them emerge as your understanding grows.
+The journey of learning shapes the destination. How learners engage with material, what questions they ask, and what connections they make influence where the learning leads. This mirrors how a Digital Garden develops—you don't predetermine all the links and categories, but let them emerge as your understanding grows.
 
 ### Responsive to Discovery
 
@@ -43,7 +43,7 @@ Learning unfolds like a conversation rather than following a script. Each intera
 
 ## Connection to Digital Practices
 
-Emergent Learning aligns naturally with how knowledge develops in digital environments. It works hand-in-hand with \[\[Community as Curriculum|Community as Curriculum\]\] by creating conditions where learning directions arise from community interaction. Like \[\[Atomic Notes|Atomic Notes\]\] that connect in unexpected ways, emergent learning creates new pathways of understanding through networked exploration rather than predetermined curriculum.
+Emergent Learning aligns naturally with how knowledge develops in digital environments. It works hand-in-hand with Community as Curriculum by creating conditions where learning directions arise from community interaction. Like Atomic Notes that connect in unexpected ways, emergent learning creates new pathways of understanding through networked exploration rather than predetermined curriculum.
 
 ## Practical Application
 

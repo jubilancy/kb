@@ -277,7 +277,7 @@ draft: false
 - [Better Canvas Lock](https://github.com/Mara-Li/obsidian-better-canvas-lock): [install](obsidian://show-plugin?id=better-canvas-lock) → Enhance the read-only mode in Canvas with fully lock the scroll, zoom, drag-and-drop in read-only!
 - [File indicators](https://github.com/JakobMick/obsidian-file-indicators): [install](obsidian://show-plugin?id=file-indicators) → Add custom indicators to the file explorer.
 - [Sort Frontmatter](https://github.com/mariomui/obsidian-sort-frontmatter): [install](obsidian://show-plugin?id=sort-frontmatter) → Sort frontmatter recursively.
-- [Image Classify Paste](https://github.com/ostoe/Ob-ImagePastePlugin): [install](obsidian://show-plugin?id=image-classify-paste) → Paste your image like Typora, the image link name not !\[\[Paste xxx\]\] but ![some name](relative-directory/xxx.png) with a relative directory.
+- [Image Classify Paste](https://github.com/ostoe/Ob-ImagePastePlugin): [install](obsidian://show-plugin?id=image-classify-paste) → Paste your image like Typora, the image link name not !Paste xxx but ![some name](relative-directory/xxx.png) with a relative directory.
 - [Publish URL](https://github.com/HananoshikaYomaru/obsidian-publish-url): [install](obsidian://show-plugin?id=publish-url) → Copy Obsidian Publish URL to the clipboard.
 - [3D Graph New](https://github.com/HananoshikaYomaru/obsidian-3d-graph): [install](obsidian://show-plugin?id=3d-graph-new) → A 3D Graph view.
 - [Omg.publish](https://github.com/MayMeow/obsidian-omglol-statuslog): [install](obsidian://show-plugin?id=omglol-statuslog-publish) → Post selected text to OMG.lol statuslog.

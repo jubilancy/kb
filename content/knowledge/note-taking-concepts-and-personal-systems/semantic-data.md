@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Semantic Data.md (lines 7-45)"]
 aliases: ["concepts/Semantic Data"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[scope-of-work]]"]
-word-count: 423
+word-count: 417
 draft: false
 ---
 
@@ -45,12 +45,12 @@ draft: false
 
 ## Connection to Personal Knowledge
 
-The principles of semantic data directly parallel effective personal knowledge management practices. Creating \[\[Atomic Notes|atomic notes\]\] with clear, focused meaning mirrors semantic data's emphasis on **well-defined entities**. The practice of \[\[Continuous Care|continuous care\]\] in a \[\[Digital Garden|Digital Garden\]\] reflects the ongoing refinement of semantic relationships.
+The principles of semantic data directly parallel effective personal knowledge management practices. Creating atomic notes with clear, focused meaning mirrors semantic data's emphasis on **well-defined entities**. The practice of continuous care in a Digital Garden reflects the ongoing refinement of semantic relationships.
 
-When we \[\[Sweep Your Mind|sweep our minds\]\] and organize thoughts into meaningful categories, we're essentially creating personal ontologies that preserve the **context and significance** of our ideas rather than treating them as isolated information fragments.
+When we sweep our minds and organize thoughts into meaningful categories, we're essentially creating personal ontologies that preserve the **context and significance** of our ideas rather than treating them as isolated information fragments.
 
 ## Relationship to Structure
 
-While \[\[Relational Data|relational data\]\] emphasizes **mathematical consistency** and structured querying, semantic data prioritizes **meaning preservation** and contextual understanding. Both approaches can complement each other in comprehensive information systems.
+While relational data emphasizes **mathematical consistency** and structured querying, semantic data prioritizes **meaning preservation** and contextual understanding. Both approaches can complement each other in comprehensive information systems.
 
 Semantic data provides the **conceptual framework** for understanding what information means, while relational structures provide the **organizational foundation** for consistent storage and retrieval.

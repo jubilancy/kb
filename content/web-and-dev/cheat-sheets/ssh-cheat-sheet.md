@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/SSH Cheat Sheet.md (lines 7-106) -->
 
-This cheat sheet provides a quick reference for common \[\[SSH|SSH\]\] commands and configurations.
+This cheat sheet provides a quick reference for common SSH commands and configurations.
 
 ## Basic Connection
 

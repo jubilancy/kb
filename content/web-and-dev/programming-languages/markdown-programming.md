@@ -11,16 +11,16 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/Markdown.md (lines 7-147)"]
 aliases: ["languages/Markdown"]
 related: ["[[programming-languages-and-frameworks]]", "[[lua]]"]
-word-count: 678
+word-count: 674
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/Markdown.md (lines 7-147) -->
 
-Markdown is a lightweight \[\[Markup Language|markup language\]\] that allows you to add formatting elements to plaintext documents. Created by John Gruber in 2004, Markdown is now one of the world's most popular markup languages. Its philosophy emphasizes readability above all else—a Markdown-formatted document should be publishable as-is, as plain text, without looking like it's been marked up with tags or formatting instructions.
+Markdown is a lightweight markup language that allows you to add formatting elements to plaintext documents. Created by John Gruber in 2004, Markdown is now one of the world's most popular markup languages. Its philosophy emphasizes readability above all else—a Markdown-formatted document should be publishable as-is, as plain text, without looking like it's been marked up with tags or formatting instructions.
 
 > [!info]
-> This website's content is exclusively written in Markdown. A \[\[Markdown Cheat Sheet\]\] is also available for quick reference.
+> This website's content is exclusively written in Markdown. A Markdown Cheat Sheet is also available for quick reference.
 
 ## Core Philosophy
 
@@ -156,4 +156,4 @@ Here's a sentence with a footnote.[^1]
 [^1]: This is the footnote content.
 ```
 
-Markdown's simplicity and versatility make it an excellent choice for documentation, note-taking, and web content creation. Whether you're writing technical documentation, maintaining a \[\[Digital Garden|digital garden\]\], or creating content for the web with \[\[Static Site Generators|static site generators\]\], Markdown provides the perfect balance of readability and functionality. Many developers use Markdown alongside \[\[Git\]\] for version control, creating a powerful workflow for documentation and content management.
+Markdown's simplicity and versatility make it an excellent choice for documentation, note-taking, and web content creation. Whether you're writing technical documentation, maintaining a digital garden, or creating content for the web with static site generators, Markdown provides the perfect balance of readability and functionality. Many developers use Markdown alongside Git for version control, creating a powerful workflow for documentation and content management.

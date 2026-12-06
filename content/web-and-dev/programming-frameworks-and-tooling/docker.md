@@ -112,4 +112,4 @@ docker-compose down
 - **CI/CD Pipelines**: Docker ensures a consistent environment for building, testing, and deploying applications.
 - **Local Development**: Replicate the production environment on a developer's machine to reduce inconsistencies.
 
-Docker has become an essential tool in modern software development, providing a standardized way to build and run applications. It integrates seamlessly with version control systems like \[\[Git\]\] and is a cornerstone of CI/CD workflows.
+Docker has become an essential tool in modern software development, providing a standardized way to build and run applications. It integrates seamlessly with version control systems like Git and is a cornerstone of CI/CD workflows.

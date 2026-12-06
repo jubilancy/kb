@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Scope of Work.md (lines 7-41)"]
 aliases: ["concepts/Scope of Work"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[rhizomatic-learning]]"]
-word-count: 292
+word-count: 290
 draft: false
 ---
 
@@ -49,4 +49,4 @@ A good SOW covers the essentials without getting buried in bureaucracy:
 
 ## Why It Matters
 
-The SOW is your defense against scope creep and the "one more small thing" requests that derail projects. Like \[\[Scry Your Tasks|task prioritization\]\], it forces you to be explicit about what's actually important versus what just feels urgent. When someone inevitably wants to add features or change direction, you have a document that says "here's what we agreed to—anything else is a new conversation."
+The SOW is your defense against scope creep and the "one more small thing" requests that derail projects. Like task prioritization, it forces you to be explicit about what's actually important versus what just feels urgent. When someone inevitably wants to add features or change direction, you have a document that says "here's what we agreed to—anything else is a new conversation."

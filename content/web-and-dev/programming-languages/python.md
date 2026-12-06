@@ -139,4 +139,4 @@ Python is often called a "glue language" for its ability to connect different sy
 - **Backend Development**: Powering the server-side logic of web applications.
 - **Data Analysis**: Processing, analyzing, and visualizing large datasets.
 
-With its gentle learning curve and powerful capabilities, Python is a versatile language suitable for beginners and experts alike. Its extensive libraries and active community make it a powerful tool for nearly any programming task, from simple scripts to complex machine learning models. For a quick reference, see the \[\[Python Cheat Sheet\]\].
+With its gentle learning curve and powerful capabilities, Python is a versatile language suitable for beginners and experts alike. Its extensive libraries and active community make it a powerful tool for nearly any programming task, from simple scripts to complex machine learning models. For a quick reference, see the Python Cheat Sheet.

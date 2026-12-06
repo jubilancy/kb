@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/languages/Typescript.md (lines 7-130) -->
 
-TypeScript is an open-source language developed by Microsoft that builds on \[\[Javascript|JavaScript\]\]. It adds static type definitions, which allows developers to catch errors early in the development process. TypeScript code compiles to plain JavaScript, making it compatible with any browser, host, or operating system.
+TypeScript is an open-source language developed by Microsoft that builds on JavaScript. It adds static type definitions, which allows developers to catch errors early in the development process. TypeScript code compiles to plain JavaScript, making it compatible with any browser, host, or operating system.
 
 > [!info]
 > The primary goal of TypeScript is to be a "JavaScript that scales." It provides features that help developers build and manage large, complex applications with greater confidence.
@@ -136,6 +136,6 @@ TypeScript is the language of choice for many modern web frameworks:
 - **React**: Has excellent TypeScript support.
 - **Vue**: Supports TypeScript, especially in Vue 3.
 - **Node.js**: Can be used with libraries like Express to build typed backend applications.
-- **\[\[svelte|Svelte\]\]**: SvelteKit has first-class TypeScript support.
+- **Svelte**: SvelteKit has first-class TypeScript support.
 
 By adding a powerful type system on top of JavaScript, TypeScript helps developers write more robust and maintainable code. Its excellent tooling and strong community support have made it an industry standard for building large-scale web applications.

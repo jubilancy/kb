@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/systems/Sweep Your Mind.md (lines 7-36)"]
 aliases: ["systems/Sweep Your Mind"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[scry-your-tasks]]"]
-word-count: 331
+word-count: 328
 draft: false
 ---
 
@@ -37,7 +37,7 @@ A mind sweep provides relief by **externalizing internal noise**. When you captu
 
 Mind sweeps work best as **regular practice** rather than emergency interventions. The frequency depends on your circumstances, but consistency matters more than perfection.
 
-The practice supports your broader \[\[Digital Garden|Digital Garden\]\] by providing a systematic way to transform scattered thoughts into organized \[\[Atomic Notes|Atomic Notes\]\]. It also connects naturally with \[\[Motivation Strategies|personal productivity habits\]\] that reduce mental overwhelm.
+The practice supports your broader Digital Garden by providing a systematic way to transform scattered thoughts into organized Atomic Notes. It also connects naturally with personal productivity habits that reduce mental overwhelm.
 
 ## Common Outcomes
 

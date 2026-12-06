@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/systems/Task Types.md (lines 7-54)"]
 aliases: ["systems/Task Types"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[sweep-your-mind]]"]
-word-count: 429
+word-count: 425
 draft: false
 ---
 
@@ -61,6 +61,6 @@ Ask yourself: what specifically happens if this waits another day, week, or mont
 
 ## Practical Application
 
-This framework works best when integrated with other prioritization systems. In \[\[Scry Your Tasks|scrying\]\], focus first on mission-critical items before considering time-saving tasks. During \[\[Sweep Your Mind|mind sweeping\]\], note which captured items truly need immediate action versus those that would simply be nice to complete.
+This framework works best when integrated with other prioritization systems. In scrying, focus first on mission-critical items before considering time-saving tasks. During mind sweeping, note which captured items truly need immediate action versus those that would simply be nice to complete.
 
 The goal isn't to ignore time-saving tasks entirely, but to prevent them from crowding out work that has real deadlines and consequences. Time-saving tasks get their turn when mission-critical work is handled or when you have genuine capacity for optimization work.

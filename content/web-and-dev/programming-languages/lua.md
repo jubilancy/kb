@@ -125,8 +125,8 @@ Lua's C API is a key feature that allows for deep integration with applications 
 ## Use Cases
 
 Lua's flexibility and performance make it popular in several domains:
-- **Game Development**: Used as a scripting engine in many games, including *World of Warcraft*, *Roblox*, and engines like \[\[Love|LÖVE 2D\]\].
-- **Application Scripting**: Extends applications like \[\[Neovim\]\] (for plugins), Redis (for scripts), and Wireshark (for protocol dissectors).
+- **Game Development**: Used as a scripting engine in many games, including *World of Warcraft*, *Roblox*, and engines like LÖVE 2D.
+- **Application Scripting**: Extends applications like Neovim (for plugins), Redis (for scripts), and Wireshark (for protocol dissectors).
 - **Web Development**: Used in frameworks like OpenResty, which is a web platform built on Nginx and LuaJIT.
 
 Lua's small size, high speed, and ease of integration make it a perfect choice for developers who need to add a flexible scripting layer to their applications. Its simple syntax and powerful data structures provide a robust foundation for building complex logic in an embedded environment.

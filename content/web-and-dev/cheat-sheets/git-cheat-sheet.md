@@ -17,7 +17,7 @@ draft: false
 
 <!-- source: llm-raw-1/references/Git Cheat Sheet.md (lines 7-152) -->
 
-This cheat sheet provides a quick reference for the most common commands in \[\[Git\]\].
+This cheat sheet provides a quick reference for the most common commands in Git.
 
 ## Setup and Initialization
 

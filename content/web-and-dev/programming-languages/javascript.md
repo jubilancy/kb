@@ -17,10 +17,10 @@ draft: false
 
 <!-- source: llm-raw-1/languages/Javascript.md (lines 7-59) -->
 
-JavaScript (JS) is a versatile programming language that enables interactive web pages. While initially created for client-side scripting in web browsers, its use has expanded to server-side programming with \[\[Nodejs|Node.js\]\], mobile apps, and desktop applications.
+JavaScript (JS) is a versatile programming language that enables interactive web pages. While initially created for client-side scripting in web browsers, its use has expanded to server-side programming with Node.js, mobile apps, and desktop applications.
 
 > [!info]
-> JavaScript is a multi-paradigm language, supporting event-driven, functional, and imperative programming styles. A \[\[JavaScript Cheat Sheet\]\] is also available.
+> JavaScript is a multi-paradigm language, supporting event-driven, functional, and imperative programming styles. A JavaScript Cheat Sheet is also available.
 
 ## Core Philosophy
 
@@ -63,9 +63,9 @@ async function getUserData(userId) {
 ## The JavaScript Ecosystem
 
 JavaScript's ecosystem is vast and constantly evolving.
-- **Frameworks and Libraries**: Tools like React, Angular, Vue, and \[\[Svelte\]\] provide structures for building complex user interfaces.
-- **\[\[Nodejs|Node.js\]\]**: Allows JavaScript to be used for backend development, providing APIs for file systems, networking, and more.
-- **Package Managers**: \[\[NPM\]\] and \[\[PNPM\]\] manage the millions of open-source packages available to developers.
-- **\[\[TypeScript\]\]**: A superset of JavaScript that adds static typing, improving code quality and maintainability for large-scale applications.
+- **Frameworks and Libraries**: Tools like React, Angular, Vue, and Svelte provide structures for building complex user interfaces.
+- **Node.js**: Allows JavaScript to be used for backend development, providing APIs for file systems, networking, and more.
+- **Package Managers**: NPM and PNPM manage the millions of open-source packages available to developers.
+- **TypeScript**: A superset of JavaScript that adds static typing, improving code quality and maintainability for large-scale applications.
 
 JavaScript is the engine of the modern web. Its non-blocking nature and massive ecosystem make it a powerful tool for building everything from simple websites to complex, real-time applications.
