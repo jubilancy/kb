@@ -1,0 +1,277 @@
+---
+title: "posteritati movie list - 1 (part 2 of 2)"
+description: "Sections: ITALIAN POSTERS, FRENCH POSTERS, AKIKO STEHRENBERGER, SAUL BASS, LGBTQ."
+info: "Use when you want to scan the owner's saved items on this subject."
+category: "list"
+tags: ["books-films", "list", "films", "literature", "culture"]
+concepts: ["posteritati movie list - 1", "ITALIAN POSTERS", "FRENCH POSTERS", "AKIKO STEHRENBERGER", "SAUL BASS", "LGBTQ"]
+date generated: "2026-12-05"
+date: "2026-12-05"
+source-set: "batch-1"
+sources: ["quartz/kb/lists/posteritati movie list - 1.md (lines 1-1806)"]
+aliases: ["posteritati movie list - 1"]
+related: ["[[films-books-and-reading]]", "[[posteritati-movie-list-1-part-1]]"]
+word-count: 2615
+draft: false
+---
+
+<!-- source: quartz/kb/lists/posteritati movie list - 1.md (lines 1-1806) -->
+
+## [ITALIAN POSTERS](https://posteritati.com/poster-country/italy?sort=popularity)
+- Oedipus Rex Original 1967 Italian Locandina Movie Poster
+- Blow-Up Original R1970s Italian Due Foglio Movie Poster
+- La Notte Original 1961 Italian Locandina Movie Poster
+- Amarcord Original R1980s Italian Due Foglio Movie Poster
+- The Doom Generation Original 1996 Italian Locandina Movie Poster
+- The Breakfast Club Original 1985 Italian Locandina Movie Poster
+- L'Avventura Original 1960 Italian Locandina Movie Poster
+- Spartacus Original R1960s Italian Locandina Movie Poster
+- Murder on the Orient Express Original 1974 Italian Quattro Foglio Movie Poster
+- Kiki's Delivery Service Original R2013 Italian Foglio Movie Poster
+- L'Eclisse Original 1962 Italian Locandina Movie Poster
+- The Canterbury Tales Original 1972 Italian Due Foglio Movie Poster
+- 3 Women Original 1977 Italian Locandina Movie Poster
+- The Godfather Original 1972 Italian Due Foglio Movie Poster
+- Suspiria Original 1977 Italian Locandina Movie Poster
+- Zabriskie Point Original 1970 Italian Locandina Movie Poster
+- The Apartment Original 1960 Italian Double Fotobusta Movie Poster
+- The Ten Commandments Original R1970s Italian Locandina Movie Poster
+- Funny Face Original 1957 Italian Due Foglio Movie Poster
+- Meet John Doe Original R1955 Italian Locandina Movie Poster
+- Ossessione Original 1943 Italian Fotobusta Movie Poster
+- The King of Comedy Original 1983 Italian Due Foglio Movie Poster
+- Ossessione Original 1943 Italian Fotobusta Movie Poster
+- Young at Heart Original 1955 Italian Locandina Movie Poster
+- Ossessione Original 1943 Italian Fotobusta Movie Poster
+- Ossessione Original 1943 Italian Fotobusta Movie Poster
+- Ossessione Original 1943 Italian Fotobusta Movie Poster
+- Blowing Wild Original 1954 Italian Locandina Movie Poster
+- Variety Lights Original 1950 Italian Locandina Movie Poster
+- The Glass Menagerie Original 1954 Italian Locandina Movie Poster
+- The Big Boss Original 1973 Italian Locandina Movie Poster
+- Drive My Car Original 2021 Italian Locandina Movie Poster
+- Grease Original 1978 Italian Quattro Foglio Movie Poster
+- Blade Runner Original 1982 Italian Due Foglio Movie Poster
+- Bottle Rocket Original 1996 Italian Due Foglio Movie Poster
+- No Way Out Original R1968 Italian Fotobusta Movie Poster
+- The Battle of the Last Panzer Original 1969 Italian Due Foglio Movie Poster
+- Fitzcarraldo Original 1982 Italian Locandina Movie Poster
+- The Go-Between Original 1971 Italian Locandina Movie Poster
+- Wild at Heart Original 1990 Italian Locandina Movie Poster
+- A Gunfight Original 1971 Italian Due Foglio Movie Poster
+- The Godfather: Part II Original 1975 Italian Due Foglio Movie Poster
+- Led Zeppelin: Celebration Day Original 2012 Italian Locandina Movie Poster
+- A Man Called Horse Original 1970 Italian Due Foglio Movie Poster
+- Nausicaa of the Valley of the Wind Original R2015 Italian Locandina Movie Poster
+- Burning Original 2018 Italian Locandina Movie Poster
+- The Little Mermaid Original 1990 Italian Locandina Movie Poster
+- Ferris Bueller's Day Off Original 1986 Italian Locandina Movie Poster
+- Fantastic Voyage Original 1966 Italian Locandina Movie Poster
+- My Own Private Idaho Original 1992 Italian Due Foglio Movie Poster
+[Show All](https://posteritati.com/poster-country/italy?sort=popularity)
+## [FRENCH POSTERS](https://posteritati.com/poster-country/france?sort=popularity)
+- Perfect Blue Original 1997 French Grande Movie Poster
+- Perfect Blue Original 1997 French Petite Movie Poster
+- Blow-Up Original R2015 French Petite Movie Poster
+- Goodfellas Original 1990 French Grande Movie Poster
+- Moonrise Kingdom Original 2012 French Grande Movie Poster
+- Moonrise Kingdom Original 2012 French Petite Movie Poster
+- Annie Hall Original 1977 French Grande Movie Poster
+- Amadeus Original 1984 French Moyenne Movie Poster
+- La Haine Original R2020 French Petite Movie Poster
+- Godzilla Original R1950s French Moyenne Movie Poster
+- Ace High Original R1970s French Grande Movie Poster
+- The Silence of the Lambs Original 1991 French Grande Movie Poster
+- Raising Arizona Original 1987 French Grande Movie Poster
+- Stranger by the Lake Original 2013 French Grande Movie Poster
+- Grin Without a Cat Original 1977 French Half Grande Movie Poster
+- Vivre Sa Vie Original R2011 French Grande Movie Poster
+- Jeanne Dielman, 23, Quai du Commerce 1080 Bruxelles Original 1975 French Half Grande Movie Poster
+- Portrait of a Lady on Fire Original 2019 French Grande Movie Poster
+- The 400 Blows Original R2022 French B2 Movie Poster Signed by Tom Haugomat
+- Once Upon a Time ... in Hollywood Original 2019 French Grande Movie Poster
+- The Sound of Music Original 1965 French Grande Movie Poster
+- The Doom Generation Original 1995 French Petite Movie Poster
+- Killer's Kiss Original R1980s French Half Grande Movie Poster
+- Blue Velvet Original R2014 French Petite Movie Poster
+- Red Desert Original 1964 French Grande Movie Poster
+- The Panic in Needle Park Original 1971 French Grande Movie Poster
+- Playtime Original 1967 French Grande Movie Poster
+- The Big Lebowski Original 1998 French Grande Movie Poster
+- Donkey Skin Original R2003 French Petite Movie Poster
+- Monty Python and the Holy Grail Original 1975 French Moyenne Movie Poster
+- After Hours Original 1985 French Petite Movie Poster
+- Mulholland Drive Original 2001 French Petite Movie Poster
+- The Ten Commandments Original R1970s French Petite Movie Poster
+- McCabe & Mrs. Miller Original 1971 French Grande Movie Poster
+- The Man Who Fell to Earth Original 1976 French Grande Movie Poster
+- Un Chien Andalou Original R1960s French Silver Gelatin Single-Weight Photo
+- Mon Oncle Original R1960s French Moyenne Movie Poster
+- Un Chien Andalou Original R1960s French Silver Gelatin Single-Weight Photo
+- Cannes Film Festival Original 2016 French Grande Poster
+- Un Chien Andalou Original R1960s French Silver Gelatin Single-Weight Photo
+- Un Chien Andalou Original R1960s French Silver Gelatin Single-Weight Photo
+- Oppenheimer Original 2023 French Grande Movie Poster
+- My Blueberry Nights Original 2007 French Scene Card
+- Inception Original 2010 French Petite Movie Poster
+- My Blueberry Nights Original 2007 French Scene Card
+- My Blueberry Nights Original 2007 French Scene Card
+- My Blueberry Nights Original 2007 French Scene Card
+- Love Original 2015 French Petite Movie Poster
+- In the Mood for Love Original 2000 French Petite Movie Poster
+- Taste of Cherry Original 1997 French Grande Movie Poster
+[Show All](https://posteritati.com/poster-country/france?sort=popularity)
+## [AKIKO STEHRENBERGER](https://posteritati.com/artist/572/akiko-stehrenberger?sort=popularity)
+- Funny Games Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- It Follows Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- I'm Thinking of Ending Things Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Kiss of the Damned Original 2012 U.S. One Sheet Movie Poster
+- The Pervert's Guide to Ideology Original 2013 U.S. One Sheet Movie Poster
+- A Bigger Splash Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- When I Live My Life Over Again Original 2015 U.S. One Sheet Movie Poster Signed by Robert Edwards
+- John Lewis: Good Trouble Original 2020 U.S. One Sheet Movie Poster
+- Nocturnal Animals Original 2016 U.S. One Sheet Movie Poster
+- After the Storm Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Inferno Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Possessor Original 2020 U.S. Screenprint Signed by Akiko Stehrenberger
+- Funny Games Original 2007 U.S. Mini Movie Poster
+- When I Live My Life Over Again Original 2015 U.S. One Sheet Movie Poster
+- Breathless Original 2023 U.S. Giclee Signed by Akiko Stehrenberger
+- The Last of Us Original 2023 U.S. Giclee Signed by Akiko Stehrenberger
+- Fleabag Original 2023 U.S. Giclee Signed by Akiko Stehrenberger
+- The Last Black Man in San Francisco Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Funny Games Original 2007 French Petite Movie Poster
+- The Last Black Man in San Francisco Original 2019 Japanese B5 Chirashi Handbill
+- Tyler the Creator / Grace Jones Original 2023 U.S. Giclee Signed by Akiko Stehrenberger
+- Colossal Original 2016 U.S. Screenprint
+- Paper Airplane Original 2021 U.S. Giclee Signed by Akiko Stehrenberger
+- Akikomatic: The Work of Akiko Stehrenberger Original 2020 U.S. Book Signed by Akiko Stehrenberger
+- The Batman Original 2022 U.S. Print Signed by Akiko Stehrenberger
+- Breathless Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Colossal Original 2016 U.S. Screenprint Signed by Akiko Stehrenberger
+- Contagion Original 2011 U.S. One Sheet Movie Poster
+- Dune Original 2021 U.S. Movie Poster Signed by Akiko Stehrenberger
+- Dune Original 2021 U.S. Giclee
+- Dune Original 2021 U.S. Movie Poster
+- Fleabag Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Funny Games Original 2007 U.S. One Sheet Movie Poster
+- Funny Games Original 2007 French Grande Movie Poster
+- The Jesus Rolls Original 2019 U.S. One Sheet Movie Poster
+- The Last Black Man in San Francisco Original 2019 U.S. One Sheet Movie Poster
+- The Last Black Man in San Francisco Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Last Days Original 2016 U.S. Screenprint Signed by Akiko Stehrenberger
+- Life During Wartime Original 2009 U.S. One Sheet Movie Poster
+- The Pervert's Guide to Ideology Original 2013 U.S. One Sheet Movie Poster
+- Point Break Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Portrait of a Lady on Fire Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Portrait of a Lady on Fire Original 2022 U.S. Giclee Signed by Akiko Stehrenberger
+- Portrait of a Lady on Fire Original 2022 U.S. Print
+- Portrait of a Lady on Fire Original 2023 U.S. Giclee
+- Spring Breakers Original 2020 U.S. Giclee Signed by Akiko Stehrenberger
+- Tar Original 2023 U.S. Screenprint
+- Tar Original 2023 U.S. Screenprint Signed by Todd Field / Cate Blanchett
+- Tar Original 2023 U.S. Screenprint Signed by Todd Field
+- Tyler the Creator / Grace Jones Original 2021 U.S. Giclee Signed by Akiko Stehrenberger
+[Show All](https://posteritati.com/artist/572/akiko-stehrenberger?sort=popularity)
+## [SAUL BASS](https://posteritati.com/artist/168/saul-bass?sort=popularity)
+- The Two of Us Original R2005 U.S. One Sheet Movie Poster
+- Saint Joan Original 1957 U.S. One Sheet Movie Poster
+- The Man with the Golden Arm Original 1955 U.S. One Sheet Movie Poster
+- The Shining Original 1980 U.S. Title Card
+- Saint Joan Original 1957 U.S. Scene Card
+- The Two of Us Original 1967 U.S. Mini Movie Poster
+- Bunny Lake Is Missing Original 1965 U.S. Movie Herald
+- The Shining Original 1980 U.S. Lobby Card Set of 11
+- The Man with the Golden Arm Original 1956 Italian Locandina Movie Poster
+- 2nd New York Film Festival Original 1964 U.S. Half Subway Poster
+- 67th Academy Awards Original 1995 U.S. One Sheet Poster
+- 68th Academy Awards Original 1996 U.S. One Sheet Poster
+- Advise & Consent Original 1980s U.S. Movie Poster
+- Advise & Consent Original 1962 U.S. Scene Card
+- Advise & Consent Original 1962 U.S. Scene Card
+- Advise & Consent Original 1962 U.S. One Sheet Movie Poster
+- Advise & Consent Original 1962 U.S. Half Sheet Movie Poster
+- Advise & Consent Original 1962 U.S. Three Sheet Movie Poster
+- Advise & Consent Original 1962 U.S. Title Card
+- Advise & Consent Original 1962 U.S. Window Card Movie Poster
+- Anatomy of a Murder Original 1959 Argentine Movie Poster
+- Anatomy of a Murder Original 1980s U.S. Movie Poster
+- Anatomy of a Murder Original 1959 U.S. Title Card
+- Anatomy of a Murder Original 1959 U.S. One Sheet Movie Poster
+- Anatomy of a Murder Original 1959 Italian Locandina Movie Poster
+- Anatomy of a Murder Original R1960s Italian Locandina Movie Poster
+- Anatomy of a Murder Original 1959 U.S. Scene Card
+- Anatomy of a Murder Original 1959 U.S. Scene Card
+- Anatomy of a Murder Original 1959 U.S. Scene Card
+- Anatomy of a Murder Original 1959 Swedish Stolpe Movie Poster
+- Anatomy of a Murder Original 1959 U.S. Half Sheet Movie Poster
+- Anatomy of a Murder Original 1959 U.S. Half Sheet Movie Poster
+- Anatomy of a Murder Original 1959 U.S. Insert Movie Poster
+- Anatomy of a Murder Original 1959 Japanese B2 Movie Poster
+- Anatomy of a Murder Original 1959 U.S. Scene Card
+- Anatomy of a Murder Original 1959 U.S. One Sheet Movie Poster
+- Anatomy of a Murder Original 1959 Belgian Movie Poster
+- Anatomy of a Murder Original 1959 U.S. Window Card Movie Poster
+- Anatomy of a Murder Original 1959 Swedish B1 Movie Poster
+- The Apartment Original 1960 U.S. One Sheet Movie Poster
+- Bonjour Tristesse Original 1980s U.S. Movie Poster
+- Bonjour Tristesse Original 1958 U.S. Insert Movie Poster
+- Bonjour Tristesse Original 1958 U.S. Lobby Card Set
+- Bonjour Tristesse Original 1958 U.S. Three Sheet Movie Poster
+- Bonjour Tristesse Original 1958 U.S. One Sheet Movie Poster
+- Bonjour Tristesse Original 1958 Japanese B2 Movie Poster
+- Bonjour Tristesse Original 1958 U.S. Scene Card
+- Bonjour Tristesse Original 1962 Spanish B1 Movie Poster
+- Bonjour Tristesse Original 1958 U.S. One Sheet Movie Poster
+[Show All](https://posteritati.com/artist/168/saul-bass?sort=popularity)
+## [LGBTQ](https://posteritati.com/tag/lgbtq-themes?sort=popularity)
+- The Doom Generation Original R2023 U.S. One Sheet Movie Poster
+- Summertime Original 2015 U.S. One Sheet Movie Poster
+- Blue Is the Warmest Color 2018 Polish Commercial Movie Poster
+- Kaboom Original 2010 U.S. One Sheet Movie Poster
+- Teen Apocalypse Trilogy Original 2023 U.S. One Sheet Movie Poster
+- The People's Joker Original 2024 U.S. One Sheet Movie Poster
+- The Doom Generation Original 1996 Italian Locandina Movie Poster
+- Stranger by the Lake Original 2013 French Grande Movie Poster
+- Portrait of a Lady on Fire Original 2019 French Grande Movie Poster
+- The Doom Generation Original 1995 French Petite Movie Poster
+- The Living End Original 1992 Japanese B5 Chirashi Handbill
+- The Living End Original 1992 U.S. Production Photo
+- Poison Original 1991 Japanese B2 Movie Poster
+- The Living End Original 1992 U.S. Silver Gelatin Single-Weight Photo
+- Funeral Parade of Roses Original R2018 U.S. One Sheet Movie Poster
+- The Doom Generation Original 1995 U.S. One Sheet Movie Poster
+- Funeral Parade of Roses Original R1999 Japanese B5 Chirashi Handbill
+- Maurice Original 1987 U.S. One Sheet Movie Poster
+- Happy Together Original 1997 Japanese B5 Chirashi Handbill
+- Poison Original 1991 U.S. Original Artwork
+- The Brandon Teena Story Original 1998 U.S. One Sheet Movie Poster
+- Aimee & Jaguar Original 2000 U.S. Silver Gelatin Single-Weight Photo
+- Show Me Love Original 1998 U.S. One Sheet Movie Poster
+- Fire Original 1996 U.S. One Sheet Movie Poster
+- Pink Narcissus Original 1993 Japanese B5 Chirashi Handbill
+- Stranger by the Lake Original 2013 U.S. One Sheet Movie Poster
+- Bad Education Original 2004 Japanese B5 Chirashi Handbill
+- North Sea Texas Original 2011 U.S. One Sheet Movie Poster
+- Female Trouble Original 1984 French Video Movie Poster
+- Totally F***ed Up Original 1993 U.S. One Sheet Movie Poster
+- The Fluffer Original 2001 U.S. One Sheet Movie Poster
+- Sauvage / Wild Original 2019 U.S. One Sheet Movie Poster
+- Heavenly Creatures Original 1994 U.S. One Sheet Movie Poster
+- The Crying Game Original 1992 French Grande Movie Poster
+- Save Me Original 2007 U.S. One Sheet Movie Poster
+- My Own Private Idaho Original 1992 Italian Due Foglio Movie Poster
+- Aimee & Jaguar Original 2000 U.S. Silver Gelatin Single-Weight Photo
+- Sebastiane Original 1976 Japanese B5 Chirashi Handbill
+- Poison Original 1991 U.S. One Sheet Movie Poster
+- Blue Original 1993 U.S. Silver Gelatin Single-Weight Photo
+- Yossi Original 2012 U.S. One Sheet Movie Poster
+- A Different Story Original 1978 U.S. Half Sheet Movie Poster
+- Blue Original 1993 U.S. Silver Gelatin Single-Weight Photo
+- Chris & Don: A Love Story Original 2007 U.S. One Sheet Movie Poster
+- Great Freedom Original 2022 U.S. One Sheet Movie Poster
+- Ballot Measure 9 Original 1995 U.S. Movie Poster
+- Ballot Measure 9 Original 1995 U.S. Movie Poster
+- The Quarry Original 1998 Belgian B1 Movie Poster
+- My Own Private Idaho Original 1992 Italian Locandina Movie Poster
+- Shortbus Original R2022 U.S. One Sheet Movie Poster
