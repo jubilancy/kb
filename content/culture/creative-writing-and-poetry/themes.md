@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/writing/poetry/themes.md (lines 9-519)"]
 aliases: ["writing/poetry/themes"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[links-creative]]"]
-word-count: 1541
+word-count: 1526
 draft: false
 ---
 
 <!-- source: llm-raw-1/writing/poetry/themes.md (lines 9-519) -->
 
-```yaml
-title: "400+ Popular Poem Themes"
-site: "Discover Poetry"
-source: "https://discoverpoetry.com/poems/poem-themes/"
-domain: "discoverpoetry.com"
-language: "en"
-word_count: 1090
-```
+- **source:** "https://discoverpoetry.com/poems/poem-themes/"
 
 ## 400+ Popular Poem Themes
 ### Character Poems

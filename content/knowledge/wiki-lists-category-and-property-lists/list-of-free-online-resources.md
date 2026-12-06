@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/list-of-free-online-resources.md (lines 5-334)"]
 aliases: ["wiki/list-of-free-online-resources"]
 related: ["[[wikipedia-reference-lists]]", "[[contents-lists]]"]
-word-count: 3032
+word-count: 3027
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/list-of-free-online-resources.md (lines 5-334) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Wikipedia:List_of_free_online_resources#bodyContent)
 

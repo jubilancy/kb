@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/research/philosophy copy/philosophy-sources.md (lines 7-399)"]
 aliases: ["garden/research/philosophy copy/philosophy-sources"]
 related: ["[[sociology-and-philosophy]]", "[[philosophical-obscure-oddities]]"]
-word-count: 569
+word-count: 559
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/research/philosophy copy/philosophy-sources.md (lines 7-399) -->
-
-```yaml
-title: "Philosophy Sources"
-date: 2026-04-25
-tags:
-  - philosophy
-```
 
 Original Reddit Post  
 [https://www.reddit.com/r/PhilosophyMemes/comments/ohkbem/philosophy\_iceberg/](https://www.reddit.com/r/PhilosophyMemes/comments/ohkbem/philosophy_iceberg/)  

@@ -11,19 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/BISAC.md (lines 6-44)"]
 aliases: []
 related: []
-word-count: 173
+word-count: 132
 draft: false
 ---
 
 ## BISAC
 
 <!-- source: llm-raw-1/wiki/BISAC.md (lines 6-44) -->
-
-```yaml
-title: BISAC Categories
-tags: [book-categorization, bisac-codes, book-marketing, publishing-tips, book-genre, classification-system, book-industry, metadata-optimization]
-description: Discover the importance of BISAC categories for book classification and marketing. Learn how to use BISAC codes to reach your target audience and improve book visibility.
-```
 
 - BISAC Categories
 - bisac codes list pdf

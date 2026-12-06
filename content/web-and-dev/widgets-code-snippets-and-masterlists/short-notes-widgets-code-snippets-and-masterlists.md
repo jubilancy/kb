@@ -11,21 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/published/hello-world.md (lines 8-44)"]
 aliases: []
 related: []
-word-count: 228
+word-count: 217
 draft: false
 ---
 
 ## hello world
 
 <!-- source: quartz/published/hello-world.md (lines 8-44) -->
-
-```yaml
-tags:
-  - research
-  - eliana-research-collection
-  - wiki
-date: 2026-11-05
-```
 
 ### Hello, world!
 

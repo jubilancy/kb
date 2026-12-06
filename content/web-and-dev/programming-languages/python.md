@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/Python.md (lines 7-131)"]
 aliases: ["languages/Python"]
 related: ["[[programming-languages-and-frameworks]]", "[[markdown-programming]]"]
-word-count: 549
+word-count: 523
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/Python.md (lines 7-131) -->
-
-```yaml
-title: Python
-description: "A high-level, interpreted programming language known for its readability, simplicity, and extensive standard library."
-compartir: true
-tags: [backend, language, scripting, data-science]
-```
 
 Python is a high-level, interpreted programming language created by Guido van Rossum. It is celebrated for its clean syntax, readability, and "batteries-included" philosophy, which provides an extensive standard library. Python's versatility makes it a top choice for web development, data science, automation, and more.
 

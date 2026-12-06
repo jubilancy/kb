@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/youtube to rss.md (lines 8-22)"]
 aliases: []
 related: []
-word-count: 119
+word-count: 111
 draft: false
 ---
 
@@ -19,13 +19,7 @@ draft: false
 
 <!-- source: llm-raw-1/garden/tools/youtube to rss.md (lines 8-22) -->
 
-```yaml
-source: "https://rss-bridge.org/bridge01/#bridge-YoutubeBridge"
-created: 2026-03-11
-tags:
-  - "new-clippings"
-kind: "obsidian-clipper"
-```
+- **source:** "https://rss-bridge.org/bridge01/#bridge-YoutubeBridge"
 
 ### [YouTube](https://www.youtube.com/)
 Returns the 10 newest videos by username/channel/playlist or search

@@ -11,19 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/research/Art History.md (lines 6-23)", "llm-raw-1/garden/research/New Media Art.md (lines 1-35)", "llm-raw-1/garden/research/art copy/architecture.md (lines 4-79)", "llm-raw-3/collections/dev-tools/free-digital-asset-management-and-design-platforms.md (lines 6-14)", "llm-raw-3/collections/dev-tools/icon-design-tools.md (lines 7-132)"]
 aliases: []
 related: []
-word-count: 764
+word-count: 741
 draft: false
 ---
 
 ## Art History
 
 <!-- source: llm-raw-1/garden/research/Art History.md (lines 6-23) -->
-
-```yaml
-tags:
-  - garden
-  - iceberg
-```
 
 ### Links
 
@@ -166,12 +160,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/dev-tools/free-digital-asset-management-and-design-platforms.md (lines 6-14) -->
 
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
-
 - **[ResourceSpace](https://www.resourcespace.com/)**
 - **[Cloudinary](https://cloudinary.com/)**
 - **[Lingo](https://www.lingoapp.com/)**
@@ -184,13 +172,6 @@ tags:
 ## icon design tools
 
 <!-- source: llm-raw-3/collections/dev-tools/icon-design-tools.md (lines 7-132) -->
-
-```yaml
-tags:
-  - lists
-  - tools
-  - dev-tools
-```
 
 - [https://icons8.com/mega-creator](https://icons8.com/mega-creator)  
 - [https://blog.icons8.com/](https://blog.icons8.com/)  

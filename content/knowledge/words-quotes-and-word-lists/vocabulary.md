@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/vocabulary.md (lines 6-2258)"]
 aliases: ["languages/vocabulary"]
 related: ["[[vocabulary-and-quotes]]", "[[definitions]]"]
-word-count: 4811
+word-count: 4804
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/vocabulary.md (lines 6-2258) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
 
 - BibTeX
 - clash

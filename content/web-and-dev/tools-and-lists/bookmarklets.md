@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/Bookmarklets.md (lines 7-564)"]
 aliases: ["collections/Bookmarklets"]
 related: ["[[web-tools-and-utilities]]", "[[unlock-firefox-sidebar]]"]
-word-count: 1698
+word-count: 1687
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/Bookmarklets.md (lines 7-564) -->
-
-```yaml
-title: Bookmarklet Collection
-compartir: true
-category: Collections
-tags: [collection]
-```
 
 You may drag the links underneath each heading to your bookmarks bar. This will create a new bookmark with the correct name and URL. Alternatively, you may copy the code for a bookmarklet and create your own. If you find it easier, you may use this [Bookmarklet Maker](https://caiorss.github.io/bookmarklet-maker/).
 

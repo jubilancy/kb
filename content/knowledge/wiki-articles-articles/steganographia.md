@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/steganographia.md (lines 5-85)"]
 aliases: ["wiki/steganographia"]
 related: ["[[saved-wikipedia-articles]]", "[[paintings-wikimedia-commons]]"]
-word-count: 670
+word-count: 665
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/steganographia.md (lines 5-85) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Steganographia#bodyContent)
 

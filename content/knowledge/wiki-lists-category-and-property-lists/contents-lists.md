@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/contents-lists.md (lines 5-1375)"]
 aliases: ["wiki/contents-lists"]
 related: ["[[wikipedia-reference-lists]]", "[[contents-categories]]"]
-word-count: 11191
+word-count: 11186
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/contents-lists.md (lines 5-1375) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Wikipedia:Contents/Lists#bodyContent)
 

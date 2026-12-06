@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/Podcasts.md (lines 8-103)"]
 aliases: ["collections/Podcasts"]
 related: ["[[music-and-listening]]", "[[music-genres]]"]
-word-count: 454
+word-count: 438
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/Podcasts.md (lines 8-103) -->
-
-```yaml
-title: Podcasts
-compartir: true
-category: Lists
-tags: [list, podcasts, audio, tech, productivity]
-updated: 2025-07-16
-```
 
 ## 🎧 My Podcast Collection
 

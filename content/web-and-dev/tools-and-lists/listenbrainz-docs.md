@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/obsidian/webclips/listenbrainz-docs.md (lines 9-110)"]
 aliases: ["obsidian/webclips/listenbrainz-docs"]
 related: ["[[web-tools-and-utilities]]", "[[best-languages-for-web-scraping]]"]
-word-count: 413
+word-count: 398
 draft: false
 ---
 
 <!-- source: llm-raw-1/obsidian/webclips/listenbrainz-docs.md (lines 9-110) -->
 
-```yaml
-title: "ListenBrainz documentation — ListenBrainz 0.1.0 documentation"
-source: https://listenbrainz.readthedocs.io/en/latest/
-created: 2026-03-26
-tags:
-  - new-clippings
-kind: obsidian-clipper
-```
+- **source:** https://listenbrainz.readthedocs.io/en/latest/
 
 ## ListenBrainz documentation
 

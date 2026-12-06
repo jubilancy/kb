@@ -11,24 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/References-Metadata/Citation Style Language.md (lines 13-97)"]
 aliases: ["guides/References-Metadata/Citation Style Language"]
 related: ["[[cheat-sheets-and-references]]", "[[tool-for-repos]]"]
-word-count: 361
+word-count: 322
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/References-Metadata/Citation Style Language.md (lines 13-97) -->
 
-```yaml
-title: Citation Style Language
-source: https://citationstyles.org/
-author:
-  - "[[Your Name]]"
-published:
-created: 2026-01-05
-description: CitationStyles.org, home of the Citation Style Language (CSL), a popular open XML-based language to describe the formatting of citations and bibliographies.
-tags:
-  - clippings
-  - lists
-```
+- **source:** https://citationstyles.org/
 
 ## Citation Style Language
 Welcome to the open source **Citation Style Language** (CSL) project! Our goal is to facilitate scholarly publishing by automating the formatting of citations and bibliographies. We develop the Citation Style Language and maintain a crowdsourced repository with over 10,000 free CSL citation styles.

@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/research/search-tips-tricks.md (lines 1-13)", "llm-raw-1/guides/Media-Curation/word-collecting-and-curation-platforms.md (lines 1-27)", "llm-raw-1/guides/binding-services-at-staples.md (lines 1-37)", "llm-raw-1/guides/browsers-and-extensions.md (lines 1-29)", "llm-raw-1/guides/how-to-connect-to-xmpp-is-with-pidgin copy.md (lines 4-13)", "llm-raw-1/guides/os-specific-tools-1.md (lines 4-25)", "llm-raw-1/guides/os-specific-tools.md (lines 1-27)", "llm-raw-1/guides/teamup copy.md (lines 6-29)", "llm-raw-1/lists/list-of-web-services!.md (lines 5-12)", "llm-raw-1/note/bookshops.md (lines 13-24)", "llm-raw-1/note/cosmopolitan-software.md (lines 17-41)", "llm-raw-1/note/formtorch.md (lines 1-26)", "llm-raw-1/note/import-to-greasyfork.md (lines 6-30)", "llm-raw-1/series/library-awesome-lists.md (lines 8-69)", "llm-raw-1/tutorials/Enable Firefox Split View.md (lines 10-56)", "llm-raw-3/collections/archives-and-resources/dev-skills.md (lines 6-23)", "llm-raw-3/collections/archives-and-resources/internet-artifacts.md (lines 9-67)", "llm-raw-3/collections/archives-and-resources/lists.md (lines 7-79)", "llm-raw-3/collections/archives-and-resources/map-links.md (lines 8-102)", "llm-raw-3/collections/dev-tools/best-chrome-extensions-masterlist.md (lines 6-55)", "llm-raw-3/collections/dev-tools/best-open-source-tools-by-tag-in-2026.md (lines 7-92)", "llm-raw-3/collections/dev-tools/calendar-platforms.md (lines 9-54)", "llm-raw-3/collections/dev-tools/cdn.md (lines 7-14)", "llm-raw-3/collections/dev-tools/cobalt.tools.md (lines 8-66)", "llm-raw-3/collections/dev-tools/google-services.md (lines 6-88)", "llm-raw-3/collections/dev-tools/headless-cms-providers.md (lines 6-34)", "llm-raw-3/collections/dev-tools/list-of-bookmarklets!!!.md (lines 13-51)", "llm-raw-3/collections/dev-tools/list-of-js-website-script-tags.md (lines 6-61)", "llm-raw-3/collections/dev-tools/run-your-own.md (lines 6-24)", "llm-raw-3/collections/lists/alkaline non gmo food.md (lines 1-86)", "llm-raw-3/collections/lists/cdn.md (lines 4-11)", "llm-raw-3/collections/lists/dev skills.md (lines 1-18)", "llm-raw-3/collections/lists/free digital asset management and design platforms.md (lines 1-9)", "llm-raw-3/collections/lists/iOS shortcuts.md (lines 4-29)", "llm-raw-3/collections/lists/list - file types.md (lines 1-3)", "llm-raw-3/collections/lists/list of properties & front matter options.md (lines 1-34)", "llm-raw-3/collections/lists/list of web services!.md (lines 1-8)", "llm-raw-3/collections/lists/note taking apps.md (lines 4-12)", "llm-raw-3/collections/lists/types of scraping.md (lines 1-47)"]
 aliases: []
 related: []
-word-count: 5691
+word-count: 5456
 draft: false
 ---
 
@@ -214,12 +214,6 @@ Would you like me to turn this list into a downloadable format like CSV or Notio
 
 <!-- source: llm-raw-1/guides/teamup copy.md (lines 6-29) -->
 
-```yaml
-tags:
-  - apps
-  - guides
-```
-
 ### info
 The about box is a an optional text box that is displayed in the sidebar of the calendar. It can be used to provide information about the calendar, contact details or instructions.
 About Title & About Contents
@@ -246,11 +240,6 @@ The embed wizard generates URLs and iframe code, making it easy to embed Teamup 
 
 <!-- source: llm-raw-1/lists/list-of-web-services!.md (lines 5-12) -->
 
-```yaml
-tags:
-  - lists
-```
-
 - Render software company
 - Verbal
 - Netlify
@@ -262,19 +251,6 @@ tags:
 ## bookshops
 
 <!-- source: llm-raw-1/note/bookshops.md (lines 13-24) -->
-
-```yaml
-title: useful links on bookshops
-tags:
-  - bookshops
-  - independent-bookstores
-  - retail-books
-  - bookstore-culture
-  - book-selling
-  - literary-retail
-  - used-books
-  - rare-books
-```
 
 [Randomness Guide to London: bookshops category](https://london.randomness.org.uk/wiki.cgi?Category_Bookshops)
 - Made by the same people as this site, with writeups that go into more depth. Not comprehensive; only covers the bookshops we've actually been to.
@@ -289,23 +265,6 @@ tags:
 ## cosmopolitan software
 
 <!-- source: llm-raw-1/note/cosmopolitan-software.md (lines 17-41) -->
-
-```yaml
-title: Cosmopolitan Software
-tags:
-  - bios
-  - containers
-  - darwin
-  - efi
-  - freebsd
-  - libc
-  - linux
-  - netbsd
-  - openbsd
-  - polyglot
-  - windows
-  - zip
-```
 
 This server hosts prebuilt [Actually Portable Executables](https://justine.lol/ape.html) for popular open source projects. Each build artifact is a [fat binary](https://justine.lol/cosmo3/) that runs on Linux, MacOS, Windows, FreeBSD, OpenBSD, and NetBSD for both the ARM64 and AMD64 architectures. We call it The Cosmos. You can think of it as a fat Linux distro we built for fun.
 
@@ -365,12 +324,6 @@ https://ufind.best/categories/productivity
 
 <!-- source: llm-raw-1/note/import-to-greasyfork.md (lines 6-30) -->
 
-```yaml
-tags:
-  - new-clippings
-  - guide
-```
-
 Favorites by [etmr](/en/users/1580520-etmr) [Edit](/en/users/1580520-etmr/sets/594343/edit)
 
 ---
@@ -400,14 +353,6 @@ Scripts imported from GitHub, Bitbucket, or GitLab can also be set up to sync us
 ## library awesome lists
 
 <!-- source: llm-raw-1/series/library-awesome-lists.md (lines 8-69) -->
-
-```yaml
-tags:
-  - awesome-list
-  - lists
-  - library
-  - data-and-taxonomy
-```
 
 https://awesome.ecosyste.ms/
 
@@ -476,16 +421,6 @@ https://awesome.ecosyste.ms/
 
 <!-- source: llm-raw-1/tutorials/Enable Firefox Split View.md (lines 10-56) -->
 
-```yaml
-title: Enable Split View in Firefox
-description: "Firefox has introduced an experimental Split View feature that allows you to view two tabs side-by-side in the same window."
-date: 2026-01-08
-difficulty: Beginner
-compartir: true
-category: Tutorials
-tags: [tutorial,firefox]
-```
-
 Firefox has introduced an experimental **Split View** feature that allows you to view two tabs side-by-side in the same window.
 
 > Finally!
@@ -535,12 +470,6 @@ Once enabled, you can activate the view using one of two methods:
 
 <!-- source: llm-raw-3/collections/archives-and-resources/dev-skills.md (lines 6-23) -->
 
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
-
 - C
 - CI/CD
 - Cpp
@@ -563,15 +492,6 @@ tags:
 ## internet artifacts
 
 <!-- source: llm-raw-3/collections/archives-and-resources/internet-artifacts.md (lines 9-67) -->
-
-```yaml
-title: Internet Artifacts
-date: 2026-04-25
-tags:
-  - old-web
-  - lists
-  - archives-and-resources
-```
 
 - Map of ARPANET
 - First SPAM Email
@@ -721,14 +641,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/archives-and-resources/map-links.md (lines 8-102) -->
 
-```yaml
-title: map links
-tags:
-  - lists
-  - links
-  - archives-and-resources
-```
-
 - https://felt.com/
 - https://docs.google.com/
 - https://flourish.studio/
@@ -828,12 +740,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/dev-tools/best-chrome-extensions-masterlist.md (lines 6-55) -->
 
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
-
 ### best chrome extensions masterlist
 
 - https://dev.to
@@ -888,13 +794,6 @@ www.reddit.com
 ## best open source tools by tag in 2026
 
 <!-- source: llm-raw-3/collections/dev-tools/best-open-source-tools-by-tag-in-2026.md (lines 7-92) -->
-
-```yaml
-tags:
-  - lists
-  - tools
-  - dev-tools
-```
 
 * [https://www.opensourcealternatives.to/tag](https://www.opensourcealternatives.to/tag)
 * [3d-modeling](https://www.opensourcealternatives.to/tag/3d-modeling)
@@ -986,15 +885,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/dev-tools/calendar-platforms.md (lines 9-54) -->
 
-```yaml
-title: Calendar Platforms
-date: 2026-04-25
-tags:
-  - open-source
-  - lists
-  - dev-tools
-```
-
 - Lunacal
 - Acuity Scheduling
 - cal.com
@@ -1045,13 +935,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/dev-tools/cdn.md (lines 7-14) -->
 
-```yaml
-title: cdn
-tags:
-  - lists
-  - dev-tools
-```
-
 - https://www.cloudflare.com/plans/free/
 - https://gcore.com/cdn
 - https://www.netlify.com/products/edge/
@@ -1062,14 +945,6 @@ tags:
 ## cobalt.tools
 
 <!-- source: llm-raw-3/collections/dev-tools/cobalt.tools.md (lines 8-66) -->
-
-```yaml
-title: cobalt tools
-tags:
-  - lists
-  - tools
-  - dev-tools
-```
 
 ```
 {  
@@ -1133,12 +1008,6 @@ tags:
 ## google services
 
 <!-- source: llm-raw-3/collections/dev-tools/google-services.md (lines 6-88) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 * google travel
 * google android
@@ -1228,12 +1097,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/dev-tools/headless-cms-providers.md (lines 6-34) -->
 
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
-
 ### Headless CMS Providers
 - [CloudCannon](https://cloudcannon.com/eleventy-cms/?utm_campaign=11ty-partner&utm_source=official-sponsor)Git-based
 - [DecapCMS](https://decapcms.org/)Git-based
@@ -1306,12 +1169,6 @@ javascript:void(alert([...document.querySelectorAll('link[rel=alternate]')].filt
 
 <!-- source: llm-raw-3/collections/dev-tools/list-of-js-website-script-tags.md (lines 6-61) -->
 
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
-
 - https://www.analyticsmania.com/post/custom-javascripts-for-google-tag-manager/
 - https://www.analyticsmania.com/post/custom-javascripts-for-google-tag-manager/#:~:text=%232.,the%20cookie%20increases%20by%201.
 - https://www.cookieyes.com/documentation/find-the-script-url-pattern/#:~:text=Locate%20the%20relevant%20script%20file%20and%20copy%20the%20URL%20or%20base%20path.
@@ -1372,12 +1229,6 @@ tags:
 ## run your own
 
 <!-- source: llm-raw-3/collections/dev-tools/run-your-own.md (lines 6-24) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 ### curtesy of RUN YOUR OWN, the wiki documentation of LURK's servers - here are various guides to run your own...
 - [Category:Backup](https://things.bleu255.com/runyourown/Category:Backup "Category:Backup")

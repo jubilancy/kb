@@ -11,20 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/config/vscode (lines 9-92)"]
 aliases: ["code/config/vscode"]
 related: ["[[terminal-and-cli-guides]]", "[[commands]]"]
-word-count: 387
+word-count: 359
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/config/vscode (lines 9-92) -->
-
-```yaml
-title: Dev Configs & Dotfiles Kit
-tags:
-  - dev
-  - tools
-  - workflow
-description: Curated repos, extensions, and settings snippets to build your ideal dev setup
-```
 
 ## Dev Configs & Dotfiles Kit
 

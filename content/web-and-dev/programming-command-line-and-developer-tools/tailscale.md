@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Tailscale.md (lines 7-39)"]
 aliases: ["tools/Tailscale"]
 related: ["[[programming-languages-and-frameworks]]", "[[scoop]]"]
-word-count: 422
+word-count: 393
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Tailscale.md (lines 7-39) -->
-
-```yaml
-title: Tailscale
-description: "A zero-config VPN service that creates a secure, private network between your devices using the WireGuard protocol."
-compartir: true
-tags: [networking, security, vpn, software]
-```
 
 Tailscale is a modern VPN (Virtual Private Network) service that makes it easy to create a secure, peer-to-peer network between your computers, servers, and cloud instances. It uses the high-performance WireGuard protocol to build a flat, private network (a "tailnet") where every device can talk to every other device directly, as if they were on the same local network.
 

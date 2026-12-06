@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/docusaurus.md (lines 6-699)"]
 aliases: ["collections/dev-tools/docusaurus"]
 related: ["[[astro-quartz-and-static-sites]]", "[[tag-generators]]"]
-word-count: 5903
+word-count: 5896
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/docusaurus.md (lines 6-699) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 - x
 - [Algolia DocSearch](https://docsearch.algolia.com/): [source The best search experience for docs, integrates in minutes, for free](https://github.com/algolia/docsearch/tree/main/packages/website)

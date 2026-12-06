@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Django Cheat Sheet.md (lines 7-147)"]
 aliases: ["references/Django Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[css-cheat-sheet]]"]
-word-count: 401
+word-count: 374
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Django Cheat Sheet.md (lines 7-147) -->
-
-```yaml
-title: Django Cheat Sheet
-description: "A quick reference for common Django commands, ORM queries, and template tags."
-compartir: true
-tags: [django, python, cheat-sheet, framework, web-development]
-```
 
 This cheat sheet provides a quick reference for common commands and syntax in the \[\[Django\]\] framework.
 

@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/zero-data-apps.md (lines 6-152)"]
 aliases: ["collections/dev-tools/zero-data-apps"]
 related: ["[[web-tools-and-utilities]]", "[[webextensions]]"]
-word-count: 1388
+word-count: 1381
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/zero-data-apps.md (lines 6-152) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 - [name: description](url)
 - [Kommit: Flashcards with spaced-repetition](https://kommit.rosano.ca)

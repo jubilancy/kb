@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/research/The Web Data APIs Glossary.md (lines 6-228)"]
 aliases: ["garden/research/The Web Data APIs Glossary"]
 related: ["[[vocabulary-and-quotes]]", "[[languages-iceberg]]"]
-word-count: 2107
+word-count: 2100
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/research/The Web Data APIs Glossary.md (lines 6-228) -->
-
-```yaml
-tags:
-  - lists
-  - research
-```
 
 - [Web Extraction Apis: Ai Powered Extraction Vs Traditional Html Parsing](https://www.firecrawl.dev/glossary/web-extraction-apis/ai-powered-extraction-vs-traditional-html-parsing)
 - [Web Scraping Apis: Prevent Memory Leaks Web Scrapers](https://www.firecrawl.dev/glossary/web-scraping-apis/prevent-memory-leaks-web-scrapers)

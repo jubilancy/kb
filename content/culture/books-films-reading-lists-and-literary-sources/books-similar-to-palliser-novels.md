@@ -11,20 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/published/books-similar-to-palliser-novels.md (lines 9-90)"]
 aliases: ["books-similar-to-palliser-novels"]
 related: ["[[films-books-and-reading]]", "[[notes-my-library]]"]
-word-count: 842
+word-count: 829
 draft: false
 ---
 
 <!-- source: quartz/published/books-similar-to-palliser-novels.md (lines 9-90) -->
-
-```yaml
-date: 2026-11-05
-tags:
-  - research-notes
-  - november-2026
-  - obsidian
-  - wiki
-```
 
 That search mostly returned pages _about_ the Pallisers themselves rather than read-alike recommendations. Let me search more specifically for that.Search results are too shallow — mostly ebook store copy. Rather than keep searching, I'll draw on established literary knowledge and give you a curated, categorized list.
 

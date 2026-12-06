@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/github-collections.md (lines 6-129)"]
 aliases: ["collections/dev-tools/github-collections"]
 related: ["[[self-hosting-and-web-infra]]", "[[domains]]"]
-word-count: 2321
+word-count: 2314
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/github-collections.md (lines 6-129) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 |                                                                                                                             |                                                                                                                                                                                                        |
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

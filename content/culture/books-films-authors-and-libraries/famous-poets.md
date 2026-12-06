@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/famous-poets.md (lines 7-291)"]
 aliases: ["collections/books-and-libraries/famous-poets"]
 related: ["[[films-books-and-reading]]", "[[commonplace-collection]]"]
-word-count: 956
+word-count: 946
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/famous-poets.md (lines 7-291) -->
-
-```yaml
-title: "Famous Poets"
-date: 2026-04-25
-tags:
-  - literature
-```
 
 - [A B 'Banjo' Paterson](https://hellopoetry.com/classics/a-b-banjo-paterson)
 - [A G Stephens](https://hellopoetry.com/classics/a-g-stephens)

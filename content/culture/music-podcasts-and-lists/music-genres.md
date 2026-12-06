@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/music-genres.md (lines 7-4386)"]
 aliases: ["meta/music-genres"]
 related: ["[[music-and-listening]]", "[[last-fm-tools]]"]
-word-count: 7165
+word-count: 7156
 draft: false
 ---
 
 <!-- source: llm-raw-1/meta/music-genres.md (lines 7-4386) -->
-
-```yaml
-tags:
-  - lists
-  - music
-  - media-and-culture
-```
 
 - Pop/Rock
 - Acid Rock

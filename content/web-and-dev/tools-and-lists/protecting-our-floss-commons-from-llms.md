@@ -11,22 +11,14 @@ source-set: "batch-2"
 sources: ["llm-raw-1/obsidian/webclips/protecting-our-floss-commons-from-llms.md (lines 4-183)"]
 aliases: ["obsidian/webclips/protecting-our-floss-commons-from-llms"]
 related: ["[[web-tools-and-utilities]]", "[[parse-local-documents-to-llm-data]]"]
-word-count: 2234
+word-count: 2219
 draft: false
 ---
 
 <!-- source: llm-raw-1/obsidian/webclips/protecting-our-floss-commons-from-llms.md (lines 4-183) -->
 
-```yaml
-source: "https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html"
-author:
-  - "[[Codeberg e.V.]]"
-published: 2026-07-22
-created: 2026-07-24
-description: "In Brief: Two motions regarding"
-tags:
-  - "clippings"
-```
+- **source:** "https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html"
+- **published:** 2026-07-22
 
 ## Bastian Greshake Tzovaras, Otto Richter, William Zijl
 

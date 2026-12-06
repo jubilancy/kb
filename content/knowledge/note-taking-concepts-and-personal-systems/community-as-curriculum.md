@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Community as Curriculum.md (lines 7-41)"]
 aliases: ["concepts/Community as Curriculum"]
 related: ["[[notion-obsidian-and-note-taking]]"]
-word-count: 404
+word-count: 370
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Community as Curriculum.md (lines 7-41) -->
-
-```yaml
-title: Community as Curriculum
-description: A pedagogical approach where the collective knowledge, experiences, and interactions of the learning community become the primary source of learning content.
-compartir: true
-tags: [community, learning, pedagogy]
-```
 
 Community as Curriculum is a core principle of \[\[Rhizomatic Learning|Rhizomatic Learning\]\] that challenges the traditional notion that curriculum is a predetermined set of content delivered by experts. Instead, the collective knowledge, experiences, and interactions of the learning community become the primary source of learning material.
 

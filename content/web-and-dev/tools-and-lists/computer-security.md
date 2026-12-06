@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/research/Computer Security.md (lines 7-52)"]
 aliases: ["garden/research/Computer Security"]
 related: ["[[web-tools-and-utilities]]", "[[ezas-tumblr-scrape-part-2]]"]
-word-count: 1452
+word-count: 1443
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/research/Computer Security.md (lines 7-52) -->
-
-```yaml
-tags:
-  - lists
-  - listing
-  - research
-```
 
 ## Simple Security Measures
 - [Secure Wi-FI](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network "Using a public home Wi-Fi with a strong password and encryption(such as WPA2 and WPA3) is great for preventing unauthorized access by others")

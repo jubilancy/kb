@@ -11,20 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/Listen Notes Site Index & Podcast Discovery Web Tools.md (lines 9-730)"]
 aliases: ["garden/tools/Listen Notes Site Index & Podcast Discovery Web Tools"]
 related: ["[[music-and-listening]]", "[[trackify]]"]
-word-count: 1894
+word-count: 1884
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/tools/Listen Notes Site Index & Podcast Discovery Web Tools.md (lines 9-730) -->
 
-```yaml
-source: https://www.listennotes.com/site-index/
-created: 2026-03-16
-tags:
-  - lists
-  - tools
-kind: obsidian-clipper
-```
+- **source:** https://www.listennotes.com/site-index/
 
 Podcast Discovery Web Tools [🔗](https://www.listennotes.com/site-index/#discover "Link to #discover")
 ---

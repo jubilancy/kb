@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/mac/terminal/config.md (lines 5-326)"]
 aliases: ["mac/terminal/config"]
 related: ["[[terminal-and-cli-guides]]", "[[qlmarkdown-cli-terminal]]"]
-word-count: 1132
+word-count: 1127
 draft: false
 ---
 
 <!-- source: llm-raw-1/mac/terminal/config.md (lines 5-326) -->
-
-```yaml
-tags:
-  - terminal
-```
 
 The errors are from two small problems in `.zprofile` plus one in `.zshrc`. Here is exactly what to fix.
 export PROMPT='%n@%m %~ %# '

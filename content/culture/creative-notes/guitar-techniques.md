@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Guitar Techniques.md (lines 7-204)"]
 aliases: ["creative/Guitar Techniques"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[guitar-tablature]]"]
-word-count: 875
+word-count: 847
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/Guitar Techniques.md (lines 7-204) -->
-
-```yaml
-title: Guitar Techniques
-description: "Essential physical techniques for playing guitar effectively, from basic fretting and picking to advanced expressive techniques."
-compartir: true
-tags: [music, guitar, technique]
-```
 
 **Guitar techniques** encompass the physical methods used to produce sound and expression on the guitar. Mastering these fundamental techniques provides the foundation for playing \[\[Chords|chords\]\], \[\[Arpeggio|arpeggios\]\], and reading \[\[Guitar Tablature|guitar tablature\]\] effectively.
 

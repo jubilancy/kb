@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Bulma.md (lines 7-83)"]
 aliases: ["development/Bulma"]
 related: ["[[programming-languages-and-frameworks]]"]
-word-count: 435
+word-count: 405
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Bulma.md (lines 7-83) -->
-
-```yaml
-title: Bulma
-description: "A free, open-source CSS framework based on Flexbox that provides ready-to-use frontend components for building responsive web interfaces."
-compartir: true
-tags: [web-development, css, framework, frontend]
-```
 
 Bulma is a modern \[\[CSS|CSS\]\] framework that provides a collection of pre-designed classes and components to help developers build responsive and visually appealing websites. It is built with a mobile-first approach and uses Flexbox for its grid system, making it highly flexible and intuitive for creating complex layouts.
 

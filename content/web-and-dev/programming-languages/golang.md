@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/Golang.md (lines 7-160)"]
 aliases: ["languages/Golang"]
 related: ["[[programming-languages-and-frameworks]]", "[[css]]"]
-word-count: 613
+word-count: 585
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/Golang.md (lines 7-160) -->
-
-```yaml
-title: Go (Golang)
-description: "A statically typed, compiled language designed at Google for building simple, reliable, and efficient software."
-compartir: true
-tags: [backend, language, systems, concurrency]
-```
 
 Go (often referred to as Golang) is a statically typed, compiled programming language designed at Google. It is known for its simplicity, strong performance, and excellent support for concurrent programming, making it a popular choice for backend services, command-line tools, and network applications.
 

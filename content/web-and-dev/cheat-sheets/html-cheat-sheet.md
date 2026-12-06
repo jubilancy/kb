@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/HTML Cheat Sheet.md (lines 7-168)"]
 aliases: ["references/HTML Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[golang-cheat-sheet]]"]
-word-count: 344
+word-count: 319
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/HTML Cheat Sheet.md (lines 7-168) -->
-
-```yaml
-title: HTML Cheat Sheet
-description: "A quick reference for common HTML5 tags, attributes, and document structure."
-compartir: true
-tags: [html, language, cheat-sheet, web-development]
-```
 
 This cheat sheet provides a quick reference for the most common tags and attributes in \[\[HTML|HTML5\]\].
 

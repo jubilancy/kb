@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/lists/~podcast platforms.md (lines 4-56)", "llm-raw-3/collections/media-and-culture/music/music-streaming-platforms.md (lines 7-45)"]
 aliases: []
 related: []
-word-count: 246
+word-count: 237
 draft: false
 ---
 
@@ -75,13 +75,6 @@ draft: false
 ## music streaming platforms
 
 <!-- source: llm-raw-3/collections/media-and-culture/music/music-streaming-platforms.md (lines 7-45) -->
-
-```yaml
-tags:
-  - lists
-  - music
-  - media-and-culture
-```
 
     - [Azuracast](https://docs.multi-scrobbler.app/configuration/sources/azuracast/)
     - [Deezer](https://docs.multi-scrobbler.app/configuration/sources/deezer/)

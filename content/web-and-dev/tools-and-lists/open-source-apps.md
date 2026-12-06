@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/open-source-apps.md (lines 6-571)"]
 aliases: ["collections/dev-tools/open-source-apps"]
 related: ["[[web-tools-and-utilities]]", "[[mac-gallery]]"]
-word-count: 5657
+word-count: 5650
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/open-source-apps.md (lines 6-571) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 |                                                                                  |                                                                                                                                      |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |

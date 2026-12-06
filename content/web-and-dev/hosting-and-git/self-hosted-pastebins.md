@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/self-hosted-pastebins.md (lines 6-28)"]
 aliases: ["note/self-hosted-pastebins"]
 related: ["[[self-hosting-and-web-infra]]", "[[setup-web-signin-on-custom-domain]]"]
-word-count: 399
+word-count: 392
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/self-hosted-pastebins.md (lines 6-28) -->
-
-```yaml
-tags:
-  - new-clippings
-  - guide
-```
 
 ## Pastebins**[`^        back to top        ^`](https://github.com/awesome-selfhosted/#awesome-selfhosted)**
 

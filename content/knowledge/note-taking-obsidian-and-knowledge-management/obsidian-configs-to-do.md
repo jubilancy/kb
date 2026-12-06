@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Obsidian/obsidian-configs-to-do.md (lines 7-103)"]
 aliases: ["guides/Obsidian/obsidian-configs-to-do"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[note-taking-apps]]"]
-word-count: 488
+word-count: 479
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Obsidian/obsidian-configs-to-do.md (lines 7-103) -->
-
-```yaml
-tags:
-  - obsidian
-  - guide
-  - guides
-```
 
 ## **TL;DR**
 

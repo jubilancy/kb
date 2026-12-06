@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/systems/Sweep Your Mind.md (lines 7-36)"]
 aliases: ["systems/Sweep Your Mind"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[scry-your-tasks]]"]
-word-count: 366
+word-count: 331
 draft: false
 ---
 
 <!-- source: llm-raw-1/systems/Sweep Your Mind.md (lines 7-36) -->
-
-```yaml
-title: Sweep Your Mind
-description: "A mental practice for identifying and capturing everything that requires your attention or has the possibility of affecting other parts of your life."
-compartir: true
-tags: [digital-gardening, productivity]
-```
 
 A mind sweep is the practice of **systematically identifying and capturing** everything that requires your attention or has the possibility of seeping into and affecting other parts of your life. This includes incomplete tasks, nagging thoughts, unresolved decisions, and anything else stealing your mental focus.
 

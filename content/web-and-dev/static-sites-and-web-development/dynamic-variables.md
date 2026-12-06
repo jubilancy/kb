@@ -11,21 +11,15 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/web/dynamic-variables.md (lines 4-373)"]
 aliases: ["note/web/dynamic-variables"]
 related: ["[[astro-quartz-and-static-sites]]", "[[blog-migration-and-bulk-import]]"]
-word-count: 1486
+word-count: 1456
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/web/dynamic-variables.md (lines 4-373) -->
 
-```yaml
-source: "https://help.pagecord.com/dynamic-variables-for-pages#tags"
-author:
-published: 2026-09-11
-created: 2026-07-15
-description: "Pages in Pagecord support dynamic variables that let you automatically display lists of posts, tags, forms, and other content. These variables are processed..."
-tags:
-  - "clippings"
-```
+- **source:** "https://help.pagecord.com/dynamic-variables-for-pages#tags"
+- **published:** 2026-09-11
+
 ## [Dynamic Variables for Pages](https://help.pagecord.com/dynamic-variables-for-pages)
 
 Pages in Pagecord support dynamic variables that let you automatically display lists of posts, tags, forms, and other content. These variables are processed when the page is rendered, so your content stays up-to-date without manual editing.

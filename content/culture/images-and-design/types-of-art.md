@@ -11,20 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/types-of-art.md (lines 9-2572)"]
 aliases: ["meta/types-of-art"]
 related: ["[[design-assets-and-fonts]]", "[[art-history-2-2]]"]
-word-count: 7831
+word-count: 7816
 draft: false
 ---
 
 <!-- source: llm-raw-1/meta/types-of-art.md (lines 9-2572) -->
-
-```yaml
-title: types of art
-date: 2026-04-25
-tags:
-  - tags-list
-  - lists
-  - media-and-culture
-```
 
 * Aquatint
 * Baxter Process

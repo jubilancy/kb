@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/tags.md (lines 7-4382)"]
 aliases: ["meta/tags"]
 related: ["[[vocabulary-and-quotes]]", "[[keywords]]"]
-word-count: 8985
+word-count: 8976
 draft: false
 ---
 
 <!-- source: llm-raw-1/meta/tags.md (lines 7-4382) -->
-
-```yaml
-title: tags
-tags:
-  - lists
-  - data-and-taxonomy
-```
 
 - .net
 - .net-core

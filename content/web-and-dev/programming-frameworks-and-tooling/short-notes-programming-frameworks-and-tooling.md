@@ -11,18 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Github.md (lines 5-88)", "llm-raw-1/development/Zola.md (lines 6-87)", "llm-raw-1/note/react-js.md (lines 1-57)", "llm-raw-1/tutorials/Adding Prettier to Node.md (lines 10-100)"]
 aliases: []
 related: []
-word-count: 968
+word-count: 911
 draft: false
 ---
 
 ## Github
 
 <!-- source: llm-raw-1/development/Github.md (lines 5-88) -->
-
-```yaml
-title: GitHub
-compartir: false
-```
 
 ### `.gitattributes`
 
@@ -110,12 +105,6 @@ compartir: false
 ## Zola
 
 <!-- source: llm-raw-1/development/Zola.md (lines 6-87) -->
-
-```yaml
-title: Zola
-description: "Zola is a fast static site generator in a single binary with everything built-in."
-compartir: true
-```
 
 [Zola](https://www.getzola.org/) is a fast \[\[Static Site Generators|static site generator\]\] (SSG) contained in a single binary with everything built-in, it has no other dependencies. It is _by far_ my preferred way to build static websites.
 
@@ -264,16 +253,6 @@ There are a lot of tools, libraries, and communities that often get asked about 
 ## Adding Prettier to Node
 
 <!-- source: llm-raw-1/tutorials/Adding Prettier to Node.md (lines 10-100) -->
-
-```yaml
-title: Add Prettier to Your Node Project
-description: Set up automatic code formatting in Node.js projects using Prettier.
-date: 2024-07-01
-difficulty: Beginner
-compartir: true
-category: Tutorials
-tags: [tutorial]
-```
 
 Maintaining consistent code style across a project can be challenging, especially when working in a team. Enter [Prettier](https://prettier.io/), an opinionated code formatter that automatically formats your code to ensure consistency.
 

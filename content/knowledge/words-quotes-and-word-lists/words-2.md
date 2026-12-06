@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/words.md (lines 8-2104)"]
 aliases: ["collections/words"]
 related: ["[[vocabulary-and-quotes]]", "[[phrases]]"]
-word-count: 4655
+word-count: 4633
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/words.md (lines 8-2104) -->
-
-```yaml
-title: Words I Like
-description: A compilation of words I like and their definitions.
-compartir: true
-category: Collections
-tags: [collection]
-```
 
 > [!NOTE] **Refined Selections**
 > refined variations based on my preferred selections, focusing on the [commonplace book](https://en.wikipedia.org/wiki/Commonplace_book) and archival aesthetic for [wiki.glosse.me](https://wiki.glosse.mel).

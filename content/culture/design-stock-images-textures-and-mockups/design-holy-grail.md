@@ -11,18 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/tools/Design Holy Grail.md (lines 7-736)"]
 aliases: []
 related: ["[[design-assets-and-fonts]]"]
-word-count: 1823
+word-count: 1816
 draft: false
 ---
 
 <!-- source: quartz/kb/tools/Design Holy Grail.md (lines 7-736) -->
 
-```yaml
-title: "Design Holy Grail"
-source: "https://docs.google.com/document/d/1CGuBZOfhzFgBMTCBdJYX1tscYNXK-GXoZYewXu49Jb0/edit?tab=t.0"
-
-created: 2026-02-16
-```
+- **source:** "https://docs.google.com/document/d/1CGuBZOfhzFgBMTCBdJYX1tscYNXK-GXoZYewXu49Jb0/edit?tab=t.0"
 
 Credits
 - https://www.reddit.com/r/graphic_design/wiki/index/

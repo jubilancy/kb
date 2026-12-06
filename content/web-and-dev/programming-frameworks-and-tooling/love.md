@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Love.md (lines 5-120)"]
 aliases: ["development/Love"]
 related: ["[[programming-languages-and-frameworks]]", "[[git]]"]
-word-count: 363
+word-count: 357
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Love.md (lines 5-120) -->
-
-```yaml
-title: LÖVE
-compartir: true
-```
 
 [LÖVE](https://love2d.org/) is a framework you can use to make 2D games in Lua. It's free, open-source, and works on Windows, macOS, Linux, Android and iOS.
 

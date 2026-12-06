@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Apple-Tools/automator.md (lines 6-110)"]
 aliases: ["guides/Apple-Tools/automator"]
 related: ["[[macos-and-apple-tools]]", "[[apple-extensions-guide]]"]
-word-count: 378
+word-count: 371
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Apple-Tools/automator.md (lines 6-110) -->
-
-```yaml
-tags:
-  - guides
-  - apps
-```
 
 **TL;DR**: Use **Automator** to create a **Quick Action** that runs a **Bash** script. This script handles extensions, appends `.txt` to extensionless names, and increments numbers to avoid overwriting existing files.
 

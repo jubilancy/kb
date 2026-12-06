@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/apps-gallery.md (lines 6-2453)"]
 aliases: ["collections/dev-tools/apps-gallery"]
 related: ["[[web-tools-and-utilities]]", "[[alternatives]]"]
-word-count: 6303
+word-count: 6296
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/apps-gallery.md (lines 6-2453) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 ## Productivity App Comparisons Alternatves
 ### source  [toolfinder.com's comparisons](https://toolfinder.com/comparisons)

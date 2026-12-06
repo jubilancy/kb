@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/genre catalogue.md (lines 5-1889)"]
 aliases: ["collections/genre catalogue"]
 related: ["[[films-books-and-reading]]", "[[library-thing-tags]]"]
-word-count: 4301
+word-count: 4296
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/genre catalogue.md (lines 5-1889) -->
-
-```yaml
-tags:
-  - book
-```
 
 ## Art
 

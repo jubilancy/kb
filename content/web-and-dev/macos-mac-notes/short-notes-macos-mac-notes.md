@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/mac/app/cache-to-delete.md (lines 1-126)", "llm-raw-1/mac/brew/packages.md (lines 4-8)", "llm-raw-1/mac/library.md (lines 1-97)", "llm-raw-1/mac/mac-clipboard‑history-apps.md (lines 5-26)", "llm-raw-1/mac/macbook.md (lines 4-8)", "llm-raw-1/mac/py.md (lines 4-36)"]
 aliases: []
 related: []
-word-count: 677
+word-count: 672
 draft: false
 ---
 
@@ -257,11 +257,6 @@ rs/eliana/Library/Caches `
 ## mac clipboard‑history apps
 
 <!-- source: llm-raw-1/mac/mac-clipboard‑history-apps.md (lines 5-26) -->
-
-```yaml
-tags:
-  - lists
-```
 
 - Maccy  
 - Raycast  

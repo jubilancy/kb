@@ -11,28 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/colnect.md (lines 18-209)"]
 aliases: ["note/colnect"]
 related: ["[[web-tools-and-utilities]]", "[[extension-export-2026-08-08-13-36-51]]"]
-word-count: 676
+word-count: 647
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/colnect.md (lines 18-209) -->
-
-```yaml
-title: colnet
-tags:
-  - collectibles-marketplace
-  - stamp-collecting
-  - numismatics
-  - philately
-  - collectible-catalog
-  - trading-community
-  - memorabilia
-  - hobby-collecting
-  - coin-collecting
-  - banknote-collecting
-  - currency-collecting
-  - vintage-ephemera
-```
 
 ## [Stamps](https://colnect.com/en/stamps)
 - [1,628,108 Stamps](https://colnect.com/en/stamps/catalog)

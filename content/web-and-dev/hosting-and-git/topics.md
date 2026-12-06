@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/git/topics.md (lines 5-1135)"]
 aliases: ["code/git/topics"]
 related: ["[[self-hosting-and-web-infra]]", "[[stars]]"]
-word-count: 2300
+word-count: 2295
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/git/topics.md (lines 5-1135) -->
-
-```yaml
-tags:
-  - github
-```
 
 ## my bookmarked github topics
 - [ruby](https://github.com/topics/ruby)

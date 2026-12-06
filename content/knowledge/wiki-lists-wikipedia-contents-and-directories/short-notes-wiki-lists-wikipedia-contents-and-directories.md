@@ -11,7 +11,7 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/Lists of films - Wikipedia.md (lines 12-35)"]
 aliases: []
 related: []
-word-count: 144
+word-count: 126
 draft: false
 ---
 
@@ -19,17 +19,8 @@ draft: false
 
 <!-- source: quartz/kb/lists/Lists of films - Wikipedia.md (lines 12-35) -->
 
-```yaml
-title: Lists of films - Wikipedia
-source: https://en.wikipedia.org/w/index.php?title=Lists_of_films&useskin=vector#See_also
-author:
-  - "[[Contributors to Wikimedia projects]]"
-published: 2005-06-07
-created: 2026-01-30
-description:
-tags:
-  - new-clippings
-```
+- **source:** https://en.wikipedia.org/w/index.php?title=Lists_of_films&useskin=vector#See_also
+- **published:** 2005-06-07
 
 ---
 ### See also

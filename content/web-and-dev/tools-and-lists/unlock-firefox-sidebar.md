@@ -11,21 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tutorials/Unlock Firefox Sidebar.md (lines 10-76)"]
 aliases: ["tutorials/Unlock Firefox Sidebar"]
 related: ["[[web-tools-and-utilities]]", "[[screenshot-website-consistently]]"]
-word-count: 312
+word-count: 280
 draft: false
 ---
 
 <!-- source: llm-raw-1/tutorials/Unlock Firefox Sidebar.md (lines 10-76) -->
-
-```yaml
-title: Unlock the Sidebar Width in Firefox
-description: Customize Firefox's sidebar to resize beyond default limits for better extension use.
-date: 2023-06-25
-difficulty: Beginner
-compartir: true
-category: Tutorials
-tags: [tutorial,firefox]
-```
 
 Firefox's sidebar is great for extensions, but the default width restrictions can be frustrating when you want to make better use of that space. This guide will show you how to break free from those limitations.
 

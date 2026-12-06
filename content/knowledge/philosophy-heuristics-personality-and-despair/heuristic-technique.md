@@ -11,20 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/published/heuristic-technique.md (lines 9-433)"]
 aliases: ["heuristic-technique"]
 related: ["[[sociology-and-philosophy]]"]
-word-count: 9410
+word-count: 9397
 draft: false
 ---
 
 <!-- source: quartz/published/heuristic-technique.md (lines 9-433) -->
-
-```yaml
-date: 2026-11-05
-tags:
-  - research-notes
-  - november-2026
-  - obsidian
-  - wiki
-```
 
 #wiki
 ## Heuristic

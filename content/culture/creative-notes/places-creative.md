@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/places.md (lines 7-497)"]
 aliases: ["creative/places"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[gaming-creative]]"]
-word-count: 1438
+word-count: 1425
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/places.md (lines 7-497) -->
-
-```yaml
-title: list of countries (and territories)
-tags:
-  - lists
-  - reference-and-language
-```
 
 * Argentina
 * Australia

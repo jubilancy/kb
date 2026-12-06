@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/JavaScript-Web-Tools/awesome-javascript-libraries-to-host-on-my-website-statically.md (lines 6-31)"]
 aliases: ["guides/JavaScript-Web-Tools/awesome-javascript-libraries-to-host-on-my-website-statically"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[are-na-display-on-website-javascript]]"]
-word-count: 471
+word-count: 464
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/JavaScript-Web-Tools/awesome-javascript-libraries-to-host-on-my-website-statically.md (lines 6-31) -->
-
-```yaml
-tags:
-  - guides
-  - javascript
-```
 
 Since you're building out **tools.eliana.lol**, you likely want "utility" libraries that solve a specific problem entirely in the browser. These allow you to create powerful tools that don't need a server to process data, keeping your static site fast and private.
 Here are some awesome libraries that fit your "digital garden" and "tool-making" vibe:

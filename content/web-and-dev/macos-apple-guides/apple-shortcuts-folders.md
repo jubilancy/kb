@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/Apple Shortcuts Folders.md (lines 6-241)"]
 aliases: ["garden/tools/Apple Shortcuts Folders"]
 related: ["[[macos-and-apple-tools]]"]
-word-count: 589
+word-count: 582
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/tools/Apple Shortcuts Folders.md (lines 6-241) -->
-
-```yaml
-tags:
-  - lists
-  - tools
-```
 
 All shortcuts are collected into the **same folders that I use** in the Shortcuts app.
 

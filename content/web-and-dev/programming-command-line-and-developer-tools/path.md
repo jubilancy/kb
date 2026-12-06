@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Path.md (lines 5-70)"]
 aliases: ["tools/Path"]
 related: ["[[programming-languages-and-frameworks]]", "[[claude]]"]
-word-count: 344
+word-count: 338
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Path.md (lines 5-70) -->
-
-```yaml
-title: PATH
-compartir: false
-```
 
 You can run the following command to change the PATH or other Environment Variables: `"C:\Windows\system32\rundll32.exe" sysdm.cpl,EditEnvironmentVariables`
 

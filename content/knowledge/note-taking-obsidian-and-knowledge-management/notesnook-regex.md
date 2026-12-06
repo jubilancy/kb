@@ -11,25 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Reference-Docs/notesnook-regex.md (lines 14-161)"]
 aliases: ["guides/Reference-Docs/notesnook-regex"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[all-plugins-part-3]]"]
-word-count: 900
+word-count: 870
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Reference-Docs/notesnook-regex.md (lines 14-161) -->
-
-```yaml
-title: Regex Patterns in Notesnook
-aliases:
-  - Notesnook Find and Replace
-  - JavaScript Regex Guide
-tags:
-  - notesnook
-  - regex
-  - tools
-  - search-replace
-created: 2025-06-04
-updated: 2025-06-04
-```
 
 ## Regex Patterns in Notesnook
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/git/awesome-terminal.md (lines 7-102)"]
 aliases: ["code/git/awesome-terminal"]
 related: ["[[self-hosting-and-web-infra]]", "[[applescripts]]"]
-word-count: 375
+word-count: 363
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/git/awesome-terminal.md (lines 7-102) -->
-
-```yaml
-title: github awesome list terminal
-tags:
-  - github
-  - awesome-list
-```
 
 There are several highly curated "Awesome" lists on GitHub dedicated to terminal emulators, command-line interfaces (CLI), and text-based user interfaces (TUI). \[1, 2, 3]
 

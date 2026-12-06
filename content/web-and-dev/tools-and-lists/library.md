@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/lists/library.md (lines 8-108)"]
 aliases: ["lists/library"]
 related: ["[[web-tools-and-utilities]]", "[[genres-ninaprotocol]]"]
-word-count: 597
+word-count: 581
 draft: false
 ---
 
 <!-- source: llm-raw-1/lists/library.md (lines 8-108) -->
-
-```yaml
-title: "library"
-description: "my curated collection of lists."
-date: "2026-04-03"
-maturity: "seedling"
-draft: false
-```
 
 - [Perseus Digital Library](http://www.perseus.tufts.edu/)
 - [The Beazley Archive](http://www.beazley.ox.ac.uk/)

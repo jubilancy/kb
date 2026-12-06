@@ -11,22 +11,14 @@ source-set: "batch-1"
 sources: ["quartz/other/emscripten.md (lines 11-75)"]
 aliases: []
 related: ["[[self-hosting-and-web-infra]]", "[[send-email-with-resend-node-js-sdk]]"]
-word-count: 508
+word-count: 479
 draft: false
 ---
 
 <!-- source: quartz/other/emscripten.md (lines 11-75) -->
 
-```yaml
-title: "emscripten-core/emscripten: Emscripten: An LLVM-to-WebAssembly Compiler"
-author: "emscripten-core"
-site: "GitHub"
-source: "https://github.com/emscripten-core/emscripten"
-domain: "github.com"
-language: "en"
-description: "Emscripten: An LLVM-to-WebAssembly Compiler. Contribute to emscripten-core/emscripten development by creating an account on GitHub."
-word_count: 459
-```
+- **author:** "emscripten-core"
+- **source:** "https://github.com/emscripten-core/emscripten"
 
 [![emscripten logo](https://github.com/emscripten-core/emscripten/raw/main/media/switch_logo.png)](https://github.com/emscripten-core/emscripten/blob/main/media/switch_logo.png)
 

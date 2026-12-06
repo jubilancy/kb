@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/category-properties-used-on-10000000+-items.md (lines 5-89)"]
 aliases: ["wiki/category-properties-used-on-10000000+-items"]
 related: ["[[wikipedia-reference-lists]]", "[[links-wikipedia-rabbit-holes]]"]
-word-count: 541
+word-count: 536
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/category-properties-used-on-10000000+-items.md (lines 5-89) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://www.wikidata.org/wiki/Category:Properties_used_on_10000000%2B_items#bodyContent)
 

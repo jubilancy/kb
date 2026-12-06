@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/libraries copy.md (lines 7-4353)"]
 aliases: ["collections/books-and-libraries/libraries copy", "libraries"]
 related: ["[[films-books-and-reading]]", "[[identifying-books-from-images]]"]
-word-count: 15010
+word-count: 15001
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/libraries copy.md (lines 7-4353) -->
-
-```yaml
-tags:
-  - lists
-  - library
-  - books-and-libraries
-```
 
 1. ACAWeb (Appalachian College Association - KY, NC, TN, VA, WV) (Bristol, TN)
 2. ARGP - Collective Catalog of ARGOS Periodicals (Athens, Attica)

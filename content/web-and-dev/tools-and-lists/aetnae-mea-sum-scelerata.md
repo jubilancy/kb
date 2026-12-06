@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/aetnae-mea-sum-scelerata copy.md (lines 6-59)"]
 aliases: ["guides/aetnae-mea-sum-scelerata copy"]
 related: ["[[web-tools-and-utilities]]", "[[where-to-find-clips-and-scene-packs]]"]
-word-count: 335
+word-count: 328
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/aetnae-mea-sum-scelerata copy.md (lines 6-59) -->
-
-```yaml
-tags:
-  - guides
-  - markdown
-```
 
 ## Aetnae mea sum scelerata
 

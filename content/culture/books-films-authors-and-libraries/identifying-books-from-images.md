@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/identifying-books-from-images.md (lines 6-266)"]
 aliases: ["collections/books-and-libraries/identifying-books-from-images"]
 related: ["[[films-books-and-reading]]", "[[famous-poets]]"]
-word-count: 5342
+word-count: 5332
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/identifying-books-from-images.md (lines 6-266) -->
-
-```yaml
-title: Identifying Books From Images
-tags:
-  - books
-```
 
 ## **A Comprehensive Typological and Bibliographic Analysis of Dual Literary Corpora: Historical Publications and Modern Behavioral Sciences**
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Obsidian/plugins-for-an-obsidian-based-digital-garden.md (lines 7-247)"]
 aliases: ["guides/Obsidian/plugins-for-an-obsidian-based-digital-garden"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[obsidian-uri]]"]
-word-count: 809
+word-count: 800
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Obsidian/plugins-for-an-obsidian-based-digital-garden.md (lines 7-247) -->
-
-```yaml
-tags:
-  - obsidian
-  - guide
-  - guides
-```
 
 It looks like you’re gathering the final pieces for your **Obsidian-based digital garden**. Since you’re already managing your vault and syncing it with tools like **Astro** or **Quartz**, these "Importer" and "Merger" plugins are great for consolidating all those scattered notes and highlights into one place.
 

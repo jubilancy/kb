@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/library-awards.md (lines 6-1007)"]
 aliases: ["collections/books-and-libraries/library-awards"]
 related: ["[[films-books-and-reading]]", "[[libraries]]"]
-word-count: 2019
+word-count: 2011
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/library-awards.md (lines 6-1007) -->
-
-```yaml
-title: library awards
-tags:
-  - library
-```
 
 - [http://www.sitemaps.org/schemas/sitemap/0.9](http://www.sitemaps.org/schemas/sitemap/0.9)
 - [https://www.librarything.com/zeitgeist/awards](https://www.librarything.com/zeitgeist/awards)

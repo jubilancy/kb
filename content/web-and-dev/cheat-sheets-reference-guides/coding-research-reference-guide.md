@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Reference-Docs/coding-research-reference-guide.md (lines 8-373)"]
 aliases: ["guides/Reference-Docs/coding-research-reference-guide"]
 related: ["[[cheat-sheets-and-references]]", "[[app-reference-master]]"]
-word-count: 1434
+word-count: 1402
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Reference-Docs/coding-research-reference-guide.md (lines 8-373) -->
-
-```yaml
-title: Coding Research & Web Tools Guide
-description: Reference guide for web inspection, image extraction, coding helpers, and browser extensions
-tags: [coding, web-tools, developer-tools, reference, guides]
-created: 2025-10-06
-updated: 2026-06-02
-```
 
 ## 💻 Coding Research & Web Tools Guide
 

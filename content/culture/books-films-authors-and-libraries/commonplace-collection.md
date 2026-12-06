@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/books-and-libraries/commonplace-collection.md (lines 6-76)"]
 aliases: ["collections/books-and-libraries/commonplace-collection"]
 related: ["[[films-books-and-reading]]", "[[book-genres-books-films]]"]
-word-count: 627
+word-count: 620
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/books-and-libraries/commonplace-collection.md (lines 6-76) -->
-
-```yaml
-tags:
-  - lists
-  - books-and-libraries
-```
 
 ## a list of my commonplace things, staying true to the spirit of a personal commonplace book
 - **Essays** — Thought-provoking pieces and long-form articles you find meaningful

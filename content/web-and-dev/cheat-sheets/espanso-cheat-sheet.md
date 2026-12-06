@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Espanso Cheat Sheet.md (lines 6-147)"]
 aliases: ["references/Espanso Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[emmet-cheat-sheet]]"]
-word-count: 374
+word-count: 361
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Espanso Cheat Sheet.md (lines 6-147) -->
-
-```yaml
-title: Espanso
-description: Cross-platform Text Expander written in Rust.
-compartir: true
-```
 
 Cross-platform Text Expander written in Rust.
 

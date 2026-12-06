@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/Markdown.md (lines 7-147)"]
 aliases: ["languages/Markdown"]
 related: ["[[programming-languages-and-frameworks]]", "[[lua]]"]
-word-count: 713
+word-count: 678
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/Markdown.md (lines 7-147) -->
-
-```yaml
-title: Markdown
-description: "A lightweight markup language for formatting plaintext documents, created by John Gruber in 2004. Now one of the world's most popular markup languages."
-compartir: true
-tags: [documentation, language, markup, writing]
-```
 
 Markdown is a lightweight \[\[Markup Language|markup language\]\] that allows you to add formatting elements to plaintext documents. Created by John Gruber in 2004, Markdown is now one of the world's most popular markup languages. Its philosophy emphasizes readability above all else—a Markdown-formatted document should be publishable as-is, as plain text, without looking like it's been marked up with tags or formatting instructions.
 

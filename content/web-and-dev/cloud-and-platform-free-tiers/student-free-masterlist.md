@@ -11,29 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/docs/Free student platforms and tools list/student-free-masterlist.md (lines 18-241)"]
 aliases: ["student-free-masterlist"]
 related: ["[[free-tiers-and-student-perks]]", "[[list-google-products]]"]
-word-count: 3964
+word-count: 3924
 draft: false
 ---
 
 <!-- source: quartz/docs/Free student platforms and tools list/student-free-masterlist.md (lines 18-241) -->
-
-```yaml
-title: Student-Free Masterlist (verified 2026-10-07)
-date: 2026-10-07
-type: reference-list
-tags:
-  - student-offers
-  - free-software
-  - github-student-developer-pack
-  - masterlist
-concepts:
-  - student verification
-  - SheerID
-  - .edu email
-  - GitHub Student Developer Pack
-  - credits-based offers
-  - time-limited offers
-```
 
 ## Student-Free Masterlist
 

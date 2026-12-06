@@ -11,18 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/sitemaps/the guardian/childrens books genres.md (lines 5-59)", "quartz/other/eliana's notes/sitemaps/the guardian/fiction genres.md (lines 1-42)"]
 aliases: []
 related: []
-word-count: 219
+word-count: 214
 draft: false
 ---
 
 ## childrens books genres
 
 <!-- source: quartz/other/eliana's notes/sitemaps/the guardian/childrens books genres.md (lines 5-59) -->
-
-```yaml
-tags:
-  - books
-```
 
 ### general
 - [activity-puzzle-books/](https://guardianbookshop.com/book/childrens/activity-puzzle-books/)

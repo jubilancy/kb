@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/mac/terminal/zsh.md (lines 5-163)"]
 aliases: ["mac/terminal/zsh"]
 related: ["[[terminal-and-cli-guides]]", "[[notes-terminal]]"]
-word-count: 1081
+word-count: 1076
 draft: false
 ---
 
 <!-- source: llm-raw-1/mac/terminal/zsh.md (lines 5-163) -->
-
-```yaml
-tags:
-  - terminal
-```
 
 ## Custom Plugins And Themes
 

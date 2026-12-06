@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/API-Automation/awesome-google-apps-scripts.md (lines 1-23)", "llm-raw-1/guides/API-Automation/zapier.md (lines 5-34)"]
 aliases: []
 related: []
-word-count: 483
+word-count: 478
 draft: false
 ---
 
@@ -46,11 +46,6 @@ draft: false
 ## zapier
 
 <!-- source: llm-raw-1/guides/API-Automation/zapier.md (lines 5-34) -->
-
-```yaml
-tags:
-  - guides
-```
 
 ### zapier
 

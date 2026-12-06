@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dictionary/etymology-terms copy.md (lines 7-256)"]
 aliases: ["collections/dictionary/etymology-terms copy"]
 related: ["[[vocabulary-and-quotes]]", "[[cybersecurity]]"]
-word-count: 4875
+word-count: 4865
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dictionary/etymology-terms copy.md (lines 7-256) -->
-
-```yaml
-title: "Etymology Terms"
-date: 2026-04-25
-tags:
-  - etymology
-```
 
 - **ablative**: the Latin case of adverbial relation, typically expressing the notion "away from," or the source or place of an action.
 - **Abnaki**: Algonquian language of northern New England and eastern Canada.

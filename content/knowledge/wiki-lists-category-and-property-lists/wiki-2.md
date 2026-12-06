@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/archives-and-resources/wiki.md (lines 7-1310)"]
 aliases: ["collections/archives-and-resources/wiki"]
 related: ["[[wikipedia-reference-lists]]", "[[wiki-wiki-lists]]"]
-word-count: 4852
+word-count: 4843
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/archives-and-resources/wiki.md (lines 7-1310) -->
-
-```yaml
-tags:
-  - category
-  - lists
-  - archives-and-resources
-```
 
 ## Browse by subject
 

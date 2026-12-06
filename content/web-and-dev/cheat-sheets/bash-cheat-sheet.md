@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Bash Cheat Sheet.md (lines 7-126)"]
 aliases: ["references/Bash Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]"]
-word-count: 467
+word-count: 441
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Bash Cheat Sheet.md (lines 7-126) -->
-
-```yaml
-title: Bash Cheat Sheet
-description: "A quick reference for Bash commands, scripting syntax, and shell navigation."
-compartir: true
-tags: [bash, cli, cheat-sheet, shell, scripting]
-```
 
 This cheat sheet provides a quick reference for common \[\[Bash\]\] commands and scripting constructs.
 

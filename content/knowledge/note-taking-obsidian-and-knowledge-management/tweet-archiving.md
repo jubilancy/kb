@@ -11,21 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/obsidian/howto/tweet-archiving.md (lines 10-60)"]
 aliases: ["obsidian/howto/tweet-archiving"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[citations-and-bibliography-in-obsidian]]"]
-word-count: 309
+word-count: 275
 draft: false
 ---
 
 <!-- source: llm-raw-1/obsidian/howto/tweet-archiving.md (lines 10-60) -->
-
-```yaml
-title: Web Clipping & Tweet Saving
-tags:
-  - obsidian
-  - web-clipping
-  - tools
-  - research
-description: Tools and workflows to capture tweets, threads, and web content into Obsidian and your knowledge base
-```
 
 ## Web Clipping & Tweet Saving
 

@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/music copy/musicbrainz.md (lines 5-351)"]
 aliases: ["garden/music copy/musicbrainz"]
 related: ["[[music-and-listening]]"]
-word-count: 4407
+word-count: 4402
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/music copy/musicbrainz.md (lines 5-351) -->
-
-```yaml
-tags:
-  - tools
-```
 
 ## [External Resources](https://musicbrainz.org/doc/External_Resources)
 

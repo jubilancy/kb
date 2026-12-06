@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/CSS.md (lines 7-514)"]
 aliases: ["languages/CSS"]
 related: ["[[programming-languages-and-frameworks]]"]
-word-count: 1362
+word-count: 1328
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/CSS.md (lines 7-514) -->
-
-```yaml
-title: CSS
-description: "Cascading Style Sheets (CSS) is the language used to control the visual presentation of HTML documents, handling layout, styling, animations, and responsive design."
-compartir: true
-tags: [web-development, language, styling]
-```
 
 CSS (Cascading Style Sheets) is the language that controls the visual presentation of \[\[HTML|HTML\]\] documents. It handles layout, typography, colors, animations, and responsive design, transforming semantic markup into visually appealing and functional user interfaces.
 

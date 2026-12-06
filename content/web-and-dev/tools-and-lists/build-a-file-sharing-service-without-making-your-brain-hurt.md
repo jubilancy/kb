@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/API-Automation/Build a file sharing service without making your brain hurt.md (lines 6-366)"]
 aliases: ["guides/API-Automation/Build a file sharing service without making your brain hurt"]
 related: ["[[web-tools-and-utilities]]", "[[short-notes-tools-and-lists]]"]
-word-count: 2019
+word-count: 2012
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/API-Automation/Build a file sharing service without making your brain hurt.md (lines 6-366) -->
-
-```yaml
-tags:
-  - new-clippings
-  - guide
-```
 
 Title: Build a file sharing service without making your brain hurt
 

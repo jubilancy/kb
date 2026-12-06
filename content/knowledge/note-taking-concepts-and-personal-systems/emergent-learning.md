@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/concepts/Emergent Learning.md (lines 7-39)"]
 aliases: ["concepts/Emergent Learning"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[digital-garden]]"]
-word-count: 462
+word-count: 428
 draft: false
 ---
 
 <!-- source: llm-raw-1/concepts/Emergent Learning.md (lines 7-39) -->
-
-```yaml
-title: Emergent Learning
-description: A learning approach where objectives and directions arise naturally from the learning process itself, rather than being predetermined by instructors or institutions.
-compartir: true
-tags: [emergence, learning, pedagogy]
-```
 
 Emergent Learning is a pedagogical approach where learning objectives and directions arise naturally from the learning process itself, rather than being set beforehand by instructors or institutions. It's a key principle of \[\[Rhizomatic Learning|Rhizomatic Learning\]\] that embraces uncertainty and adaptation as core features of effective learning.
 

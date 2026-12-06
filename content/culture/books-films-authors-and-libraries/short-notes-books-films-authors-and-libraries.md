@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/navigating-the-library-of-congress-linked-data-service.md (lines 1-44)", "llm-raw-3/collections/books-and-libraries/digital bookshelves that i admire.md (lines 9-35)", "llm-raw-3/collections/books-and-libraries/librarika.md (lines 7-98)", "llm-raw-3/collections/books-and-libraries/library-awards copy.md (lines 7-31)", "llm-raw-3/collections/books-and-libraries/library-thing-ngroups.md (lines 7-201)", "llm-raw-3/collections/books-and-libraries/my-library.md (lines 7-25)", "llm-raw-3/collections/books-and-libraries/personal-library-managment-and-book-tracker-apps.md (lines 8-53)", "llm-raw-3/collections/books-and-libraries/quote-and-highlight-apps-services-and-websites.md (lines 6-62)", "llm-raw-3/collections/books-and-libraries/quotes.md (lines 1-12)", "llm-raw-3/collections/books-and-libraries/sneab-booksellers.md (lines 7-119)", "llm-raw-3/collections/books-and-libraries/types-of-books.md (lines 10-76)"]
 aliases: []
 related: []
-word-count: 1735
+word-count: 1642
 draft: false
 ---
 
@@ -67,15 +67,6 @@ Would you like to focus on one of these categories for a deeper exploration of i
 
 <!-- source: llm-raw-3/collections/books-and-libraries/digital bookshelves that i admire.md (lines 9-35) -->
 
-```yaml
-tags:
-  - book
-  - lists
-  - listing
-  - books
-  - books-and-libraries
-```
-
 https://daverupert.com/bookshelf/
 http://aworkinglibrary.com/
 https://www.artgarfunkel.com/library/list1.html
@@ -107,13 +98,6 @@ https://reading.lol/
 ## librarika
 
 <!-- source: llm-raw-3/collections/books-and-libraries/librarika.md (lines 7-98) -->
-
-```yaml
-tags:
-  - lists
-  - library
-  - books-and-libraries
-```
 
 https://etmr.librarika.com/
 https://etmr.librarika.com/notifications
@@ -212,13 +196,6 @@ https://librarika.com/kb/5b125bde789fa
 
 <!-- source: llm-raw-3/collections/books-and-libraries/library-awards copy.md (lines 7-31) -->
 
-```yaml
-tags:
-  - lists
-  - library
-  - books-and-libraries
-```
-
 - [Haskins Medal](https://www.librarything.com/award/5908/Haskins-Medal)
 - [Prix national du livre médiéval](https://www.librarything.com/award/7559/Prix-national-du-livre-m%C3%A9di%C3%A9val)
 - [Otto Gründler Book Prize](https://www.librarything.com/award/7455/Otto-Gr%C3%BCndler-Book-Prize)
@@ -247,13 +224,6 @@ tags:
 ## library thing ngroups
 
 <!-- source: llm-raw-3/collections/books-and-libraries/library-thing-ngroups.md (lines 7-201) -->
-
-```yaml
-tags:
-  - lists
-  - library
-  - books-and-libraries
-```
 
 [https://www.librarything.com/ngroups](https://www.librarything.com/ngroups)
 [https://www.librarything.com/ngroups/101/Christianity](https://www.librarything.com/ngroups/101/Christianity)
@@ -455,13 +425,6 @@ tags:
 
 <!-- source: llm-raw-3/collections/books-and-libraries/my-library.md (lines 7-25) -->
 
-```yaml
-tags:
-  - lists
-  - library
-  - books-and-libraries
-```
-
 Collections
 
 [All collections](https://www.librarything.com/catalog/etmr/allcollections) (12,443)
@@ -485,14 +448,6 @@ Collections
 ## personal library managment and book tracker apps
 
 <!-- source: llm-raw-3/collections/books-and-libraries/personal-library-managment-and-book-tracker-apps.md (lines 8-53) -->
-
-```yaml
-tags:
-  - lists
-  - library
-  - books
-  - books-and-libraries
-```
 
 - https://eliana.bearblog.dev/
 - https://eliana.mataroa.blog/
@@ -544,12 +499,6 @@ tags:
 ## quote and highlight apps services and websites
 
 <!-- source: llm-raw-3/collections/books-and-libraries/quote-and-highlight-apps-services-and-websites.md (lines 6-62) -->
-
-```yaml
-tags:
-  - lists
-  - books-and-libraries
-```
 
 ### General Services
 
@@ -628,13 +577,6 @@ tags:
 ## sneab booksellers
 
 <!-- source: llm-raw-3/collections/books-and-libraries/sneab-booksellers.md (lines 7-119) -->
-
-```yaml
-tags:
-  - lists
-  - books
-  - books-and-libraries
-```
 
 http://masibook.com/
 http://townsendbooks.com/
@@ -753,16 +695,6 @@ https://www.instagram.com/splendor_solis_booksellers/?hl=en
 ## types of books
 
 <!-- source: llm-raw-3/collections/books-and-libraries/types-of-books.md (lines 10-76) -->
-
-```yaml
-title: types of books
-date: 2026-04-25
-tags:
-  - tags-list
-  - lists
-  - books
-  - books-and-libraries
-```
 
 * addictions
 * agrippa

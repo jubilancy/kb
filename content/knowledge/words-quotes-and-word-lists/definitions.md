@@ -11,22 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/definitions.md (lines 11-973)"]
 aliases: ["languages/definitions"]
 related: ["[[vocabulary-and-quotes]]", "[[languages-words]]"]
-word-count: 9166
+word-count: 9149
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/definitions.md (lines 11-973) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-  - vocabulary-building
-  - language-learning
-  - rare-words
-  - logophile
-  - poetic-language
-```
 
 ## Great Big List of Beautiful and Useless Words
 

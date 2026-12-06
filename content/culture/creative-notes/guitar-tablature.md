@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Guitar Tablature.md (lines 7-171)"]
 aliases: ["creative/Guitar Tablature"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[color-theory]]"]
-word-count: 710
+word-count: 676
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/Guitar Tablature.md (lines 7-171) -->
-
-```yaml
-title: Guitar Tablature
-description: "How to read and write guitar tabs - a simplified notation system showing exactly where to place your fingers on the fretboard."
-compartir: true
-tags: [music, guitar, notation]
-```
 
 **Guitar tablature** (or "tabs") is a simplified musical notation system that shows exactly where to place your fingers on the guitar fretboard. Unlike traditional sheet music, tabs are instrument-specific and immediately show you the physical finger positions.
 

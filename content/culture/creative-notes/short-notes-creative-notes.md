@@ -11,18 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Chuckwalla.md (lines 5-24)", "llm-raw-1/creative/Milky Way Galaxy.md (lines 6-27)", "llm-raw-1/creative/Rhombic Dodecahedron.md (lines 5-18)", "llm-raw-1/creative/Sans Serif.md (lines 6-17)", "llm-raw-1/creative/Serif.md (lines 6-16)", "llm-raw-1/creative/The Moon Earth.md (lines 5-20)", "llm-raw-1/creative/event-planning.md (lines 6-29)", "llm-raw-1/creative/hobbies.md (lines 6-80)"]
 aliases: []
 related: []
-word-count: 1389
+word-count: 1317
 draft: false
 ---
 
 ## Chuckwalla
 
 <!-- source: llm-raw-1/creative/Chuckwalla.md (lines 5-24) -->
-
-```yaml
-title: Chuckwalla
-compartir: true
-```
 
 Chuckwallas are lizards found primarily in arid regions of the southwestern United States and northern Mexico, with some also inhabiting coastal islands. There are five species of chuckwallas, all belonging to the genus _Sauromalus_. They are members of the iguanid family, _Iguanidae_, which includes iguanas, chuckwallas, and their prehistoric relatives.
 
@@ -47,12 +42,6 @@ mindmap
 ## Milky Way Galaxy
 
 <!-- source: llm-raw-1/creative/Milky Way Galaxy.md (lines 6-27) -->
-
-```yaml
-title: Milky Way Galaxy
-description: The Milky Way Galaxy is the galaxy that contains our Solar System.
-compartir: true
-```
 
 The Milky Way is a barred spiral galaxy, our home galaxy, characterized by its distinct pinwheel shape when viewed from above. It has an estimated diameter of 100,000 to 180,000 light-years and is about 1,000 to 3,000 light-years thick. Its structure includes a nucleus, a central bulge, a disk with spiral arms, and a massive halo. Recent observations suggest it has two major spiral arms (Scutum-Centaurus and Perseus) and two less distinct minor arms (Norma and Sagittarius).
 
@@ -80,11 +69,6 @@ The Milky Way is a barred spiral galaxy, our home galaxy, characterized by its d
 
 <!-- source: llm-raw-1/creative/Rhombic Dodecahedron.md (lines 5-18) -->
 
-```yaml
-title: Rhombic Dodecahedron
-compartir: true
-```
-
 In geometry, the rhombic dodecahedron is a convex polyhedron with 12 congruent rhombic faces. It has 24 edges, and 14 vertices of 2 types. It is a Catalan solid, and the dual polyhedron of the cuboctahedron.
 
 ### Rhombic Dodecahedral Honeycomb
@@ -103,12 +87,6 @@ The UCLA[^1] investigators developed a technique that prevents that corrosion an
 
 <!-- source: llm-raw-1/creative/Sans Serif.md (lines 6-17) -->
 
-```yaml
-title: Sans-serif
-compartir: true
-tags: [typography]
-```
-
 In typography and lettering, a "sans-serif", "sans serif", "gothic", or simply "sans" letterform is one that does not have extending features called "serifs" at the end of strokes. The term comes from the French word "sans", meaning "without". Sans-serif typefaces tend to have less stroke width variation than serif typefaces. They are often used to convey simplicity and modernity or minimalism and have become the most common typefaces for displaying text on computer screens.
 
 Some popular examples of sans-serif fonts include Futura, Frutiger, Franklin Gothic, and Helvetica.
@@ -125,12 +103,6 @@ font-family: -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir,
 
 <!-- source: llm-raw-1/creative/Serif.md (lines 6-16) -->
 
-```yaml
-title: Serif
-compartir: true
-tags: [typography]
-```
-
 In typography, a serif (/ˈsɛrɪf/) is a small line or stroke regularly attached to the end of a larger stroke in a letter or symbol within a particular font or family of fonts. Serif typefaces are widely used for body text because they are considered easier to read in long passages.
 
 The origin of the term "serif" is uncertain, but it may come from the Dutch word "schreef" meaning "line" or "pen-stroke".
@@ -145,11 +117,6 @@ font-family: Constantia, "Lucida Bright", Lucidabright, "Lucida Serif", Lucida,
 ## The Moon Earth
 
 <!-- source: llm-raw-1/creative/The Moon Earth.md (lines 5-20) -->
-
-```yaml
-title: "The Moon (Earth)"
-compartir: true
-```
 
 Earth's only natural satellite and the brightest object in the night sky after the Sun. It orbits Earth at an average distance of about 384,400 kilometers (238,855 miles).
 
@@ -170,12 +137,6 @@ Earth's only natural satellite and the brightest object in the night sky after t
 ## event planning
 
 <!-- source: llm-raw-1/creative/event-planning.md (lines 6-29) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
 
 - Coffee
 - Food
@@ -205,12 +166,6 @@ tags:
 ## hobbies
 
 <!-- source: llm-raw-1/creative/hobbies.md (lines 6-80) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
 
 * [Appliqué](https://en.wikipedia.org/wiki/Appliqu%C3%A9)
 * [Baking](https://en.wikipedia.org/wiki/Baking)

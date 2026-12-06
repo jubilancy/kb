@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/media-and-culture/movie/Meditative Isolation and Ennui Films.md (lines 7-112)"]
 aliases: ["collections/media-and-culture/movie/Meditative Isolation and Ennui Films"]
 related: ["[[films-books-and-reading]]", "[[tv-tropes]]"]
-word-count: 462
+word-count: 453
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/media-and-culture/movie/Meditative Isolation and Ennui Films.md (lines 7-112) -->
-
-```yaml
-tags:
-  - lists
-  - listing
-  - media-and-culture
-```
 
 ## 50 Niche "Literally Me" Meditative Isolation and Ennui Films
 * Selected films curated for "meditative isolation" and "ennui"—focusing on slow cinema, urban detachment, and internal monologue.

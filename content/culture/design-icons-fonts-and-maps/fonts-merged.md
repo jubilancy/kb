@@ -11,17 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/drafts/dev/fonts-merged.md (lines 6-594)"]
 aliases: ["fonts-merged"]
 related: ["[[design-assets-and-fonts]]", "[[icon-buddy-svg-collection-links]]"]
-word-count: 1289
+word-count: 1280
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/drafts/dev/fonts-merged.md (lines 6-594) -->
-
-```yaml
-title: fonts
-date: 2026-01-01
-tags: blog, tech
-```
 
 Abril Fatface / Poppins
 Alatsi / Manrope

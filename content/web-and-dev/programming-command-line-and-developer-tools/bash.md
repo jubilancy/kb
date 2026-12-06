@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Bash.md (lines 8-349)"]
 aliases: ["tools/Bash"]
 related: ["[[programming-languages-and-frameworks]]"]
-word-count: 1248
+word-count: 1218
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Bash.md (lines 8-349) -->
-
-```yaml
-title: Bash
-description: Bourne Again Shell - Unix shell and command language for efficient command-line operations and scripting.
-compartir: true
-category: Development Tools
-tags: [command-line, development, shell, tools]
-```
 
 Bash (Bourne Again Shell) is a Unix shell and command language that provides a command-line interface for interacting with the operating system. Originally developed as a free software replacement for the Bourne shell, Bash has become the default shell for most Linux distributions and macOS.
 

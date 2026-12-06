@@ -11,7 +11,7 @@ source-set: "batch-2"
 sources: ["llm-raw-1/meta/authority-control-databases.md (lines 12-55)", "llm-raw-1/meta/wikipedia-namespace.md (lines 6-34)", "llm-raw-1/references/library-of-congress-resources.md (lines 7-53)", "llm-raw-1/wiki/readme.md (lines 5-20)", "llm-raw-3/collections/lists/Authority control databases.md (lines 8-51)", "llm-raw-3/collections/lists/library of congress resources.md (lines 1-40)"]
 aliases: []
 related: []
-word-count: 517
+word-count: 472
 draft: false
 ---
 
@@ -19,17 +19,7 @@ draft: false
 
 <!-- source: llm-raw-1/meta/authority-control-databases.md (lines 12-55) -->
 
-```yaml
-source: https://en.wikipedia.org/w/index.php?oldid=1340949949&useskin=vector#Sources_and_external_links
-created: 2026-03-01
-tags:
-  - new-clippings
-  - lists
-  - notes
-  - webclips
-  - data-and-taxonomy
-kind: obsidian-clipper
-```
+- **source:** https://en.wikipedia.org/w/index.php?oldid=1340949949&useskin=vector#Sources_and_external_links
 
 [Help:Authority control - Wikipedia](https://en.wikipedia.org/wiki/Help:Authority_control?useskin=vector)
 
@@ -80,12 +70,6 @@ Other
 
 <!-- source: llm-raw-1/meta/wikipedia-namespace.md (lines 6-34) -->
 
-```yaml
-tags:
-  - lists
-  - data-and-taxonomy
-```
-
 - Media
 - Special
 - Talk
@@ -119,13 +103,6 @@ tags:
 ## library of congress resources
 
 <!-- source: llm-raw-1/references/library-of-congress-resources.md (lines 7-53) -->
-
-```yaml
-tags:
-  - lists
-  - library
-  - data-and-taxonomy
-```
 
 ### Subjects & Formats
 
@@ -179,11 +156,6 @@ tags:
 
 <!-- source: llm-raw-1/wiki/readme.md (lines 5-20) -->
 
-```yaml
-tags:
-  - wiki
-```
-
 https://en.wikipedia.org/wiki/Alleged_predictions_of_Nostradamus_in_The_Man_Who_Saw_Tomorrow
 https://en.wikipedia.org/wiki/International_standard_paper_sizes
 https://en.wikipedia.org/wiki/Lists_of_films
@@ -205,13 +177,7 @@ https://en.wikipedia.org/wiki/Bildungsroman
 
 <!-- source: llm-raw-3/collections/lists/Authority control databases.md (lines 8-51) -->
 
-```yaml
-source: "https://en.wikipedia.org/w/index.php?oldid=1340949949&useskin=vector#Sources_and_external_links"
-created: 2026-03-01
-tags:
-  - "new-clippings"
-kind: "obsidian-clipper"
-```
+- **source:** "https://en.wikipedia.org/w/index.php?oldid=1340949949&useskin=vector#Sources_and_external_links"
 
 [Help:Authority control - Wikipedia](https://en.wikipedia.org/wiki/Help:Authority_control?useskin=vector)
 

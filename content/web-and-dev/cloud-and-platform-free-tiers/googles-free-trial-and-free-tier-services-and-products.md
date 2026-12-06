@@ -11,21 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/docs/Google's Free Trial and Free Tier Services and Products.md (lines 10-527)"]
 aliases: []
 related: ["[[free-tiers-and-student-perks]]", "[[every-cloudflare-free-feature]]"]
-word-count: 1868
+word-count: 1822
 draft: false
 ---
 
 <!-- source: quartz/docs/Google's Free Trial and Free Tier Services and Products.md (lines 10-527) -->
 
-```yaml
-title: "Free Trial and Free Tier Services and Products"
-site: "Google Cloud"
-source: "https://cloud.google.com/free"
-domain: "cloud.google.com"
-language: "en-US"
-description: "Start building on Google Cloud with $300 in free credits and free usage of 20+ products like Compute Engine and Cloud Storage, up to monthly limits."
-word_count: 1518
-```
+- **source:** "https://cloud.google.com/free"
 
 ## Three ways to get started for free
 

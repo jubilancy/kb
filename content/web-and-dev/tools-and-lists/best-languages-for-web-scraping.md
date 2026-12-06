@@ -11,21 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/obsidian/webclips/best-languages-for-web-scraping.md (lines 11-123)"]
 aliases: ["obsidian/webclips/best-languages-for-web-scraping"]
 related: ["[[web-tools-and-utilities]]", "[[finding-and-using-sitemaps]]"]
-word-count: 1076
+word-count: 1038
 draft: false
 ---
 
 <!-- source: llm-raw-1/obsidian/webclips/best-languages-for-web-scraping.md (lines 11-123) -->
 
-```yaml
-title: Best Languages for Web Scraping
-source: https://webscraping.fyi/overview/languages/#json-parsers
-author:
-published:
-created: 2025-12-29
-description: overview of programming languages used in web scraping, which one to choose and what libraries are relevant.
-tags: [web-scraping, http-clients, html-parsers, programming-languages, data-programming, io-blocking, asynchronous-support, scaling]
-```
+- **source:** https://webscraping.fyi/overview/languages/#json-parsers
 
 ## Languages
 

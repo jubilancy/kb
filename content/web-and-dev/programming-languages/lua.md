@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/Lua.md (lines 7-121)"]
 aliases: ["languages/Lua"]
 related: ["[[programming-languages-and-frameworks]]", "[[javascript]]"]
-word-count: 584
+word-count: 559
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/Lua.md (lines 7-121) -->
-
-```yaml
-title: Lua
-description: "A lightweight, high-level, multi-paradigm programming language designed primarily for embedded use in applications."
-compartir: true
-tags: [scripting, language, embedded, gamedev]
-```
 
 Lua is a powerful, fast, lightweight, and embeddable scripting language developed in Brazil. It is designed to be a simple and flexible language that can be easily integrated into other applications to extend their functionality. Lua is widely used in game development, application scripting, and web servers.
 

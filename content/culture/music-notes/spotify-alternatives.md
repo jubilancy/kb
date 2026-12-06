@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/music copy/spotify-alternatives.md (lines 7-41)"]
 aliases: ["garden/music copy/spotify-alternatives"]
 related: ["[[music-and-listening]]", "[[my-listening-history]]"]
-word-count: 370
+word-count: 360
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/music copy/spotify-alternatives.md (lines 7-41) -->
-
-```yaml
-title: "Spotify Alternatives"
-date: 2026-04-25
-tags:
-  - music
-```
 
 ## **Streaming Services**
 * **Tidal:** High-fidelity streaming known for better artist payouts.

@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/sitemaps/shadcn sitemap icons.md (lines 5-227)"]
 aliases: []
 related: ["[[astro-quartz-and-static-sites]]", "[[local-quartz]]"]
-word-count: 1128
+word-count: 1123
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/sitemaps/shadcn sitemap icons.md (lines 5-227) -->
-
-```yaml
-tags:
-  - lists
-```
 
 * [shadcn sitemap icon: academicons.xml](https://www.shadcn.io/sitemap-icons-academicons.xml)
 * [shadcn sitemap icon: akar-icons.xml](https://www.shadcn.io/sitemap-icons-akar-icons.xml)

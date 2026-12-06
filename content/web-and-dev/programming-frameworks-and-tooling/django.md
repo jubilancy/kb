@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Django.md (lines 7-51)"]
 aliases: ["development/Django"]
 related: ["[[programming-languages-and-frameworks]]", "[[bulma]]"]
-word-count: 403
+word-count: 378
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Django.md (lines 7-51) -->
-
-```yaml
-title: Django
-description: "A high-level Python web framework that encourages rapid development and clean, pragmatic design."
-compartir: true
-tags: [python, backend, framework, web-development]
-```
 
 Django is a free and open-source \[\[Python\]\] web framework that follows the model-template-views (MTV) architectural pattern. It is known for its "batteries-included" philosophy, providing developers with a vast array of tools and features needed for building robust web applications out of the box.
 

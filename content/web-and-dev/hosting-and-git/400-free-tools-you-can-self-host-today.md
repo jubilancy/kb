@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Self-Hosted/400+ Free Tools You Can Self-Host Today.md (lines 7-348)"]
 aliases: ["guides/Self-Hosted/400+ Free Tools You Can Self-Host Today"]
 related: ["[[self-hosting-and-web-infra]]", "[[unredacted-matrix-server-guide]]"]
-word-count: 1978
+word-count: 1969
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Self-Hosted/400+ Free Tools You Can Self-Host Today.md (lines 7-348) -->
-
-```yaml
-tags:
-  - tools
-  - lists
-  - listing
-```
 
 ## Awesome Self‑Hosted Web Apps for Vercel / Netlify / GitHub / Cloudflare
 

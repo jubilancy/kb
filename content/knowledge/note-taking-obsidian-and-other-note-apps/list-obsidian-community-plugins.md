@@ -11,25 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/list - Obsidian Community Plugins.md (lines 14-1874)"]
 aliases: []
 related: ["[[notion-obsidian-and-note-taking]]"]
-word-count: 2790
+word-count: 2767
 draft: false
 ---
 
 <!-- source: quartz/kb/lists/list - Obsidian Community Plugins.md (lines 14-1874) -->
 
-```yaml
-title: Community plugins
-source: https://help.obsidian.md/community-plugins
-author:
-  - "[[Obsidian Help]]"
-published:
-created: 2025-12-27
-description: Community plugins - Obsidian Help
-tags:
-  - list
-  - plugins
-aliases:
-```
+- **source:** https://help.obsidian.md/community-plugins
 
 https://www.obsidianstats.com/
 https://www.obsidianstats.com/new

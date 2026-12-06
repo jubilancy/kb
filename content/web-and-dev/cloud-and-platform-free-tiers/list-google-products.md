@@ -11,23 +11,14 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/list - google products.md (lines 12-179)"]
 aliases: []
 related: ["[[free-tiers-and-student-perks]]", "[[googles-free-trial-and-free-tier-services-and-products]]"]
-word-count: 3493
+word-count: 3476
 draft: false
 ---
 
 <!-- source: quartz/kb/lists/list - google products.md (lines 12-179) -->
 
-```yaml
-title: "list - google products"
-source: "https://en.wikipedia.org/wiki/List_of_Google_products"
-author:
-  - "[[Contributors to Wikimedia projects]]"
-published: 2005-02-12
-created: 2025-12-27
-description:
-tags:
-  - "clippings"
-```
+- **source:** "https://en.wikipedia.org/wiki/List_of_Google_products"
+- **published:** 2005-02-12
 
 The following is a list of products, services, and apps provided by [Google](https://en.wikipedia.org/wiki/Google "Google").
 

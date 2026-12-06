@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/git-commit-messages.md (lines 6-721)"]
 aliases: ["collections/dev-tools/git-commit-messages"]
 related: ["[[terminal-and-cli-guides]]", "[[sha256-sha512]]"]
-word-count: 4527
+word-count: 4520
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/git-commit-messages.md (lines 6-721) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 ```
 commit_messages.txt

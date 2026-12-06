@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/dev-tools.md (lines 8-293)"]
 aliases: ["collections/dev-tools/dev-tools"]
 related: ["[[web-tools-and-utilities]]", "[[dev-dependencies]]"]
-word-count: 1169
+word-count: 1157
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/dev-tools.md (lines 8-293) -->
-
-```yaml
-title: dev tools
-tags:
-  - lists
-  - tools
-  - dev-tools
-```
 
 ## vibe coding tools you should know about
 • @claudeai - Al for coding + debugging

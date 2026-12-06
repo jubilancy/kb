@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Typography.md (lines 6-22)"]
 aliases: ["creative/Typography"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[guitar-techniques]]"]
-word-count: 316
+word-count: 307
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/Typography.md (lines 6-22) -->
-
-```yaml
-title: Typography
-compartir: true
-tags: [design, typography]
-```
 
 Typography is the art and technique of arranging type to make written language legible, readable, and appealing when displayed. It involves the selection of typefaces, point sizes, line lengths, leading (line spacing), and letter spacing (kerning and tracking). Effective typography is crucial for user experience, influencing readability, visual hierarchy, and overall aesthetic appeal.
 

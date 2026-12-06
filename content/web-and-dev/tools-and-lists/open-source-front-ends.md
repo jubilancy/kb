@@ -11,20 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/Open Source Front-Ends.md (lines 9-53)"]
 aliases: ["garden/tools/Open Source Front-Ends"]
 related: ["[[web-tools-and-utilities]]", "[[json-tools]]"]
-word-count: 669
+word-count: 656
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/tools/Open Source Front-Ends.md (lines 9-53) -->
-
-```yaml
-tags:
-  - clippings
-  - guide
-  - lists
-  - listing
-  - tools
-```
 
 ## Overview Of Alternative Open Source Front-Ends For Popular Internet Platforms (E.G. Youtube, Twitter, Etc.)
 ### Other services- [Pastewin](https://github.com/beucismis/pastewin): Free alternative Pastebin front-end

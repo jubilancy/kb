@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/file-format-converters-on-ezgif.md (lines 6-341)"]
 aliases: ["collections/dev-tools/file-format-converters-on-ezgif"]
 related: ["[[web-tools-and-utilities]]", "[[dev-tools]]"]
-word-count: 2059
+word-count: 2052
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/file-format-converters-on-ezgif.md (lines 6-341) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 ## List of file format converters on ezgif.com
 

@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Knowledge-Management/managing-my-2tb-of-icloud-efficiently.md (lines 5-101)"]
 aliases: ["guides/Knowledge-Management/managing-my-2tb-of-icloud-efficiently"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[how-i-organize-my-local-files]]"]
-word-count: 884
+word-count: 879
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Knowledge-Management/managing-my-2tb-of-icloud-efficiently.md (lines 5-101) -->
-
-```yaml
-tags:
-  - guides
-```
 
 ## **Managing the 2TB iCloud Sync**
 

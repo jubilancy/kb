@@ -11,19 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/list - free software deals.md (lines 8-734)"]
 aliases: []
 related: ["[[free-tiers-and-student-perks]]", "[[student-free-exclusions]]"]
-word-count: 3881
+word-count: 3873
 draft: false
 ---
 
 <!-- source: quartz/kb/lists/list - free software deals.md (lines 8-734) -->
 
-```yaml
-source: "https://toolfinder.com/deals?pricing=free"
-created: 2026-03-06
-tags:
-  - "new-clippings"
-kind: "obsidian-clipper"
-```
+- **source:** "https://toolfinder.com/deals?pricing=free"
 
 ## Best Free Software Deals
 Discover exclusive deals on software tools. We have curated the best discounts for busy professionals looking to save on quality software. Browse current offers, compare savings, and reduce your software costs without compromising on features. Updated regularly with new deals as they become available.

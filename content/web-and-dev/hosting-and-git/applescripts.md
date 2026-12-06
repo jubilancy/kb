@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/git/applescripts.md (lines 7-307)"]
 aliases: ["code/git/applescripts"]
 related: ["[[self-hosting-and-web-infra]]", "[[about]]"]
-word-count: 2388
+word-count: 2377
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/git/applescripts.md (lines 7-307) -->
-
-```yaml
-title: Repos On Applescripts
-date: 2026-04-25
-tags:
-  - github
-```
 
 * [aaronfreimark/Apple-ID-AppleScript](https://github.com/aaronfreimark/Apple-ID-AppleScript): AppleScript to programatically create Apple IDs
 * [kevin-funderburg/AppleScripts](https://github.com/kevin-funderburg/AppleScripts): My collection of AppleScripts I've developed or acquired over the years.

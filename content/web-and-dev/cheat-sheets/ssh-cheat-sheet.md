@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/SSH Cheat Sheet.md (lines 7-106)"]
 aliases: ["references/SSH Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[python-cheat-sheet]]"]
-word-count: 366
+word-count: 341
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/SSH Cheat Sheet.md (lines 7-106) -->
-
-```yaml
-title: SSH Cheat Sheet
-description: "A quick reference for SSH commands, authentication, and file transfers."
-compartir: true
-tags: [ssh, cli, cheat-sheet, security, networking]
-```
 
 This cheat sheet provides a quick reference for common \[\[SSH|SSH\]\] commands and configurations.
 

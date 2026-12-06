@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/CLI Commands Cheat Sheet.md (lines 5-300)"]
 aliases: ["references/CLI Commands Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[bash-cheat-sheet]]"]
-word-count: 2052
+word-count: 2042
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/CLI Commands Cheat Sheet.md (lines 5-300) -->
-
-```yaml
-title: CLI Commands and Cheat Sheet
-compartir: true
-```
 
 - Linux Command Line Interface Cheat Sheet. [Main source](https://stationx.net/linux-command-line-cheat-sheet/).
 - [Source](https://stationx.net/curl-cheat-sheet/) for Curl command.

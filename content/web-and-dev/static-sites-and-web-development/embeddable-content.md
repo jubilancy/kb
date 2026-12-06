@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/web/embeddable-content.md (lines 6-206)"]
 aliases: ["note/web/embeddable-content"]
 related: ["[[astro-quartz-and-static-sites]]", "[[dynamic-variables]]"]
-word-count: 1527
+word-count: 1493
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/web/embeddable-content.md (lines 6-206) -->
-
-```yaml
-title: "Embedding Content Without Breaking Your Site"
-description: "Skip iframes. Use native SDKs, component libraries, and embedding services that give you control, speed, and better UX."
-tags: ["web-development", "components", "embedding", "ui-kits", "integration"]
-```
 
 ## Embedding Content Without Breaking Your Site
 

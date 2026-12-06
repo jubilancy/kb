@@ -11,22 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/rworldbuilding-wiki-organizing-your-worldbuilding-project.md (lines 11-352)"]
 aliases: ["guides/rworldbuilding-wiki-organizing-your-worldbuilding-project"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[short-notes-creative-notes]]"]
-word-count: 4332
+word-count: 4315
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/rworldbuilding-wiki-organizing-your-worldbuilding-project.md (lines 11-352) -->
 
-```yaml
-title: "r/worldbuilding Wiki: Organizing Your Worldbuilding Project"
-source: "https://www.reddit.com/r/worldbuilding/wiki/organizational_tools/"
-author:
-created: 2026-01-12
-description:
-tags:
-  - "clippings"
-  - "copy"
-```
+- **source:** "https://www.reddit.com/r/worldbuilding/wiki/organizational_tools/"
 
 [Skip to main content](https://www.reddit.com/r/worldbuilding/wiki/organizational_tools/#main-content)  r/worldbuilding Wiki: Organizing Your Worldbuilding Project
 

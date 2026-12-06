@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/media-and-culture/art/artists.md (lines 7-1201)"]
 aliases: ["collections/media-and-culture/art/artists"]
 related: ["[[design-assets-and-fonts]]", "[[types-of-art-design]]"]
-word-count: 4250
+word-count: 4241
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/media-and-culture/art/artists.md (lines 7-1201) -->
-
-```yaml
-tags:
-  - lists
-  - art
-  - media-and-culture
-```
 
 - [Https://Bsky.App/Profile/Pdimagearchive.Bsky](https://bsky.app/profile/pdimagearchive.bsky)
 - [A Achilles](https://pdimagearchive.org/galleries/artists/a-achilles/random/desc)

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Python Cheat Sheet.md (lines 7-188)"]
 aliases: ["references/Python Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[lua-cheat-sheet]]"]
-word-count: 569
+word-count: 540
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Python Cheat Sheet.md (lines 7-188) -->
-
-```yaml
-title: Python Cheat Sheet
-description: "A quick reference for core Python syntax, data structures, control flow, and other common features."
-compartir: true
-tags: [python, language, cheat-sheet, development]
-```
 
 This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Python\]\] programming language. For a more detailed explanation, see the main \[\[Python\]\] note.
 

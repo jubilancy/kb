@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/art/maps.md (lines 5-655)"]
 aliases: []
 related: ["[[design-assets-and-fonts]]", "[[fonts-merged]]"]
-word-count: 660
+word-count: 655
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/art/maps.md (lines 5-655) -->
-
-```yaml
-tags:
-  - lists
-```
 
 ![](https://cdn.cosmos.so/0035b68d-aca7-4531-85a5-f65f1b77b20c)
 ![](https://cdn.cosmos.so/00cfe31b-4037-4e18-bb94-71131bbf4d2e)

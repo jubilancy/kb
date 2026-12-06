@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/languages/Typescript.md (lines 7-130)"]
 aliases: ["languages/Typescript"]
 related: ["[[programming-languages-and-frameworks]]", "[[python]]"]
-word-count: 538
+word-count: 508
 draft: false
 ---
 
 <!-- source: llm-raw-1/languages/Typescript.md (lines 7-130) -->
-
-```yaml
-title: TypeScript
-description: "A statically typed superset of JavaScript that adds optional types to the language, enhancing code quality and maintainability."
-compartir: true
-tags: [web-development, language, javascript, frontend]
-```
 
 TypeScript is an open-source language developed by Microsoft that builds on \[\[Javascript|JavaScript\]\]. It adds static type definitions, which allows developers to catch errors early in the development process. TypeScript code compiles to plain JavaScript, making it compatible with any browser, host, or operating system.
 

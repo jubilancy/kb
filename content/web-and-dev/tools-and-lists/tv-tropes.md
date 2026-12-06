@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/lists/tv-tropes.md (lines 7-103)", "llm-raw-3/collections/lists/tv tropes.md (lines 4-100)"]
 aliases: ["lists/tv-tropes"]
 related: ["[[web-tools-and-utilities]]", "[[library]]"]
-word-count: 703
+word-count: 693
 draft: false
 ---
 
 <!-- source: llm-raw-1/lists/tv-tropes.md (lines 7-103) -->
-
-```yaml
-title: TV Tropes
-tags:
-  - lists
-  - media-and-culture
-```
 
 - [Tropers](https://tvtropes.org/pmwiki/contributor_list.php "These are the people who have access to editing and creating articles and tropes.")
 - [Laconic](https://tvtropes.org/pmwiki/pmwiki.php/Main/LaconicWiki "A shortened page that summarizes the main article in as few words as possible. Has jokes related to said article where the unabridged (main) page is.")

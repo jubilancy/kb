@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/reference-and-language/customink.md (lines 6-481)"]
 aliases: ["collections/reference-and-language/customink"]
 related: ["[[vocabulary-and-quotes]]", "[[topics-words]]"]
-word-count: 2653
+word-count: 2646
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/reference-and-language/customink.md (lines 6-481) -->
-
-```yaml
-tags:
-  - lists
-  - reference-and-language
-```
 
 1. [Accessories](https://www.customink.com/products/accessories/574)
 2. [Accessories | All Accessories](https://www.customink.com/products/accessories/all-accessories/985)

@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["bear-export-3.md (lines 5-1684)"]
 aliases: ["bear-export-3"]
 related: ["[[vocabulary-and-quotes]]"]
-word-count: 10306
+word-count: 10301
 draft: false
 ---
 
 <!-- source: bear-export-3.md (lines 5-1684) -->
-
-```yaml
-tags:
-  - eliana-mataroa-blog
-```
 
 ## bear-export-3
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/media-and-culture/music/musical-artists-i-follow.md (lines 7-1020)"]
 aliases: ["collections/media-and-culture/music/musical-artists-i-follow"]
 related: ["[[music-and-listening]]", "[[spotify-artists-music]]"]
-word-count: 3034
+word-count: 3025
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/media-and-culture/music/musical-artists-i-follow.md (lines 7-1020) -->
-
-```yaml
-tags:
-  - lists
-  - music
-  - media-and-culture
-```
 
 ## [music (spotify artists i follow)](https://listography.com/etmr/music/spotify_artists_i_follow)
  _https://listography.com/etmr/music/spotify_artists_i_follow_

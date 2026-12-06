@@ -11,27 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Alternative-Tools/google-drive-alternatives.md (lines 16-382)"]
 aliases: ["guides/Alternative-Tools/google-drive-alternatives"]
 related: ["[[web-tools-and-utilities]]"]
-word-count: 1755
+word-count: 1719
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Alternative-Tools/google-drive-alternatives.md (lines 16-382) -->
-
-```yaml
-title: Open-Source Alternatives to Google Drive
-aliases:
-  - Google Drive Alternatives
-  - Self-Hosted File Sharing
-  - Privacy-Focused Cloud Storage
-tags:
-  - tools
-  - open-source
-  - cloud-storage
-  - self-hosted
-  - privacy
-created: 2025-06-04
-updated: 2025-06-04
-```
 
 ## Open-Source Alternatives to Google Drive
 

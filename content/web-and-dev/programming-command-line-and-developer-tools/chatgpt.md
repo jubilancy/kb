@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tools/Chatgpt.md (lines 7-42)"]
 aliases: ["tools/Chatgpt"]
 related: ["[[programming-languages-and-frameworks]]", "[[bash]]"]
-word-count: 443
+word-count: 411
 draft: false
 ---
 
 <!-- source: llm-raw-1/tools/Chatgpt.md (lines 7-42) -->
-
-```yaml
-title: ChatGPT
-description: "A conversational AI model developed by OpenAI, capable of understanding and generating human-like text for a wide range of applications."
-compartir: true
-tags: [ai, language-model, writing, software]
-```
 
 ChatGPT (Generative Pre-trained Transformer) is a large language model developed by OpenAI. It is designed to interact in a conversational way, allowing it to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests. It is built upon the GPT architecture, which is pre-trained on a massive dataset of text and code.
 

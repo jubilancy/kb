@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/garden/tools/Canva Image Tools.md (lines 7-373)"]
 aliases: ["garden/tools/Canva Image Tools"]
 related: ["[[web-tools-and-utilities]]", "[[computer-security]]"]
-word-count: 613
+word-count: 604
 draft: false
 ---
 
 <!-- source: llm-raw-1/garden/tools/Canva Image Tools.md (lines 7-373) -->
-
-```yaml
-tags:
-  - lists
-  - listing
-  - tools
-```
 
 *   [https://www.canva.com/sitemap/](https://www.canva.com/sitemap/)
 *   [Sheets](https://www.canva.com/sheets/)

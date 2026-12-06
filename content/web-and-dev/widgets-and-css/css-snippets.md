@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/CSS-Frontend/CSS snippets.md (lines 6-95)"]
 aliases: ["guides/CSS-Frontend/CSS snippets"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[50-widget-embeds-for-your-static-site]]"]
-word-count: 564
+word-count: 557
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/CSS-Frontend/CSS snippets.md (lines 6-95) -->
-
-```yaml
-tags:
-  - clippings
-  - guide
-```
 
 Learn how to modify aspects of the Obsidian application's appearance without needing to [build a theme](https://docs.obsidian.md/Themes/App+themes/Build+a+theme).
 

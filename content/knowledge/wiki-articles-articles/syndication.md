@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/syndication.md (lines 5-361)"]
 aliases: ["wiki/syndication"]
 related: ["[[saved-wikipedia-articles]]", "[[story-within-a-story]]"]
-word-count: 1576
+word-count: 1571
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/syndication.md (lines 5-361) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Wikipedia:Syndication#bodyContent)
 

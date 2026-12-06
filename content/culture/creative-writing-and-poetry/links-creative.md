@@ -11,21 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/writing/poetry/links.md (lines 10-152)"]
 aliases: ["writing/poetry/links"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[info]]"]
-word-count: 662
+word-count: 632
 draft: false
 ---
 
 <!-- source: llm-raw-1/writing/poetry/links.md (lines 10-152) -->
 
-```yaml
-title: "Poetry In Translation | Quality Links"
-site: "poetryintranslation.com"
-source: "https://www.poetryintranslation.com/Admin/Sitelinks.php"
-domain: "poetryintranslation.com"
-language: "en"
-description: "Poetry in Translation recommended links to quality literary, translation and source text resources."
-word_count: 537
-```
+- **source:** "https://www.poetryintranslation.com/Admin/Sitelinks.php"
 
 ## Recommended Links
 

@@ -11,21 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tutorials/First LOVE Game.md (lines 10-271)"]
 aliases: ["tutorials/First LOVE Game"]
 related: ["[[programming-languages-and-frameworks]]", "[[vscode-programming]]"]
-word-count: 1047
+word-count: 1007
 draft: false
 ---
 
 <!-- source: llm-raw-1/tutorials/First LOVE Game.md (lines 10-271) -->
-
-```yaml
-title: Build a Scrolling Shooter with LÖVE in 200 Lines of Lua
-description: Create a complete 2D shooter game using LÖVE2D framework with collision detection and game states.
-date: 2024-09-20
-difficulty: Intermediate
-compartir: true
-category: Tutorials
-tags: [tutorial]
-```
 
 Game development can seem daunting, but LÖVE2D makes it approachable with its simple Lua-based framework. In this tutorial, we'll build a complete shooter game that covers all the fundamental concepts you need to understand game development.
 

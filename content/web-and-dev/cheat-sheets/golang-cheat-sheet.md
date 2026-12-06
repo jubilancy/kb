@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/references/Golang Cheat Sheet.md (lines 7-166)"]
 aliases: ["references/Golang Cheat Sheet"]
 related: ["[[cheat-sheets-and-references]]", "[[git-cheat-sheet]]"]
-word-count: 459
+word-count: 431
 draft: false
 ---
 
 <!-- source: llm-raw-1/references/Golang Cheat Sheet.md (lines 7-166) -->
-
-```yaml
-title: Go (Golang) Cheat Sheet
-description: "A quick reference for core Go syntax, data structures, control flow, and concurrency."
-compartir: true
-tags: [golang, language, cheat-sheet, development]
-```
 
 This cheat sheet provides a quick reference for the most common syntax and features in the \[\[Golang|Go\]\] programming language.
 

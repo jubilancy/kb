@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/note/search/finding-and-using-sitemaps.md (lines 6-261)"]
 aliases: ["note/search/finding-and-using-sitemaps"]
 related: ["[[web-tools-and-utilities]]", "[[boolean]]"]
-word-count: 1693
+word-count: 1661
 draft: false
 ---
 
 <!-- source: llm-raw-1/note/search/finding-and-using-sitemaps.md (lines 6-261) -->
-
-```yaml
-title: "Finding & Understanding Sitemaps"
-description: "Discover how to find sitemaps across any website, understand what they do for SEO, and implement them correctly."
-tags: ["seo", "sitemaps", "xml", "technical-seo", "web-tools"]
-```
 
 ## Finding & Understanding Sitemaps
 

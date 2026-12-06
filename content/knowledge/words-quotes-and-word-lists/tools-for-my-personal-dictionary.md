@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dictionary/tools-for-my-personal-dictionary copy.md (lines 7-95)"]
 aliases: ["collections/dictionary/tools-for-my-personal-dictionary copy"]
 related: ["[[vocabulary-and-quotes]]", "[[synonyms-for-esoteric]]"]
-word-count: 1081
+word-count: 1068
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dictionary/tools-for-my-personal-dictionary copy.md (lines 7-95) -->
-
-```yaml
-title: "Tools For My Personal Dictionary"
-date: 2026-04-25
-tags:
-  - dictionary
-```
 
 |                                                                                                                  |                                                                                                                                                                     |
 | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

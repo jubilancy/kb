@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/site/archive copy/hugo-widgets.md (lines 5-380)"]
 aliases: ["site/archive copy/hugo-widgets"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[lastfm-widgets]]"]
-word-count: 1329
+word-count: 1322
 draft: false
 ---
 
 <!-- source: llm-raw-1/site/archive copy/hugo-widgets.md (lines 5-380) -->
-
-```yaml
-title: "hugo widgets"
-tags: code
-```
 
 ## widgetzzzz
 

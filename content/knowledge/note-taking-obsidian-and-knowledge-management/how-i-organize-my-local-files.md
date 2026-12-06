@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Knowledge-Management/how-i-organize-my-local-files.md (lines 5-88)"]
 aliases: ["guides/Knowledge-Management/how-i-organize-my-local-files"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[notes-digital-asset-and-media-management]]"]
-word-count: 490
+word-count: 485
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Knowledge-Management/how-i-organize-my-local-files.md (lines 5-88) -->
-
-```yaml
-tags:
-  - guides
-```
 
 Organizing a local development environment is a bit of an art form. Most developers gravitate toward a structure that separates **active projects** from **system-wide tools** and **persistent configurations**.
 

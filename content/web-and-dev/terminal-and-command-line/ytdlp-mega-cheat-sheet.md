@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Data-Extraction-Archiving/ytdlp-mega-cheat-sheet.md (lines 5-282)"]
 aliases: ["guides/Data-Extraction-Archiving/ytdlp-mega-cheat-sheet"]
 related: ["[[terminal-and-cli-guides]]", "[[singlefile-config-terminal]]"]
-word-count: 835
+word-count: 830
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Data-Extraction-Archiving/ytdlp-mega-cheat-sheet.md (lines 5-282) -->
-
-```yaml
-tags:
-  - docs-eliana-lol-content
-```
 
 ## YT-DLP Mega Cheat Sheet
 

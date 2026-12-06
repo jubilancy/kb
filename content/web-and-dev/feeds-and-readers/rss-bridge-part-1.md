@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/reference/RSS-Bridge.md (lines 6-5560)"]
 aliases: ["RSS Bridge", "reference/RSS-Bridge"]
 related: ["[[rss-and-feeds]]", "[[elianas-rss-awesome-list]]"]
-word-count: 15004
+word-count: 14997
 draft: false
 ---
 
 <!-- source: llm-raw-1/reference/RSS-Bridge.md (lines 6-5560) -->
-
-```yaml
-created: 2026-03-11
-tags:
-  - "rss"
-```
 
 [![](https://rss-bridge.org/bridge01/static/logo_600px.png)](https://rss-bridge.org/bridge01/)
 

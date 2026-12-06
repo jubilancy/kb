@@ -11,20 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/code/cli/wrangler-commands.md (lines 9-46)"]
 aliases: ["code/cli/wrangler-commands"]
 related: ["[[terminal-and-cli-guides]]", "[[short-notes-terminal-and-command-line]]"]
-word-count: 375
+word-count: 353
 draft: false
 ---
 
 <!-- source: llm-raw-1/code/cli/wrangler-commands.md (lines 9-46) -->
-
-```yaml
-tags:
-  - lists
-  - cli
-  - cloudflare
-description:
-  - Wrangler offers a number of commands to manage your Cloudflare Workers.
-```
 
 -   [`docs`](https://developers.cloudflare.com/workers/wrangler/commands/#docs) - Open this page in your default browser.
 -   [`init`](https://developers.cloudflare.com/workers/wrangler/commands/#init) - Create a new project from a variety of web frameworks and templates.

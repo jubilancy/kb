@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["widgets.md (lines 5-942)"]
 aliases: []
 related: ["[[widgets-embeds-and-code-snippets]]"]
-word-count: 4420
+word-count: 4415
 draft: false
 ---
 
 <!-- source: widgets.md (lines 5-942) -->
-
-```yaml
-tags:
-  - eliana-mataroa-blog
-```
 
 ## widgets
 

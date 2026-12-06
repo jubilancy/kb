@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Docker.md (lines 7-104)"]
 aliases: ["development/Docker"]
 related: ["[[programming-languages-and-frameworks]]", "[[django]]"]
-word-count: 520
+word-count: 494
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Docker.md (lines 7-104) -->
-
-```yaml
-title: Docker
-description: "An open platform for developing, shipping, and running applications in isolated environments called containers."
-compartir: true
-tags: [containerization, development, devops, tools]
-```
 
 Docker is an open-source platform that enables developers to automate the deployment, scaling, and management of applications within lightweight, portable containers. A container packages up an application's code, runtime, system tools, and libraries, ensuring it runs consistently across different computing environments.
 

@@ -11,22 +11,13 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/loc-free-to-use.md (lines 11-211)"]
 aliases: ["guides/loc-free-to-use"]
 related: ["[[films-books-and-reading]]", "[[authors]]"]
-word-count: 5261
+word-count: 5194
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/loc-free-to-use.md (lines 11-211) -->
 
-```yaml
-title: Library of Congress Free to Use and Reuse
-source: https://www.loc.gov/free-to-use/
-author:
-published:
-created: 2026-07-03
-description: More than 100 sets of rights-free images are ready for you to explore and add to your own projects. The topics range widely--from Classic Children’s Books and Disability Awareness to Dragons, Football, Jazz, and Shoes. With 25 to 50 historical photographs, posters, maps, and movies in each set. Enjoy!
-tags:
-  - clippings
-```
+- **source:** https://www.loc.gov/free-to-use/
 
 More than 100 sets of rights-free images are ready for you to explore and add to your own projects. The topics range widely--from Classic Children’s Books and Disability Awareness to Dragons, Football, Jazz, and Shoes. With 25 to 50 historical photographs, posters, maps, and movies in each set. Enjoy!
 

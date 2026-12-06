@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/development/Nodejs.md (lines 7-52)"]
 aliases: ["development/Nodejs"]
 related: ["[[programming-languages-and-frameworks]]", "[[neovim]]"]
-word-count: 399
+word-count: 373
 draft: false
 ---
 
 <!-- source: llm-raw-1/development/Nodejs.md (lines 7-52) -->
-
-```yaml
-title: Node.js
-description: "A cross-platform, open-source JavaScript runtime environment that executes JavaScript code outside a web browser."
-compartir: true
-tags: [javascript, backend, development, runtime]
-```
 
 Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allows developers to write server-side applications in \[\[Javascript|JavaScript\]\], breaking the language free from its traditional confines within the web browser. Node.js is known for its non-blocking, event-driven architecture, which makes it highly efficient and suitable for building scalable network applications.
 

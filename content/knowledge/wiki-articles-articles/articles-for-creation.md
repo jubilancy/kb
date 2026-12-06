@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/articles-for-creation.md (lines 5-153)"]
 aliases: ["wiki/articles-for-creation"]
 related: ["[[saved-wikipedia-articles]]"]
-word-count: 2954
+word-count: 2949
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/articles-for-creation.md (lines 5-153) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Wikipedia:Articles_for_creation#bodyContent)
 

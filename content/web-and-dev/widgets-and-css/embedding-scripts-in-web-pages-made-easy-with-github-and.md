@@ -11,20 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Embedding scripts in web pages made easy with Github and jsDelivr.md (lines 9-105)"]
 aliases: ["guides/Embedding scripts in web pages made easy with Github and jsDelivr"]
 related: ["[[widgets-embeds-and-code-snippets]]", "[[using-custom-css-for-advanced-customisation]]"]
-word-count: 544
+word-count: 476
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Embedding scripts in web pages made easy with Github and jsDelivr.md (lines 9-105) -->
-
-```yaml
-title: 'Embedding scripts in web pages made easy with Github and jsDelivr'
-date: '2021-09-05'
-tags: ['tutorial', 'sharing', 'embed', 'github', 'jsdelivr']
-summary: "Learn how to embed scripts and styles in your web pages without the need to modify your site's existing code. Use Github to host your script and style files, and jsDelivr as a CDN to deliver them to your web page."
-images: ['/static/images/banners/photo-of-bulb-artwork__alterego_swiss__82TpEld0_e4.jpeg']
-authors: ['default']
-```
 
 ## Problem
 

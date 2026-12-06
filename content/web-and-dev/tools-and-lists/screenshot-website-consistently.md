@@ -11,21 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/tutorials/Screenshot Website Consistently.md (lines 10-65)"]
 aliases: ["tutorials/Screenshot Website Consistently"]
 related: ["[[web-tools-and-utilities]]", "[[clipboard-tools-apis-and-managers]]"]
-word-count: 350
+word-count: 318
 draft: false
 ---
 
 <!-- source: llm-raw-1/tutorials/Screenshot Website Consistently.md (lines 10-65) -->
-
-```yaml
-title: Consistently Take a Website Screenshot
-description: How to take consistent, precise screenshots of a website using browser developer tools.
-date: 2024-07-29
-difficulty: Beginner
-compartir: true
-category: Tutorials
-tags: [tutorial]
-```
 
 Taking precise screenshots of HTML elements in your browser's Developer Tools can be incredibly useful for web development and design. This technique lets you capture exactly what you need with consistent quality every time.
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dictionary/four-letter-words copy.md (lines 7-1988)"]
 aliases: ["collections/dictionary/four-letter-words copy"]
 related: ["[[vocabulary-and-quotes]]", "[[etymology-terms]]"]
-word-count: 4667
+word-count: 4656
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dictionary/four-letter-words copy.md (lines 7-1988) -->
-
-```yaml
-title: "Four Letter Words"
-date: 2026-04-25
-tags:
-  - words
-```
 
 [▣ Words List](https://7esl.com/category/words-list/)
 

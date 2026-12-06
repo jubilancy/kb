@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/Google for Developers Apps.md (lines 8-49)"]
 aliases: ["collections/dev-tools/Google for Developers Apps"]
 related: ["[[web-tools-and-utilities]]", "[[skills]]"]
-word-count: 875
+word-count: 864
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/Google for Developers Apps.md (lines 8-49) -->
-
-```yaml
-tags:
-  - apps
-  - lists
-  - listing
-  - dev-tools
-```
 
 - [Firebase Remote Config](https://firebase.google.com/docs/remote-config?hl=en): Change the behavior and appearance of your app without publishing an app update, at no cost, for unlimited daily active users.
 - [Firestore](https://firebase.google.com/docs/firestore?hl=en): Firestore is a flexible, scalable database for mobile, web, and server development from Firebase and Google Cloud..

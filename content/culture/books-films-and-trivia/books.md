@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/Books.md (lines 8-71)"]
 aliases: ["collections/Books"]
 related: ["[[films-books-and-reading]]"]
-word-count: 354
+word-count: 340
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/Books.md (lines 8-71) -->
-
-```yaml
-title: Books
-description: "Books I've read."
-compartir: true
-category: Collections
-tags: [collection]
-```
 
 This is a collection of books I have read, would like to read, or would like to read.
 

@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/webextensions.md (lines 6-242)"]
 aliases: ["collections/dev-tools/webextensions"]
 related: ["[[web-tools-and-utilities]]", "[[webcatalog]]"]
-word-count: 3199
+word-count: 3192
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/webextensions.md (lines 6-242) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 * [Dark Mode Global](https://add0n.com/dark-mode-global.html): a smart dark mode extension to globally turn light-themed websites into a dark theme
 * [Dark Theme](https://webextension.org/listing/dark-theme.html): A customizable dark theme for some popular products

@@ -11,19 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/kb/lists/list - literary sources.md (lines 8-258)"]
 aliases: []
 related: ["[[films-books-and-reading]]", "[[medieval-authors]]"]
-word-count: 841
+word-count: 833
 draft: false
 ---
 
 <!-- source: quartz/kb/lists/list - literary sources.md (lines 8-258) -->
 
-```yaml
-source: "https://lithub.com/about-literary-hub/"
-created: 2026-03-17
-tags:
-  - "new-clippings"
-kind: "obsidian-clipper"
-```
+- **source:** "https://lithub.com/about-literary-hub/"
 
 - [Alta Magazine](https://altaonline.com/)
 - [City Lights](http://www.citylights.com/)

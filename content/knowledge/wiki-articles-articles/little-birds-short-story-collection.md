@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/little-birds-short-story-collection.md (lines 5-75)"]
 aliases: ["wiki/little-birds-short-story-collection"]
 related: ["[[saved-wikipedia-articles]]", "[[international-standard-paper-sizes]]"]
-word-count: 1150
+word-count: 1145
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/little-birds-short-story-collection.md (lines 5-75) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 ## Little Birds (short story collection)
 

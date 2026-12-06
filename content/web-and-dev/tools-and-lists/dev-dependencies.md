@@ -11,17 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/dev-dependencies.md (lines 6-379)"]
 aliases: ["collections/dev-tools/dev-dependencies"]
 related: ["[[web-tools-and-utilities]]", "[[code-beautify-tools]]"]
-word-count: 1788
+word-count: 1781
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/dev-dependencies.md (lines 6-379) -->
-
-```yaml
-tags:
-  - lists
-  - dev-tools
-```
 
 ## development dependencies categories
 

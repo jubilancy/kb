@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/wiki/story-within-a-story.md (lines 5-433)"]
 aliases: ["wiki/story-within-a-story"]
 related: ["[[saved-wikipedia-articles]]", "[[steganographia]]"]
-word-count: 14405
+word-count: 14400
 draft: false
 ---
 
 <!-- source: llm-raw-1/wiki/story-within-a-story.md (lines 5-433) -->
-
-```yaml
-tags:
-  - wiki
-```
 
 [Jump to content](https://en.wikipedia.org/wiki/Story_within_a_story#bodyContent)
 

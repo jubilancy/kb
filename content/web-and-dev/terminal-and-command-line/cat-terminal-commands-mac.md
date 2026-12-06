@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/cat terminal commands mac.md (lines 5-1032)"]
 aliases: ["guides/cat terminal commands mac"]
 related: ["[[terminal-and-cli-guides]]", "[[beautifulsoup4-terminal]]"]
-word-count: 5530
+word-count: 5525
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/cat terminal commands mac.md (lines 5-1032) -->
-
-```yaml
-tags:
-  - docs-eliana-lol-content
-```
 
 ![](https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png)
 ## cat terminal commands mac

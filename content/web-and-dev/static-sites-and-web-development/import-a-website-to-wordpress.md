@@ -11,16 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Import a website to WordPress.md (lines 5-92)"]
 aliases: ["guides/Import a website to WordPress"]
 related: ["[[astro-quartz-and-static-sites]]", "[[short-notes-static-sites-and-web-development]]"]
-word-count: 591
+word-count: 586
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Import a website to WordPress.md (lines 5-92) -->
-
-```yaml
-tags:
-  - guides
-```
 
 Last reviewed on January 8, 2026
 

@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/systems/Task Types.md (lines 7-54)"]
 aliases: ["systems/Task Types"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[sweep-your-mind]]"]
-word-count: 458
+word-count: 429
 draft: false
 ---
 
 <!-- source: llm-raw-1/systems/Task Types.md (lines 7-54) -->
-
-```yaml
-title: Task Types
-description: "A framework for distinguishing between mission-critical tasks that require immediate output and time-saving tasks that optimize future work."
-compartir: true
-tags: [productivity, planning]
-```
 
 Not all tasks are created equal. Understanding the fundamental difference between mission-critical and time-saving tasks is essential for effective prioritization and reduces the anxiety that comes from treating everything as equally urgent.
 

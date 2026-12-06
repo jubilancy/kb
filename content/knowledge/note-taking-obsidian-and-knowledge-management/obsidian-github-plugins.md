@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/obsidian github plugins.md (lines 7-179)"]
 aliases: ["collections/dev-tools/obsidian github plugins"]
 related: ["[[notion-obsidian-and-note-taking]]", "[[notion-tools]]"]
-word-count: 3759
+word-count: 3750
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/obsidian github plugins.md (lines 7-179) -->
-
-```yaml
-tags:
-  - lists
-  - obsidian
-  - dev-tools
-```
 
 - [text-xl](text-xl_link): container
 - [Quoth](https://www.obsidianstats.com/plugins/quoth): QUOTH 4 years ago by Eric Rykwalder

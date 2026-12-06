@@ -11,16 +11,11 @@ source-set: "batch-1"
 sources: ["quartz/other/eliana's notes/docs/Clutter-Free Asset Hosting.md (lines 5-391)"]
 aliases: []
 related: ["[[design-assets-and-fonts]]"]
-word-count: 2993
+word-count: 2988
 draft: false
 ---
 
 <!-- source: quartz/other/eliana's notes/docs/Clutter-Free Asset Hosting.md (lines 5-391) -->
-
-```yaml
-tags:
-  - lists
-```
 
 > From: https://gemini.google.com/app/51ab3eecd87982d7
 

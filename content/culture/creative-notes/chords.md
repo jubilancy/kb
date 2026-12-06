@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/creative/Chords.md (lines 7-135)"]
 aliases: ["creative/Chords"]
 related: ["[[writing-music-theory-and-ascii-art]]", "[[arpeggio]]"]
-word-count: 725
+word-count: 698
 draft: false
 ---
 
 <!-- source: llm-raw-1/creative/Chords.md (lines 7-135) -->
-
-```yaml
-title: Chords
-description: "Fundamental music theory covering chord construction, types, and practical application for guitar and piano beginners."
-compartir: true
-tags: [music, theory, guitar, piano]
-```
 
 A **chord** is any harmonic set of pitches consisting of multiple notes that are heard as if sounding simultaneously. Chords form the harmonic foundation of most Western music and are essential for both guitar and piano players.
 

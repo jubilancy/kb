@@ -11,18 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/dev-tools/code-beautify-tools.md (lines 7-965)"]
 aliases: ["collections/dev-tools/code-beautify-tools"]
 related: ["[[web-tools-and-utilities]]", "[[carrd]]"]
-word-count: 3399
+word-count: 3390
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/dev-tools/code-beautify-tools.md (lines 7-965) -->
-
-```yaml
-tags:
-  - lists
-  - tools
-  - dev-tools
-```
 
 - [JSON Formatter](https://jsonformatter.org/)
 - [XML Formatter](https://jsonformatter.org/xml-formatter)

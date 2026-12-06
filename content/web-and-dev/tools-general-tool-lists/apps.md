@@ -11,22 +11,13 @@ source-set: "batch-1"
 sources: ["quartz/lists/apps.md (lines 11-193)"]
 aliases: []
 related: ["[[web-tools-and-utilities]]", "[[links-tools-resourcres]]"]
-word-count: 411
+word-count: 397
 draft: false
 ---
 
 <!-- source: quartz/lists/apps.md (lines 11-193) -->
 
-```yaml
-tags:
-  - lists
-  - book
-  - new-clippings
-  - webclips
-source: https://gravatar.com/profile/wallet
-created: 2026-03-15
-kind: obsidian-clipper
-```
+- **source:** https://gravatar.com/profile/wallet
 
 ## general
 * alipay

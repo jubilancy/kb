@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-3/collections/Quotes.md (lines 8-181)"]
 aliases: ["collections/Quotes"]
 related: ["[[vocabulary-and-quotes]]", "[[genres]]"]
-word-count: 1714
+word-count: 1697
 draft: false
 ---
 
 <!-- source: llm-raw-3/collections/Quotes.md (lines 8-181) -->
-
-```yaml
-title: Quotes
-description: Quotes that have resonated with me.
-compartir: true
-category: Collections
-tags: [collection]
-```
 
 Collection of quotes I like or that have resonated with me.
 

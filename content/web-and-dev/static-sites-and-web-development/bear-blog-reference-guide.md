@@ -11,19 +11,11 @@ source-set: "batch-2"
 sources: ["llm-raw-1/guides/Web-Development/bear-blog-reference-guide.md (lines 8-376)"]
 aliases: ["guides/Web-Development/bear-blog-reference-guide"]
 related: ["[[astro-quartz-and-static-sites]]", "[[static-site-generators-docs]]"]
-word-count: 1267
+word-count: 1239
 draft: false
 ---
 
 <!-- source: llm-raw-1/guides/Web-Development/bear-blog-reference-guide.md (lines 8-376) -->
-
-```yaml
-title: Bear Blog Reference Guide
-description: Comprehensive guide to Bear Blog features, configuration, and advanced techniques
-tags: [bear, blogging, static-site, reference, documentation]
-created: 2025-10-06
-updated: 2026-06-02
-```
 
 ## 🐻 Bear Blog Reference Guide
 
