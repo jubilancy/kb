@@ -1,0 +1,888 @@
+---
+title: "Song and artist list (stackedit)"
+description: "via Here are the extracted song and artist names from “Collage Songs."
+info: "Use when you want to scan the owner's saved items on this subject."
+category: "list"
+tags: ["music", "list", "tools", "culture"]
+concepts: ["Song and artist list (stackedit)"]
+date generated: "2026-12-05"
+date: "2026-12-05"
+source-set: "batch-1"
+sources: ["stackedit-song.md (lines 6-881)"]
+aliases: []
+related: ["[[music-and-listening]]", "[[songs-list]]"]
+word-count: 5862
+draft: false
+---
+
+<!-- source: stackedit-song.md (lines 6-881) -->
+
+- via Here are the extracted song and artist names from “Collage Songs
+  7.30.pdf”:
+- Empty Spaces — Pink Floyd
+- Sailor Song — Gigi Perez
+- Un-thinkable — Alicia Keys
+- Black Sabbath cover — Iced Earth
+- You Are What You Is — Frank Zappa
+- Starless (Live Edit) — King Crimson
+- Atom Heart Mother — Pink Floyd
+- Ghost Rider 2019 — Suicide
+- Gorof Elixir feat. S… — Dur Dur Band
+- ZAPPAtite — Frank Zappa
+- Aces — The Something Specials
+- True Love Waits (Live) — Radiohead
+- I Ain’t Marching Anymore — Phil Ochs
+- Cross Your Mind — Shelly
+- Dirty Diana — Younginsosleaze
+- Fall In Love — Phantogram
+- I See The Want In You — Buck Owens
+- I See The Want In You — Conway Twitty
+- Lullaby — The Cure
+- Made In Japan — Buck Owens
+- London Life — fakemink
+- Changes — Liars Academy
+- Spirit in the Sky — Norman Greenbaum
+- Televangelism — Ethel Cain
+- On The Hunt — Lynyrd Skynyrd
+- A Feast of Friends — Jim Morrison
+- Ode To The Mets — The Strokes
+- Always With Me — Relax Lab
+- Fancy Footwork — Chromeo
+- Out On a Limb — Teena Marie
+- Panda Bear — Dean Blunt
+- River — River
+- Fucking Your Girl — Devon Hendryx
+- Murdaside — Mazza, Aystar
+- Spit on Paradise! — Black Lakes
+- Dying Nature — Dying Nature
+- Pure pagan hatred — Pestilence of philosophy
+- MAGIC MAN (Wizard in a Tower Th…) — Magic Man
+- Rip (original sound) — Rip
+- Little Black Angel — Death In June
+- Haunting — Halsey
+- Babaloo — PH do Paredo
+- GUILT TRIPPIN — Central Cee, Sexyy Red
+- Shiesty Summer — Pooh Shiesty
+- Man Of The Year — Lorde
+- David — Lorde
+- Wuthering Heights — Kate Bush
+- Lamour toujours — Kristina Korvin
+- Take What You Want — Post Malone
+- Pose (feat. Megan T…) — Yo Gotti
+- Feel it Inna Air — Meer2hxtt
+- Somebody — Latto
+- Dreaming — The Ting Tings
+- RGF Island — Fetty Wap
+- No Broke Boys — Disco Lines, Tinashe
+- Time Marches On — Tracy Lawrence
+- Whiskey In The Jar — Thin Lizzy
+- I Heard It Through The Grapevine — Creedence Clearwater Revival
+- No Quarter (Remaster) — Led Zeppelin
+- Plush (Live on MTV Un…) — Stone Temple Pilots
+- Moving — Kate Bush
+- End of the Night — The Doors
+- Woe to All On the D… — Lingua Ignota
+- Rust — Black Label Society
+- Wheres Your Head At — Eurotripp
+- Beaches — beabadoobee
+- My Own Worst Enemy — Lit
+- LEBANON Lappuntamento — Joe Diverio
+- Cant Stop Lovin You — Soul Dog
+- My Cherie Amour — Stevie Wonder
+- Good People — Jack Johnson
+- The Man Who Cant Be Moved (sped up/slowed) — The Script
+- Romantic Flight — John Powell
+- Lullaby (2010 Remas…) — The Cure
+- Come Back — Buddha, The Five Stairsteps
+- Sweet lady — Kid Cxbra
+- TOXIC — IAN SIE, Playboi Carti, Skepta
+- Burnin for You — Blue Oyster Cult
+- The Gambler — Kenny Rogers
+- Late Nights Heart… — Hannah Williams
+- Cathedral — cleanmindsounds
+- Kinky Love — Pale Saints
+- REPULSIVE IN ITS S… — Crowbar
+- I Want You — Marvin Gaye
+- Lemon Glow — Beach House
+- Misanthropy — Decalius
+- Whos Crying Now — Journey
+- Mamma Mia! The Winner Takes It All — Meryl Streep
+- Everything She Wants — Wham!
+- Talking to Myself — Hollins And Starr
+- Ego — Beyoncé
+- La grosse frite — Bruno Thivet
+- River — Leon Bridges
+- Certified Dripper 2 — Real Boston Richey
+- Love Takes Miles — Cameron Winter
+- Sweet Emotion — Aerosmith
+- The Word 2 — Shigeo Sekito
+- Dreamer — Livin Joy
+- Selfless — The Strokes
+- Someone Saved My Life Tonight — Elton John
+- Unslept — Miraidempa
+- Key to the Garden — Blvck Ceiling
+- Heaven Or Las Vegas — The Weeknd
+- Suspicious Minds — Thomas Godoj
+- I Do, I Do, I Do, I Do, I Do — ABBA
+- Jersey Giant — Jacob North
+- Havyweight — Yeat
+- I Was Cold Beside You — Hanging Garden
+- Punkrocker (feat. Iggy Pop) — Teddybears
+- Mi Corazoncito — Aventura
+- Love Story (Version…) — Indila
+- Cool For Cats — Squeeze
+- Trippin on a Yacht — Cash Cobain
+- Eternity — Alex Warren
+- Sweet Nothing (feat….) — Calvin Harris
+- SEREBRO — SEREBRO
+- A Match Into Water — Pierce The Veil
+- back to friends — sombr
+- Innit — BunnaB, YKNIECE
+- A Year Without Rain — Selena Gomez
+- Flex! — JXY!
+- Secret Door — Arctic Monkeys
+- La Isla Bonita — Madonna
+- Good People Do Bad Things — The Ting Tings
+- I Love You, Im Sorry — Gracie Abrams
+- Supersoaker — Kings Of Leon
+- Amenazzy — Suano NTG
+- Sorry Not Sorry — Lil Yachty, Veeze
+- Crew Love — Drake
+- Distinto — 30defebrero
+- One Thing — Lola Young
+- Summerboy — Lady Gaga
+- Point Me 2 (with Cardi B) — FendiDa Rappa, Cardi B
+- Everything Nice — DreamDoll
+- The Cut That Always Bleeds — Conan Gray
+- Opp Bxtch — Unknown
+- Opp Bxtch — Certified Trapper
+- Lovely — PROUD KAZU
+- Don’t Mess With My… — Nivea
+- That’s How Strong My Love Is — Otis Redding
+- Partition — Beyoncé
+- 711 — Beyoncé
+- All Night — Beyoncé
+- TYRANT — Beyoncé, Dolly Parton
+- 90s Baby — JT
+- chantz — chant z
+- Intro Hope — JT
+- El Hombre Que Yo Amo — Myriam Hernández
+- Livin la Vida Loca — Ricky Martin
+- We Hug Now — Sydney Rose
+- La Mentira — Luis Miguel
+- Summer — Wiliam Show
+- ART (feat. Latto) — Nemzzz
+- Knock Everybody Down — Vanessa Doll, Stunna G
+- The Boy Is Mine — Brandy, Monica
+- DILEMMA (feat. Central Cee) — Nemzzz
+- Dobur Vecher, Leka Nosht — Maria Neykova
+- Are You Looking Up — Mk.gee
+- Living LEGEND — Smerz
+- It’s a Man’s World — Omar Wilson
+- Wish Me La La — Svend Christensen
+- Still into You — Paramore
+- No Hay Na — Villanobeatz
+- Gang Gang (feat. Rolex Rockstar) — Chef Boy
+- I Love You — Fontaines D.C.
+- undressed — sombr
+- UP2 ME (Lying 4 fun) — Yeat
+- Orinoco Flow — Enya
+- Devotion — Lance Savali
+- 187 — 2GlokkZerk
+- Iceblink Luck — Cocteau Twins
+- Strange Fruit (Live) — Billie Holiday
+- All Of Me — Billie Holiday
+- Haunter of the Deep — Drowning the Light
+- Dark Winter Depression — Drowning the Light
+- What Da Fuk — LUTO PLUTO
+- Insecurities — Lil Baby
+- Girl Of The Year — Beach House
+- Brush — Caamp
+- Wouldn’t It Be Nice — Stephen Innocenzi
+- What 2 Say — belac
+- Broke Leg — IVE, Tory Lanez, Quavo
+- SMILE — The Beach Boys
+- Surfs Up — The Beach Boys
+- Apple Cider — beabadoobee
+- Here Without You — 3 Doors Down
+- futile — futile
+- e-Asphyxiation — Cafuné
+- Is This Love — Karaoke Collective
+- Like a Stone — Audioslave
+- No Tears Left to Cry (Remix) — DJ B-SUPREME
+- Mietze Conte — 2000 Mietze Conte
+- Bang Bang My Baby Shot Me Down — Nancy Sinatra
+- On the River — CHATO, Young Dolph, Brandon Lee, The Crow
+- Times Like These — Addison Rae
+- Outside — Staind
+- Hangry — Velcro
+- Big Empty — Stone Temple Pilots
+- V.S.O.P. — K. Michelle
+- Bromance — Zukenee
+- Rehab — Summrs
+- Young FootSoldier — Passion
+- Milky Chance — Passion
+- Home — howling nothhingspecial
+- HARDLY EVER SMILE… — POISON GIRL FRIEND
+- Hey, Hey, What Can I Do — Led Zeppelin
+- Tears Dry On Their Own — Amy Winehouse
+- Check My Brain — Alice In Chains
+- Plush (Live MTV Unplugged) — Stone Temple Pilots
+- Sour Girl — Stone Temple Pilots
+- Interstate Love Song — Stone Temple Pilots
+- Set Me Down on a CI… — Jam in the Van, Lukas
+- Fuck me baby — Jennie
+- journey — Everybody Here Wants You — Jeff Buckley
+- Thank You (2008 Re…) — Bonnie Raitt
+- Anxiety — CRY OF FEAR, Andreas Rönnberg
+- DAMA The PAST NEG… — ENDS E-ROTIC
+- Ali — DAMASTA
+- In A Good Way — Faye Webster
+- Sunkissed Sunrise — Academy
+- Empty Out Your Pockets — Juice WRLD
+- Max Don’t Have Sex With Your Ex — E-Rotic
+- Assumptions — Sam Gellaitry
+- Don’t Stop the Dance — Bryan Ferry
+- They Don’t Care About Us — Michael Jackson
+- Murder Your Memory — Title Fight
+- Too Player — Vinny West
+- Summers — Morgan Wallen
+- Illegal — PinkPantheress
+- What You Give Is What You Get — Ratt
+- Kitty — The Presidents of the United States of America
+- Make It Look Sexy — Stunna Sandy
+- Snakeman Freestyle — Babyfather
+- New Romantics — Taylor Swift
+- Daddys Car — The Cardigans
+- Just Like Heaven — Dinosaur Jr.
+- Bumble Bee — Bambee
+- Bad Girls — Blood Orange
+- Golden Brown — Fiach Moriarty
+- This Kinda Day — Mild Orange
+- Blame It On the Boogie — The Jacksons
+- Dance Me to the End of Love — Leonard Cohen
+- I’m Your Man — Leonard Cohen
+- Everyday People — Sly and the Family Stone
+- Fairytale From Shrek — Geek Music
+- Risingson — Massive Attack
+- Dancing Nihilist (Slowed) — pathetic240px
+- yuh — not 4 jay
+- Relax, Take It Easy — MIKA
+- this is what space feels like — JVKE
+- Concertina Ballerina — Alternative Radio
+- Run Away with Me — Louis Island
+- saturvns — saturvns
+- I Bet You Look Good on the Dancefloor — Arctic Monkeys
+- Jackie Down The Line — Fontaines D.C.
+- sidekick — 2hollis
+- Barbie in the 12 Dancing Princesses — Emilie Filipek
+- Falling Down x Heartless — dreamsoda
+- Bleed The Freak — Alice In Chains
+- The Phantom of the Opera — Andrew Lloyd Webber
+- Panda Bear — Dean Blunt, Panda Bear
+- Leading Towards An Ending — Helvetia
+- 20201203 — Mac DeMarco
+- Avangard Slowed — LONOWN
+- Erblicket Die Tochter — Burzum
+- Honest and Open — Grappe Jam
+- therealestofall — therealestofall
+- RP10 Dance — BRISTACKZ
+- 1982 — Randy Travis
+- Miami, My Amy — Keith Whitley
+- Meow Song — Brunology
+- Rock That Body — The Black Eyed Peas
+- Gats — Susumu Hirasawa
+- Would You Go With Me — Josh Turner
+- Rock Band — 1700dion
+- The Edge — The American Dawn
+- Buzzcut Season — Lorde
+- Love — The Art Of Noise
+- Uptown (feat. Chy Cartier) — Loski
+- Frou-frou Foxes in Midsummer Fires — Cocteau Twins
+- Back Up (feat. Big Sean) — DeJ Loaf
+- Unblind Descending — Twin Nem (feat. Lil Durk)
+- Wonder Why — Dion and the Belmonts
+- You Sexy Thing — Hot Chocolate
+- Beatbox Remix (ft. C…) — Foolio
+- Bout My Money (feat. OT7 Quanny) — OT7 Quanny
+- ACTIN UP WITH SEX… — Tommy Richman
+- Kay Wha Twin Nem — Grandson King Von
+- Janderebaw Media — Janderebaw Media
+- WHIM WHAMIEE — Pluto YkNiece
+- Ged Yelem Lebe Yichebal — Dereje Dubale
+- Mnike (Radio Edit) — Tyler ICU, Tumelo.za
+- Kltiom Mana — Maekele Fesehaye
+- Hlubey — Mahlet Gebregiorgis
+- It’s Always Sunny in Philadelphia Theme — The Theme System
+- Baby I Need You — Encha
+- ROPHNAN — ROPHNAN
+- Hot Ngga — Bobby Shmurda
+- Cut It (ft. Young Dolph) — O.T. Genasis
+- Boyz 2 Men — Boosie Badazz
+- jakobious troighthig… — jakobious troighthigh
+- Bounce Out With That — YBN Nahmir
+- Ripple — Good Neighbours
+- SHUSH — Chy Cartier
+- Problem (A Cappella) — Ariana Grande
+- ridewitemm — ridewitemm
+- Noah Kahan — Noah Kahan
+- F03xyygyal — WOLF WENTHA
+- Game of Thrones Main Theme — London Music Works
+- Please Please Me — The Beatles
+- If You Lie Down With… — Lana Del Rey
+- Miss You Like the Desert Misses the Rain — Swedish Hit Makers
+- Rachmaninoff Piano Concerto — Jean-Yves Thibaudet
+- AFROWAX Acapellas Vol. 1 — DJ Afrowax
+- Whyd We… — DJ Afrowax
+- Drk5ive on IG — Drk5ive on IG
+- Manifesto — sign crushes motorist
+- Sleazy Flow (St Sleazy World Go) — St Sleazy World Go
+- Succession Main Theme — Geek Music (Composed by Nicholas
+  Britell)
+- Do You Want — zeinxd
+- Time To Die — Electric Wizard
+- Deutschland — Rammstein
+- Teach Me How to Scream — Brokencyde
+- Play This At My Funeral — Nino Paid
+- ughkeroppi — ughkeroppi
+- Think About Tomorrow — Baby Waun
+- Big Time Rush — Big Time Rush
+- get out! — auxmit
+- Pills N Potions — Nicki Minaj
+- Daylily — Movements
+- HEV4RO — HEV4RO
+- Just Gtf In — Just Gtf In
+- I dont know what to… — Keenio Starzz
+- Dogs — Pink Floyd
+- MIKEHABESHAWII… — MIKEHABESHAWII
+- Seasons — Sam Austins
+- Sexy Boy — Air
+- shewantssounds - o… — shewantssounds
+- Vol.8 - Un… — Unknown Planet
+- Aston Martin Music… — Big Gerb
+- MUDDY BUDDY - original s… — (Unknown artist)
+- FDT — YG
+- Pussy Print — Lucky Da P
+- Cold — Chris Stapleton
+- henstahensta - origi… — henstahensta
+- On My Own — Heembeezy
+- Sticky feat. GloRilla… — Tyler, The Creator
+- Worst Way — Riley Green
+- toukass - original so… — toukass
+- Whoop Dat — RealRichlzzo
+- Kiss Me Again - Slo… — Roy Bee
+- Tomorrow Radio Re… — Lillix
+- Good As Gold — Scheana Marie
+- Yo Nigga Wanna Fuk… — Sissy Nobby
+- 2 Shots — Only Heaven
+- Piff Gang — (Unknown artist)
+- Gerttown Nunu — ONLYHEAVEN
+- Kiss Me Again — Roy Bee
+- Obama Runtz feat…. — BossMan Dlow
+- BAREZS — GOOCHIE MAYNE
+- BLACK HEART — 2 CUZZOS
+- DOS DAS — Tito Double P Peso Plu…
+- TSTACKZ — T-Stackz
+- Slime Me Up — DOLLUL, Ralfy the Plug
+- One Last Breath — Creed
+- Music To Watch Boy… — dreamsoda
+- A Fistful of Dollars -… — Ennio Morricone
+- Nothing Compares 2… — Sinéad O’Connor
+- Ok I Like It — Milky Chance
+- Jas original sou… — (Unknown artist)
+- ROUTE 4 MY LOVE FEAT JESS GLYNNE — HDMC ARIT VAR ARTISTS
+- My Love — Jas, Jas
+- Pop It — Route 94, Jess Glynne
+- Drop Fast — Lultweez
+- Yemanesh Ayinama — Hailu Mergia Dahlak B…
+- Weyno — Meron Estifanos
+- Bad — Michael Jackson
+- Gabbie Hanna - origi… — Gabbie Hanna
+- Lidiya Girmachew -… — Lidiya Girmachew
+- Get Down On It — Kool & The Gang
+- Losing My Mind, Pt.2 — Baby Smoove
+- Harvest Dawn OBLIVION — Jeremy Soule
+- You Keep Me Up At… — THE DRIVER ERA, Ross…
+- Rumors feat. Lil Durk — Gucci Mane
+- Katsu — Katsu
+- Voices — Big Boogie
+- LETS GO original s… — Jaden Bojsen, Sami Bri…
+- Jutooooooo - origi… — Jutoooooo0
+- Smalltown Boy — Bronski Beat
+- Let Em Talk — Ty Myers
+- New Tank — Playboi Carti
+- Been Ballin — Ballout
+- HIGHEST IN THE RO… — Travis Scott
+- 20 NAMES — WVVRY
+- …Ready For It? — Taylor Swift
+- BABY IM BACK — The Kid LAROI
+- All Dere — GloRilla
+- Santa Clos — FilthyWayz
+- HOOD HO PRINCESS — Hellcats SRTS
+- Sexyy Red — Princess Cess, Hellcats SRTs
+- I hate percs — Sexyy Red
+- Immigrants — ITS Rotten Chicken
+- indieunderground -… — indieunderground
+- ReidUpOnlt Pop Cu… — ReidUpOnlt Pop Culture
+- Juggin Shi — atsaks fucklilzen
+- em - original sound — em TM
+- CARNIVAL feat. Ric… — Kanye West, Ty D…
+- SHE SAID NO TO MY… — PUREBEAT
+- Hittin — Money Mu
+- Talking In Your Slee… — The Romantics
+- hollow.wav — prodsways
+- Homebody — Rob49
+- K Hood - original so… — K Hood
+- As the World Caves I… — Sarah Cothran, Wuki
+- In the Summertime — Mungo Jerry
+- Broadway Girls feat… — Lil Durk
+- Spico Mode — Dan G the Punchline Poet
+- ALTGO - original so… — ALTGO
+- DAMN SHORTY feat… — Chief Keef, Mike WiLL…
+- Magic Johnson — ian
+- cobra bite — TJ
+- All Too Well Sad Gir… — Taylor Swift
+- OldMediaCore - orig… — OldMediaCore
+- Hoodbyair Freestyle — NASTY
+- Nasty — Tinashe
+- ONEMO Same LE — FIVE PERCENT, YTB Fatt
+- No Talking Zone — OT7 Quanny
+- 5 Percent — Roddy P
+- BAND4BAND — Central Cee, Lil Baby
+- VercaceC — (Unknown artist)
+- Tough — Quavo, Lana Del Rey
+- Losing Me feat. Ski… — Naico
+- Its Nothin — PistolGuwop
+- MILLION DOLLAR B… — Tommy Richman
+- do it like its ur bday… — (Unknown artist)
+- Comfortably Numb — Pink Floyd
+- Sounds to Confuse Y… — The Hanford Institute for…
+- Show Me Love — NCE CDM Project
+- Rizz Remix - original… — Rizz Remix
+- Avatar State — Keidobling
+- Favorite Trapper — OT7 Quanny
+- TA War ForReal — GOAT RoRuggie
+- EDM - original so… — EDM
+- Damn Right — Jmarley
+- soundcloudgrails12… — soundcloudgrails123
+- Something Bout — Damedot
+- Asshole — Mike Sherm
+- Rob49up - original s… — Rob49up
+- Get in with me — Gotti Moe, SCARFACE
+- Bad Bitty — Bad Bitty, J.P.
+- Fuck The D To The A — City Girls
+- spiritual — Setthetoneonem
+- Vent — NOIT
+- Finesse feat. GloRill… — BossMan Dlow
+- First Day Out — Tee Grizzley
+- New Drank — LUCKI
+- Chasin You — Morgan Wallen
+- Mark - original sound — Mark
+- Break — alexgoffline
+- Austin Boots Stop… — Dasha
+- CarterWalsh - origin… — CarterWalsh
+- Lost All My Feelings — SahBabii
+- KleivKleiv - original… — KleivKleiv
+- Too Sweet — Hozier
+- Undercover — Libra
+- Big One — BossMan Dlow
+- Get It Sexyy — Sexyy Red
+- Larry Reid Live - orig… — Larry Reid Live
+- womennsoul - origin… — womennsoul, NO FEAR
+- Mashd N Kutcher - o… — Mashd N Kutcher
+- Lavender Girl — Caamp
+- No Fear — DeJ Loaf
+- Omid Scobie - origin… — Omid Scobie
+- saybeast - original s… — saybeast
+- SMUCKERS feat. Lil… — Tyler, The Creator
+- Losing My Mind — Baby Smoove
+- Get Wid Lemonade — Kyle Davis
+- datboii.lj - original s… — datboii.lj
+- Glory Girl- origin… — Glory Girl
+- dwells - original sou… — dwells
+- The Race — Tay-K
+- Racks Up Leak — Playboi Carti
+- Shes Not in Love — Larsen-Feiten Band
+- See You Again — Miley Cyrus
+- JAYBeatz - original s… — JAYBeatz
+- Nun less — mikeeysmind, dadanny
+- El Tribalero - Michae… — DJ Tack, DJ Tamalero
+- Courtesy Of A Rich… — Stunna Girl
+- Matt Hansen - origin… — Matt Hansen
+- pick up the phone f… — Young Thug, Travis Scott
+- Hey Mariah SHJ! — Bryce Maximus, OT7 Quanny
+- We Belong Together — Mariah Carey
+- dingo - original sound — dingo
+- Friday feat. JGUAR… — MOTI, JGUAR
+- Technotronic Pump Up The Jam -… — Technotronic
+- Rick Owens 725 — (Unknown artist)
+- Ladies With Gentle… — Dubskie
+- Anita Max Wynn Je… — Fazobeats
+- pop ur shit — VII pop ur shit, 21 Savage, Young Thug…
+- Shake Yo Dreads — Sexyy Red
+- Hoodbyair Freestyle — VercaceC
+- Sagittarius — Rashon Patch
+- Crank That — Kyle Richh, Jenn Carte…
+- If Pain Was A Person — Moneybagg Yo
+- Something in the Wa… — ABM Jimi
+- In My Bed — Dru Hill
+- SEX CITY — Sex And The City, Geek Music
+- Take It Off — FISHER, Aatig
+- Can You Lose By Foll… — THATS MY RECORDS, Whole Truth
+- Thats My Best Friend — Tokyo Vanity
+- Down With Me — Lil Tecca
+- Nightcrawler Instru… — Luke Muzzic
+- Shawty In Love — Playboi Carti
+- The Flower Called N… — Stereolab
+- Souljawitchs Faith — pium, El Tit Yung B…
+- Devil And The Sea — St. John Green
+- jeansaudios - origin… — jeansaudios
+- Spin Bout U — Drake, 21 Savage
+- GOOD RIDDANCE — Rex Winnfield
+- golden yellow DA93… — SUAN
+- Creepin — OnlyUs, Luka
+- Time Lapse — Ludovico Einaudi
+- Leo.. - origin… — Leo..8
+- Shotta Flow 3 — NLE Choppa
+- GET VIGGY Get Jiggy Baby — Kia Lil Slixk Lil…
+- Dazed and Confuse… — Led Zeppelin
+- t.a - original sound — t.a
+- Lean Wit It — Mike Sherm
+- perpetratur - origina… — perpetratur
+- 015xit — McSwagga
+- The Cut That Always… — Conan Gray
+- Where Is My Mind — Maxence Cyrin
+- Wicked Future — (Unknown artist)
+- Bouquet — meka maraschino
+- Alfie - original sound — Alfie
+- marcyhomie - origin… — marcyhomie
+- Gelonade — Gelonade
+- Used To Be Young — Miley Cyrus
+- Hell of a Lyfe — (Unknown artist)
+- Nems — Nems
+- Mans Not Hot — MC — Big Shaq
+- Roommates — Malcolm Todd
+- Another Planet — Dj Glen, Bruno Furlan
+- Bang Challenge — iLoveMemphis
+- Maneater — Nelly Furtado
+- DANNY WAY — Jerzy
+- Icey Leak — Playboi Carti
+- SHAKE SUMN - REMIX — DaBaby, Sexyy Red
+- Float My Boat — Lazy Jay
+- Money identity — Osgeezy
+- Paper Planes — (Unknown artist)
+- What Was I Made Fo… — Billie Eilish
+- American Teenager — Ethel Cain
+- What Goes Around….. — Justin Timberlake
+- 1999 Dub Mix — Sam Alfred
+- Erica Coffelt - origin… — Erica Coffelt
+- all-american bitch — Olivia Rodrigo
+- Margaret — Lana Del Rey
+- Seven Minutes in He… — The Poni-Tails
+- Slipping Through M… — Declan McKenna
+- Dream Girl — Crisaunt, TheWeeknd
+- Race — Alex G
+- wonder if you care — flyingfish
+- The Party The Afte… — The Weeknd
+- What More Can I Say — Notations
+- dorothea — Taylor Swift
+- Back On 74 — Jungle
+- I Cant Wait — Nu Shooz
+- What Did You See? — Cemeteries
+- Get Crazy — LMFAO
+- Anchin Kfu Ayinkash — Hailu Mergia Dahlak B…
+- Work Song — Hozier
+- Richie Allison Keeley — (Unknown artist)
+- Walking On A Dream — Empire Of The Sun
+- These Words (sped…) — Natasha Bedingfield
+- MAMMAMIA — (Unknown artist)
+- Slipping Through M… — Meryl Streep, Amanda…
+- Let It Whip — Dazz Band
+- Whites Not My Colo… — Cherry Glazerr
+- ecstacy super slow… — SUICIDAL-IDOL
+- Mad at Me — Sexyy Red
+- Pound Town 2 feat…. — Sexyy Red, Nicki Minaj…
+- Take Da Charge — Project Pat
+- TOTAL DRAMA — TOTAL DRAMA
+- i need u — Ken Carson
+- Your face — Wisp
+- Please Please Pleas… — Deftones
+- theres this girl — sign crushes motorist
+- Bad As I Wanna Be — 932sounds
+- Oh U Went feat. Dra… — Young Thug
+- Ta Faltando Um — Wealstarcks
+- ballad of a homesch… — Olivia Rodrigo
+- Strangers — Kenya Grace
+- Flooded The Face — Lil Uzi Vert
+- A Case of You — Joni Mitchell
+- The Last Time — Taylor Swift
+- Feta Feta — Behailu Ayu
+- prodby668 - original… — prodby668
+- Bethenny Frankel - o… — Bethenny Frankel
+- beatmix - original so… — beatmix
+- INTERESTING THING… — SKYDASH
+- N REVNGE — Prphet
+- Chronic Sunshine — Cosmo Pyke
+- Kollage — Carly Rae Jepsen
+- Sun Down, Im Up S… — Lil Yawh
+- Vulture Island V2 — Rob49, Lil Baby
+- Blue Eyed Hexe — Pixies
+- Do I Wanna Know? — TommyMuzzic
+- Church feat. Teddy… — T-Pain
+- rachbarnett - origin… — rachbarnett
+- marg.mp3 - original… — marg.mp3
+- Cowboy Han - origin… — Cowboy Han
+- To Watch The World… — Mon Rova
+- WORRY CLUB - origi… — WORRY CLUB
+- Black Beauty — Lana Del Rey
+- TRAVIOLENCE — Travis Scott
+- Everything Is Embar… — Sky Ferreira
+- On The Radar Freest… — Drake, Central Cee
+- Rock Your Body Tal… — Rare
+- My Babe — Foghat, original sound
+- Bliss — Yung Lean, FKA Twigs
+- Spin Again — Lil Uzi Vert
+- Ethiopia — Teddy Afro
+- Seems Like Thee — Sinseers
+- Vancouver — Jeff Buckley
+- Cigarette Daydream… — Cage The Elephant
+- What Is and What Sh… — Led Zeppelin
+- Amber - original… — Amber
+- alt.music - original… — alt.music
+- In the Mood — Glenn Miller
+- nova - original sound — nova
+- Get Got — Death Grips
+- Yall Want a Single … — Korn
+- Kim — Zinnia
+- Good Days — Good Days
+- MELTDOWN — Travis Scott
+- For Whom the Bell T… — Metallica
+- Masterpiece — DaBaby
+- Time of Your Life — Gold Celeste
+- LTE — uicideboy
+- Everybody Talks — Neon Trees
+- Moon Safari — Air
+- I Don’t Know What To… — Keenio Starzz
+- shewantssounds — shewantssounds
+- Aston Martin Music — Big Gerb
+- Muddy Buddy — (Unknown)
+- henstahensta — henstahensta
+- Sticky (feat. GloRilla) — Tyler, The Creator
+- toukass — toukass
+- Tomorrow Radio — Lillix
+- Gerttown Nunu — Only Heaven
+- Piff Gang — (Unknown)
+- Lovefool — No Vacation
+- Can’t You Hear Me K… — Azure Motion Studio Band
+- Mighty — BassBaronet
+- Bella Getachew — Bella Getachew
+- Pingu — pingu
+- Blick Sum (feat. Play…) — Latto
+- Challengers Match — Trent Reznor, Atticus Ross
+- Special (feat. Skilla…) — Doe Boy
+- Tiimmy Turner — Desiigner
+- Window Shopper — 50 Cent
+- Uncle ACE — Blood Orange
+- Poker Face — Lady Gaga
+- The Viper — BabyChiefDoit
+- Took Her to the O — King Von
+- Last Night — Rivo
+- You Can’t Hurry Love — Olivia Dean, Jools Holland
+- Or What — NLE Choppa
+- Obama Runtz (feat….) — BossMan Dlow
+- Goochie Mayne — Cuzzos
+- DOS DAS — Tito Double P, Peso Plu…
+- Slime Me Up — Ralfy the Plug
+- Music To Watch Boys… — dreamsoda
+- A Fistful of Dollars — Ennio Morricone
+- Nothing Compares 2 U — Sinead O’Connor
+- Jas — Jas
+- My Love — Jas, Jess Glynne
+- Yemanesh Ayinama — Hailu Mergia Dahlak Band
+- Gabbie Hanna — Gabbie Hanna
+- Harvest Dawn — Jeremy Soule
+- You Keep Me Up At… — The Driver Era, Ross Lynch
+- Rumors (feat. Lil Durk) — Gucci Mane
+- Let’s Go — Jaden Bojsen, Sami Bri…
+- Highest in the Room — Travis Scott
+- Hood Hottest Princess — Hellcats SRTS, Sexyy Red
+- Immigrants — Rotten Chicken
+- Indieunderground — indieunderground
+- ReidUpOnIt Pop Culture — ReidUpOnIt Pop Culture
+- Juggin Shi — atsaks, fucklilzen
+- em TM — em TM
+- Carnival (feat. Ric…) — Kanye West, Ty Dolla $ign
+- Talking In Your Sleep — The Romantics
+- K Hood — K Hood
+- As the World Caves In — Sarah Cothran, Wuki
+- Broadway Girls — Lil Durk
+- ALTGO — ALTGO
+- Damn Shorty — Chief Keef, Mike WiLL Made-It
+- All Too Well (Sad Girl Autumn Version) — Taylor Swift
+- ONEMO — YTB Fatt
+- Losing Me (feat. Ski…) — Naico
+- Million Dollar Baby — Tommy Richman
+- Sounds To Confuse Your Dog — The Hanford Institute for…
+- Show Me Love — CDM Project
+- Rizz Remix — Rizz Remix
+- TA War ForReal — RoRuggie
+- EDM — EDM
+- soundcloudgrails123 — soundcloudgrails123
+- Rob49up — Rob49up
+- Get In With Me — Gotti Moe
+- Bad Bitty Remix — J.P.
+- Finesse (feat. GloRilla) — BossMan Dlow
+- Mark — Mark
+- Austin Boots Stop — Dasha
+- CarterWalsh — Carter Walsh
+- KleivKleiv — KleivKleiv
+- Get It Sexy — Sexyy Red
+- Larry Reid Live — Larry Reid Live
+- womennsoul — womennsoul
+- Mashd N Kutcher — Mashd N Kutcher
+- Omid Scobie — Omid Scobie
+- saybeast — saybeast
+- Smuckers (feat. Lil…) — Tyler, The Creator
+- datboii.lj — datboii.lj
+- Glory Girl — Glory Girl
+- dwells — dwells
+- She’s Not in Love — Larsen-Feiten Band
+- JAYBeatz — JAYBeatz
+- El Tribalero — DJ Tack, DJ Tamalero
+- Courtesy Of A Rich — Stunna Girl
+- Matt Hansen — Matt Hansen
+- Pick Up The Phone (feat. Travis Scott) — Young Thug, Travis
+  Scott
+- dingo — dingo
+- Friday (feat. JGUAR) — MOTI, JGUAR
+- Pump Up The Jam — Technotronic
+- Rick Owens 725 — (Unknown)
+- Anita Max Wynn — Fazobeats
+- Pop Ur Shit — 21 Savage, Young Thug
+- tokisgalpal — tokisgalpal
+- Sagittarius — Rashon
+- Sex And The City — Geek Music
+- Can You Lose By Foll… — Whole Truth
+- Nightcrawler Inst… — Luke Muzzic
+- Jeansaudios — jeansaudios
+- Golden Yellow — SUAN
+- Leo. — Leo.
+- Get Viggy Get Jiggy — Kia, Lil Slixk
+- Dazed and Confused — Led Zeppelin
+- t.a — t.a
+- Perpetratur — perpetratur
+- Wicked Future — (Unknown)
+- Alfie — Alfie
+- Marcyhomie — marcyhomie
+- Hell of a Lyfe — Nems
+- Mans Not Hot — MC Big Shaq
+- SHAKE SUMN (Remix) — DaBaby, Sexyy Red
+- Paper Planes — (Unknown)
+- What Was I Made For — Billie Eilish
+- What Goes Around… — Justin Timberlake
+- Erica Coffelt — Erica Coffelt
+- Dream Girl — Crisaunt
+- The Party, The After — The Weeknd
+- I Can’t Wait — Nu Shooz
+- Anchin Kfu Ayinkash — Hailu Mergia Dahlak Band
+- Richie Allison Keeley — (Unknown)
+- These Words — Natasha Bedingfield
+- Mamma Mia! Slipping Through My Fingers — ABBA, Meryl Streep,
+  Amanda…
+- Whites Not My Color — Cherry Glazerr
+- Ecstacy Super Slow — Suicidal-Idol
+- Pound Town 2 (feat. Nicki Minaj) — Sexyy Red, Nicki Minaj
+- Please Please Please — Deftones
+- There’s This Girl — sign crushes motorist
+- Oh U Went (feat. Drake) — Young Thug
+- Prodby668 — prodby668
+- Bethenny Frankel — Bethenny Frankel
+- Beatmix — beatmix
+- Interesting Thing — Skydash
+- Sun Down, I’m Up S… — Lil Yawh
+- Church (feat. Teddy…) — T-Pain
+- Rachbarnett — rachbarnett
+- Marg.mp3 — marg.mp3
+- Cowboy Han — Cowboy Han
+- Worry Club — Worry Club
+- Sirens — Travis Scott
+- Rock Your Body — Rare
+- My Babe — Foghat
+- Cigarette Daydreams — Cage The Elephant
+- What Is and What Should Never Be — Led Zeppelin
+- Amber — Amber
+- Alt.music — alt.music
+- Nova — nova
+- Y’all Want a Single — Korn
+- Good Days — Good Days, Mia Love
+- For Whom the Bell Tolls — Metallica
+- LTE — *uicideboy*
+- Clip_Rur11 - original sound
+- About the Money (feat. Young Thug) — T.I.
+- Excuse Me — Pluto
+- Switch It Up (feat. G Herbo, Lil Durk) — Pooh Shiesty
+- BBK Shogun — unknown
+- Shapeshyde (feat. Joeky Panda) — A$AP Rocky
+- teamkilledmusic — teamkilledmusic
+- Transilvanian Hunger — Darkthrone
+- Richter: On the Nature of Daylight — Max Richter, Orchestra
+  Europa
+- Heavyweight — Aystar, Mazza
+- Love Story - Version Française — Indila
+- jddodard - original sound — jddodard
+- Young Black & Rich — YBN Nahmir
+- Alex Warren — Alex Warren
+- Sweet Nothing (feat. Florence Welch) — Calvin Harris
+- СЛЯДЮ СЕРЕБРО — SEREBRO
+- Bunna Sumna — Bunna Sumna
+- A Year Without Rain — Selena Gomez & The Scene
+- Clemontine - original sound — Clemontine
+- The Final Truth — unknown
+- I Love You, I’m Sorry — Gracie Abrams
+- Burna Sumna — Bunna Sumna
+- Nad Again — BunnaB
+- Suano — NTG & Amenazzy
+- Sorry Not Sorry — Lil Yachty & Veeze
+- teamkilledmusicmusic — teamkilledmusicmusic
+- Love Story (Version Française) — Indila
+- jdddodard - original sound — jdddodard
+- СЛЯДЮ — SEREBRO
+- Innit — BunnaB & YKNIECE
+- Point Me 2 (with Cardi B) — FendiDa Rappa & Cardi B
+- Murdaside — Mazza & Aystar
+- Planet Caravan — Pantera
+- Praise You — Fatboy Slim
+- Matilda Mother — Pink Floyd
+- Shot in the Dark — Ozzy Osbourne
+- Summer Breeze — Seals and Crofts
+- Echoes — Pink Floyd
+- You Never Know — Wilco
+- Itv2 — Bat for Lashes
+- My Love Тяжко — Igorektt
+- Do It — Mykko Montana
+- Mr. Jones — Counting Crows
+- Shangri-La — Electric Light Orchestra
+- More Than a Moment — Evan Blick
+- Nightvision — Daft Punk
+- Beds Are Burning — Paul Shaffer
+- When the Levee Breaks — Led Zeppelin
+- Black — Pearl Jam
+- End of The Road — Boyz II Men
+- Muffin Man — Frank Zappa & Captain Beefheart
+- The Midnight Special — Creedence Clearwater Revival
+- Vincent — Don McLean
+- Sway — Kelsey Musgraves
+- Feels Like Summer — Samuel Jack
+- Pissed Me Off — Petrouch, DT Quama, Guilty Fool, Jozziah
+- Danny Boy (The John Peel Show) — The Pogues
+- Sunny Afternoon — The Kinks
+- Midnight Rider — Sharon Jones & The Dap-Kings
+- Night in White Satin — 10cc
+- Use Your Heart (Interlude) — SWV
+- Illegal — Noisynthentics
+- Jersey Giant — A$AP Ferg & A$AP
+  Nast
+- 洋娃娃 — 张倩
+- Bunna Summa — BunnaB
+- Flex! — unknown
+- Mad Again — BunnaB
